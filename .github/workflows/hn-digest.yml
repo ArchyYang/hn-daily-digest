@@ -2,8 +2,8 @@ name: HN Daily Digest
 
 on:
   schedule:
-    # 13:00 UTC every day (~9am US Eastern). Adjust as you like.
-    - cron: "0 13 * * *"
+    # 13:17 UTC every day (off-minute avoids GitHub's :00 cron rush/delays).
+    - cron: "17 13 * * *"
   workflow_dispatch:  # allow manual runs from the Actions tab
 
 permissions:
@@ -91,9 +91,13 @@ jobs:
             exit 0
           fi
           git -C .data commit -m "Archive: HN daily $(date -u +%Y-%m-%d)"
-          AUTH_HEADER="$(git config --local --get http.https://github.com/.extraheader || true)"
-          if [ -n "$AUTH_HEADER" ]; then
-            git -C .data -c "http.https://github.com/.extraheader=$AUTH_HEADER" push origin HEAD:refs/heads/data
-          else
+          if git -C .data config --get http.https://github.com/.extraheader >/dev/null 2>&1; then
             git -C .data push origin HEAD:refs/heads/data
+          else
+            AUTH_HEADER="$(git config --local --get http.https://github.com/.extraheader || true)"
+            if [ -n "$AUTH_HEADER" ]; then
+              git -C .data -c "http.https://github.com/.extraheader=$AUTH_HEADER" push origin HEAD:refs/heads/data
+            else
+              git -C .data push origin HEAD:refs/heads/data
+            fi
           fi
