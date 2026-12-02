@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-02",
+  "overview": "Today's Hacker News blends profound collective nostalgia following the deaths of cultural and financial icons like Warren Buffett and Michael Caine with sharp technical debates over AI tooling friction, open weights, and ecosystem dominance. Developers are increasingly grappling with the operational costs of AI infrastructure, from cache TTL cliffs to silent API suspensions during peak retail seasons.",
+  "trends": [
+    "Mourning the passing of global icons Warren Buffett and Michael Caine across tech and mainstream culture",
+    "Rapid rise of open-weight alternatives and sovereign European cloud inference providers like Hetzner",
+    "Escalating frustration with proprietary AI platform reliability, unpredictable suspensions, and aggressive prompt caching economics",
+    "Maturation of high-performance tooling written in Rust for ecosystems traditionally plagued by dependency friction, such as Astral's Python type checker Ty 1.0"
+  ],
+  "spiciest_debate": {
+    "story_id": "50712143",
+    "summary": "Critics argue that C++ has failed to modernize its packaging, standard library async models, and dependency management compared to languages like Rust, while defenders highlight its deep historical foundation and ongoing attempts to bridge structural gaps through proposals and alternative toolchains."
+  },
+  "signals": [
+    {
+      "type": "pain_point",
+      "topic": "AI Prompt Caching TTLs",
+      "summary": "Short default cache TTLs on frontier LLMs like Claude create massive financial penalties when developers take standard mid-session coffee breaks.",
+      "story_id": "50717029"
+    },
+    {
+      "type": "consensus_shift",
+      "topic": "C++ Dependency Friction",
+      "summary": "Even prominent C++ core library maintainers are abandoning the language for new infrastructure projects due to insurmountable ecosystem and packaging friction.",
+      "story_id": "50712143"
+    },
+    {
+      "type": "pain_point",
+      "topic": "AI Platform Reliability",
+      "summary": "Sudden, unexplained safety suspensions by AI providers during critical operational windows like post-Black Friday threaten core business continuity for dependent startups.",
+      "story_id": "50716345"
+    }
+  ],
+  "stories": [
+    {
+      "object_id": "50722317",
+      "title": "Warren Buffett has died",
+      "domain": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50722317",
+      "points": 1423,
+      "comments": 549,
+      "tldr": "Warren Buffett, legendary investor and long-time CEO of Berkshire Hathaway, has passed away at the age of 96.",
+      "hn_take": "Commenters widely mourned his passing, celebrating his remarkable investment track record, rare long-term ethical consistency, and minimal involvement in scandals."
+    },
+    {
+      "object_id": "50718402",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "domain": "aboutamazon.com",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "hn_url": "https://news.ycombinator.com/item?id=50718402",
+      "points": 1201,
+      "comments": 486,
+      "tldr": "Amazon has released Ergo, a fast, cost-effective open-weights model designed to compete in the foundational AI landscape.",
+      "hn_take": "Users viewed the release as a smart hardware-rental play from AWS, though some wished for a functional mid-sized model class rather than massive MoE structures."
+    },
+    {
+      "object_id": "50714945",
+      "title": "Advent of Code 2026",
+      "domain": "adventofcode.com",
+      "url": "https://adventofcode.com/2026",
+      "hn_url": "https://news.ycombinator.com/item?id=50714945",
+      "points": 748,
+      "comments": 5,
+      "tldr": "The annual Advent of Code coding puzzle competition has opened its 2026 edition.",
+      "hn_take": "Commenters humorously noted moderator confusion and time-traveling comments caused by duplicate submissions for the popular event."
+    },
+    {
+      "object_id": "50717648",
+      "title": "Michael Caine has died",
+      "domain": "deadline.com",
+      "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+      "hn_url": "https://news.ycombinator.com/item?id=50717648",
+      "points": 635,
+      "comments": 167,
+      "tldr": "Renowned British actor Michael Caine has died, leaving behind a legendary cinematic legacy spanning nearly seven decades.",
+      "hn_take": "HN users fondly remembered his iconic roles across crime dramas, blockbusters, and holiday classics like The Muppet Christmas Carol, while noting his cloned voice's recent appearance on ElevenLabs."
+    },
+    {
+      "object_id": "50716305",
+      "title": "Cryptopocalypse",
+      "domain": "argmin.net",
+      "url": "https://www.argmin.net/p/cryptopocalypse",
+      "hn_url": "https://news.ycombinator.com/item?id=50716305",
+      "points": 540,
+      "comments": 297,
+      "tldr": "An analysis examines the chaotic rollout and marketing tactics surrounding recent AI safety and capability announcements.",
+      "hn_take": "Commenters debated whether AI labs manufacture doomsday narratives purely for valuation inflation and marketing, or if public panic is largely driven by online echo chambers."
+    },
+    {
+      "object_id": "50712416",
+      "title": "Hetzner Inference API",
+      "domain": "hetzner.com",
+      "url": "https://www.hetzner.com/ai/inference-api/",
+      "hn_url": "https://news.ycombinator.com/item?id=50712416",
+      "points": 537,
+      "comments": 174,
+      "tldr": "Hetzner has launched an OpenAI-compatible AI inference API offering zero data retention and hosting entirely within European data centers.",
+      "hn_take": "European developers praised the move as a welcome, GDPR-compliant alternative to sketchy API aggregators, though some noted missing models and regional price competition."
+    },
+    {
+      "object_id": "50717444",
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "domain": "astral.sh",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "hn_url": "https://news.ycombinator.com/item?id=50717444",
+      "points": 514,
+      "comments": 121,
+      "tldr": "Astral has announced version 1.0 of ty, an extremely fast Python type checker and language server written in Rust.",
+      "hn_take": "While praised for its blazing speed and adoption at OpenAI, some users expressed unease over dominant corporate backing converging across both Python and TypeScript tooling."
+    },
+    {
+      "object_id": "50712373",
+      "title": "Bob's Company",
+      "domain": "lucumr.pocoo.org",
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "hn_url": "https://news.ycombinator.com/item?id=50712373",
+      "points": 489,
+      "comments": 284,
+      "tldr": "Armin Ronacher reflects on a fictionalized niche software founder named Bob whose business model is upended by modern coding agents and personal turmoil.",
+      "hn_take": "Commenters discussed how LLMs commoditize specialized enterprise software moats, eroding the protective barriers of long-standing niche businesses."
+    },
+    {
+      "object_id": "50716345",
+      "title": "Anthropic suspended us in the busiest week of the year",
+      "domain": "weli.dev",
+      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "hn_url": "https://news.ycombinator.com/item?id=50716345",
+      "points": 456,
+      "comments": 337,
+      "tldr": "An AI-powered e-commerce support startup details how Anthropic abruptly suspended their main model access during the busiest retail week of the year without human explanation.",
+      "hn_take": "Readers expressed outrage over opaque automated safety filters destroying small businesses without recourse during critical commercial windows."
+    },
+    {
+      "object_id": "50713342",
+      "title": "Goals don't work. Rely on your values",
+      "domain": "adam.ci",
+      "url": "https://adam.ci/train/goals-do-not-work/",
+      "hn_url": "https://news.ycombinator.com/item?id=50713342",
+      "points": 452,
+      "comments": 172,
+      "tldr": "An essay argues that rigid goal-setting often leads to frustration and abandonment, and advocates relying instead on core personal values to drive sustainable progress.",
+      "hn_take": ""
+    },
+    {
+      "object_id": "50714812",
+      "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+      "domain": "husseinsaleh.com",
+      "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+      "hn_url": "https://news.ycombinator.com/item?id=50714812",
+      "points": 406,
+      "comments": 173,
+      "tldr": "An investigation reveals that 19 fake Meta Ads Manager apps successfully bypassed App Store review, with two securing Apple's top paid ad slot.",
+      "hn_take": ""
+    },
+    {
+      "object_id": "50717029",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "domain": "requesty.ai",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "hn_url": "https://news.ycombinator.com/item?id=50717029",
+      "points": 360,
+      "comments": 162,
+      "tldr": "An analysis measures the financial impact of prompt cache expirations across coding agents, highlighting a massive cost discrepancy between Claude's 5-minute TTL and GPT's 30-minute TTL.",
+      "hn_take": "Commenters noted that short default cache timeouts quietly bleed developer budgets during routine coding pauses and coffee breaks."
+    },
+    {
+      "object_id": "50715275",
+      "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+      "domain": "hugo0.com",
+      "url": "https://hugo0.com/micromorts",
+      "hn_url": "https://news.ycombinator.com/item?id=50715275",
+      "points": 330,
+      "comments": 173,
+      "tldr": "An interactive web visualization allows users to compare the relative risk of dying from everyday activities using micromorts.",
+      "hn_take": ""
+    },
+    {
+      "object_id": "50712143",
+      "title": "C++ needs to catch up",
+      "domain": "vinniefalco.com",
+      "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+      "hn_url": "https://news.ycombinator.com/item?id=50712143",
+      "points": 323,
+      "comments": 334,
+      "tldr": "The president of The C++ Alliance explains why he chose Rust instead of C++ to build a new network-heavy AI runtime, citing deep systemic issues with the language's ecosystem.",
+      "hn_take": "The thread erupted into a fierce debate over dependency friction, package management, and whether modern C++ can realistically catch up to safer, more unified modern languages."
+    },
+    {
+      "object_id": "50717723",
+      "title": "Backblaze sending the names of files on B2 to an ad tracker again",
+      "domain": "bsky.app",
+      "url": "https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b",
+      "hn_url": "https://news.ycombinator.com/item?id=50717723",
+      "points": 310,
+      "comments": 58,
+      "tldr": "A report highlights that Backblaze is once again sending file names from B2 storage buckets to external ad trackers.",
+      "hn_take": ""
+    }
+  ],
+  "ask_show": [
+    {
+      "object_id": "50716606",
+      "title": "Ask HN: Who is hiring? (December 2026)",
+      "hn_url": "https://news.ycombinator.com/item?id=50716606",
+      "points": 39,
+      "comments": 117,
+      "top_comments": [
+        "aradulescu: Tasig | Founding engineer, as an owner | REMOTE (US; East Coast time preferred) | Starting when our first funding closes, likely 2027 AI agent launching in small-business financing. One founder (me), a working proof of concept, pre-revenue and pre-funding. I'm looking for two engineers to build it with me as owners: cash pay below market, the gap...\n  -> snefedyev: 1. Visual search at Microsoft What it did: I trained an image multi-labeling model and shipped it into production visual search. I built the training pipeline in Python (Pandas, scikit-learn, Keras, PyTorch), deployed the model behind a versioned...",
+        "shepherd-eng: Shepherd (Series B) | ONSITE | San Francisco, CA & New York City, NY At Shepherd, we're pursuing the most ambitious technical vision in commercial insurance: fully autonomous underwriting. Shepherd is an AI-native commercial insurance platform transforming how high-hazard industries get covered. The infrastructure behind the AI boom (data centers,...",
+        "offscript: We The Flywheel | Agentic QA Engineer | REMOTE (worldwide) | Contract, hourly, 10-20 h/week We run a portfolio of 500+ sites and products, built and maintained with a team of AI agents. We need someone to check that what the agents ship actually works and feels right. You'll write the prompts that drive agent-run tests, run end-to-end checks of..."
+      ]
+    },
+    {
+      "object_id": "50713581",
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "hn_url": "https://news.ycombinator.com/item?id=50713581",
+      "points": 200,
+      "comments": 93,
+      "top_comments": [
+        "collabs: Ah haha congratulations on shipping. You are doing awesome work. At the end of the day, the author must read the work themselves. If they don't read their own text, why should anyone else, right? By using agents, authors can become more efficient and in a sense it is almost like they are writing with a ghost writer which is nothing new (and...",
+        "1612elphi: Gosh, I mean, this is cool? Sure? It does the thing you want? But I've been in this nightmare nexus for so god damn long that polishing just isn't enough anymore. I can still tell. Especially in my own generations. I just tell my agent to leave copy gaps that I can then grep (some obscure string, I use \"∑CG\") and then just write it all myself....\n  -> plorntus: I think one of the major problems with AI is it is genuinely just capable of doing too much work in one go. I know everyones discussed this to death (especially around reviewing code), but I genuinely think its going to be a problem for products...\n  -> trollbridge: I have to use a default language of “llmspeak” and then translate to en_US. Since my current app is translated to es_US and fr_CA too this isn’t that big of a burden. Incidentally machine translating anything into Spanish was unusable. The end users...",
+        "plorntus: Cool concept, I usually just get Claude (or whatever) to create a simple HTML file/artifac allowing me to annotate whatever needs annotating in a way that makes sense for the content. This allows for more flexible rendering of the content itself. For example, instead of being \"limited\" to markdown or html, it can support whatever is needed such as..."
+      ]
+    },
+    {
+      "object_id": "50715415",
+      "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+      "hn_url": "https://news.ycombinator.com/item?id=50715415",
+      "points": 60,
+      "comments": 34,
+      "top_comments": [
+        "qmarchi: How does something like this compare to agentgateway, which is built on envoy?\n  -> santiago-pl: TBH I haven't tried agentgateway myself. It looks like it is a competing project. Inference gateways (that's what I call this category) are usually quite complex and the devil is in the details. As far as I investigated GoModel stands-out with real...\n  -> verdverm: We picked GoModel over AgentGateway because of Envoy and the excessive stuff you need to get just to have things up and running. GoModel is a single binary/container and has so many more features. We use it for provider failover and traces/cost...",
+        "EDM115: I've been following this project ever since the previous post. And while I won't use it right now, I'll keep an eye on this, once I have more local AI set up and I use more providers :)\n  -> santiago-pl: That's encouraging - thank you! Feel free to share your thoughts once you give it a try",
+        "pavelmelnichuk: Shameless plug, I didn't know your existed and had been working on basically similar project called Relay, it's possibly a little larger image but has some other bells and whistles like a model I trained to categorize each request, plus laya capability etc https://github.com/anchorshell/relay Honestly it doesn't really matter that much whichever..."
+      ]
+    }
+  ]
+}
