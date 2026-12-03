@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-03",
+  "overview": "Hacker News is dominated by an urgent wave of post-quantum cryptography advisories from the NSA and updates across major network protocols like OpenSSH and WireGuard, continuing recent technical debates over infrastructure readiness. Meanwhile, the community reacts to corporate shifts in Hollywood leadership and ongoing philosophical friction around AI tooling efficacy and automation.",
+  "trends": [
+    "Urgent migration to post-quantum cryptography following new NSA and OpenSSH standards",
+    "Growing skepticism toward corporate AI scaling narratives and self-referential model loops",
+    "Friction over software engineering workflows and the limits of AI-assisted code generation",
+    "Cross-disciplinary scientific applications of AI foundation models like DeepMind's CellGemma"
+  ],
+  "spiciest_debate": {
+    "story_id": "50730556",
+    "summary": "Commenters fiercely debated the viability of launching data centers into space with SpaceX, with skeptics highlighting insurmountable thermal dissipation and orbital debris challenges while optimists defended the track record of Musk and Huang against insurmountable odds."
+  },
+  "signals": [
+    {
+      "type": "pain_point",
+      "topic": "Post-Quantum Header Bloat",
+      "summary": "Adding hybrid post-quantum key exchange algorithms significantly increases packet header sizes, creating scaling friction in high-volume environments.",
+      "story_id": "50734452"
+    },
+    {
+      "type": "consensus_shift",
+      "topic": "Coding Agent Micromanagement",
+      "summary": "Developers are shifting from viewing AI tools as autonomous force multipliers to recognizing them as intense code-review and micromanagement burdens.",
+      "story_id": "50732864"
+    },
+    {
+      "type": "debate_claim",
+      "topic": "The Bitter Lesson in Workflows",
+      "summary": "Specialized AI engineering workflows and harnesses are continuously made obsolete by raw model scaling according to the bitter lesson.",
+      "story_id": "50727922"
+    }
+  ],
+  "stories": [
+    {
+      "object_id": "50730738",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "domain": "nsa.gov",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "hn_url": "https://news.ycombinator.com/item?id=50730738",
+      "points": 1934,
+      "comments": 928,
+      "tldr": "The NSA published an advisory urging an immediate transition to post-quantum cryptography for National Security Systems.",
+      "hn_take": "Commenters debated the practical difficulties of upgrading hardware roots of trust and the merits of hybrid encryption approaches."
+    },
+    {
+      "object_id": "50728302",
+      "title": "Don't Trust People Who Talk Like This",
+      "domain": "honest-broker.com",
+      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+      "hn_url": "https://news.ycombinator.com/item?id=50728302",
+      "points": 975,
+      "comments": 421,
+      "tldr": "Ted Gioia critiques the robotic corporate jargon used by modern entertainment executives like David Ellison.",
+      "hn_take": "HN readers noted that corporate leaders naturally speak to investors in financial metrics, though many lamented the spread of soulless IP terminology into fandom."
+    },
+    {
+      "object_id": "50734452",
+      "title": "What to Make of the NSA Advisory",
+      "domain": "words.filippo.io",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "hn_url": "https://news.ycombinator.com/item?id=50734452",
+      "points": 751,
+      "comments": 219,
+      "tldr": "Filippo Valsorda breaks down the urgent implications of the NSA's latest post-quantum cryptography advisory.",
+      "hn_take": "Engineers discussed the potential exclusion of certain elliptic curves and the immediate need to adopt ML-KEM hybrids despite protocol overhead."
+    },
+    {
+      "object_id": "50735572",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "domain": "dwarkesh.com",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "hn_url": "https://news.ycombinator.com/item?id=50735572",
+      "points": 663,
+      "comments": 420,
+      "tldr": "Dwarkesh Patel argues that frontier AI labs should be legally required to publicly deploy their secret internal models before using them for recursive self-improvement.",
+      "hn_take": "Commenters expressed fatigue over endless philosophical essays on existential risk while debating the pragmatic incentives for releasing frontier models."
+    },
+    {
+      "object_id": "50736464",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "domain": "lists.zx2c4.com",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50736464",
+      "points": 645,
+      "comments": 148,
+      "tldr": "Jason Donenfeld addresses how the WireGuard project is handling recent mathematical advances and post-quantum threats.",
+      "hn_take": "The community praised the clear human tone of the update and discussed fallback options like pre-shared keys."
+    },
+    {
+      "object_id": "50726701",
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "domain": "deepmind.google",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "hn_url": "https://news.ycombinator.com/item?id=50726701",
+      "points": 571,
+      "comments": 114,
+      "tldr": "Google DeepMind introduced CellGemma, a biological foundation model designed to predict cellular reactions to medicine and accelerate cancer therapy discovery.",
+      "hn_take": "Users welcomed the practical scientific application while scrutinizing benchmark methodologies and real-world predictive reliability."
+    },
+    {
+      "object_id": "50729515",
+      "title": "Objections to \"AI\"",
+      "domain": "eugenrochko.com",
+      "url": "https://eugenrochko.com/robots",
+      "hn_url": "https://news.ycombinator.com/item?id=50729515",
+      "points": 475,
+      "comments": 694,
+      "tldr": "Eugen Rochko shares a living document detailing his ethical, environmental, and intellectual objections to using and consuming large language models.",
+      "hn_take": "Commenters felt the arguments covered well-trodden ground, falling into familiar camps regarding inevitability versus artistic exploitation."
+    },
+    {
+      "object_id": "50732864",
+      "title": "The end of freelance web development",
+      "domain": "marcarea.com",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "hn_url": "https://news.ycombinator.com/item?id=50732864",
+      "points": 445,
+      "comments": 381,
+      "tldr": "A long-time freelance web developer announces plans to shut down their business due to cheap code-generation tokens transforming development into tedious micromanagement.",
+      "hn_take": "Developers debated whether web development is truly dead or if the role has simply shifted toward broader consulting, service, and complex integration."
+    },
+    {
+      "object_id": "50730556",
+      "title": "Nvidia partners with SpaceX to launch datacenters into space",
+      "domain": "nextplatform.com",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "hn_url": "https://news.ycombinator.com/item?id=50730556",
+      "points": 399,
+      "comments": 1135,
+      "tldr": "Nvidia partnered with SpaceX to explore launching AI data centers into space to bypass terrestrial energy and opposition constraints.",
+      "hn_take": "A heated debate erupted over the physics of cooling hardware in a vacuum versus the sheer ambition of the engineering partnership."
+    },
+    {
+      "object_id": "50727922",
+      "title": "The bitter lesson ate your AI factory",
+      "domain": "zmievsa.org",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "hn_url": "https://news.ycombinator.com/item?id=50727922",
+      "points": 358,
+      "comments": 278,
+      "tldr": "An opinion piece argues that specialized AI workflows, prompt harnesses, and software factories are constantly invalidated by raw model capability scaling.",
+      "hn_take": "Engineers discussed how over-engineered abstraction layers frequently get flattened by newer, smarter base models."
+    },
+    {
+      "object_id": "50732263",
+      "title": "Apple honors Warren Buffett on their homepage",
+      "domain": "apple.com",
+      "url": "https://www.apple.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50732263",
+      "points": 313,
+      "comments": 126,
+      "tldr": "Apple updated its homepage to honor the life and legacy of investing icon Warren Buffett.",
+      "hn_take": ""
+    },
+    {
+      "object_id": "50734745",
+      "title": "OpenSSH Post-Quantum Cryptography",
+      "domain": "openssh.org",
+      "url": "https://www.openssh.org/pq.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50734745",
+      "points": 228,
+      "comments": 27,
+      "tldr": "OpenSSH documentation details its support for post-quantum key agreement algorithms and upcoming warning flags for weak connections.",
+      "hn_take": ""
+    },
+    {
+      "object_id": "50729675",
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "domain": "gamemaker.io",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "hn_url": "https://news.ycombinator.com/item?id=50729675",
+      "points": 221,
+      "comments": 232,
+      "tldr": "GameMaker adopted Godot's AI policy, ensuring that human developers remain at the forefront of code contributions and core engine maintenance.",
+      "hn_take": ""
+    },
+    {
+      "object_id": "50733552",
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "domain": "8e9f.github.io",
+      "url": "https://8e9f.github.io/amber_eye/",
+      "hn_url": "https://news.ycombinator.com/item?id=50733552",
+      "points": 213,
+      "comments": 97,
+      "tldr": "Amber Eye is an open-source Slay the Spire game engine trained via AlphaZero-style reinforcement learning to approach top-level play.",
+      "hn_take": ""
+    },
+    {
+      "object_id": "50733624",
+      "title": "Zig gets improved float parser/formatter",
+      "domain": "codeberg.org",
+      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+      "hn_url": "https://news.ycombinator.com/item?id=50733624",
+      "points": 210,
+      "comments": 50,
+      "tldr": "Zig merged a pull request implementing a new high-performance floating-point formatting and parsing algorithm.",
+      "hn_take": ""
+    }
+  ],
+  "ask_show": [
+    {
+      "object_id": "50730306",
+      "title": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
+      "hn_url": "https://news.ycombinator.com/item?id=50730306",
+      "points": 140,
+      "comments": 57,
+      "top_comments": [
+        "maxloh: What do you use for conformance and regression testing? How much of a real-world PDF test suite can it render accurately? For a PDF viewer, fidelity matters much more than rendering speed. Imagine using it to open CAD PDFs as you suggested, only to realize a few months later that sections of some files silently failed to render, by which point the...\n  -> RedMindZ: To test rendering correctness I use my own suite of about 100 PDFs that is a mix of research papers, proprietary CAD drawings from different people my father works with, technical specs, books, and few others. I compare rendering results from...",
+        "p1mrx: $60 for a closed source PDF viewer, with 1 year of updates. I wish you good luck finding customers.\n  -> deburo: Yeah unfortunately there's already a few options for fast PDF rendering, at similar prices, with plenty more features since they are mature. PDF X-Change comes to mind. It handles the linked stress PDF pretty well. EDIT: I wonder if OP is an...",
+        "wewewedxfgdf: Is PDF performance a problem?"
+      ]
+    },
+    {
+      "object_id": "50735795",
+      "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+      "hn_url": "https://news.ycombinator.com/item?id=50735795",
+      "points": 111,
+      "comments": 35,
+      "top_comments": [
+        "tehryanx: I will absolutely be giving this a try tonight. Thanks for building this!\n  -> mgechev: I would truly value your thoughts on GitHub once you try it. I am working on my routine and would love to learn from others’ practices, and make the app better",
+        "fl4regun: I'm not a guitarist but I feel like this could be handy for transcribing in general regardless of instrument.\n  -> mgechev: I opted out of transcription for now because the models I built/used struggled with distortion and I’m using it for a lot of metal/rock. It’s currently really good in extracting song instrument tracks using Meta research’s work. Also syncing of...",
+        "malavakare: super cool, what model do you use for stem extraction?"
+      ]
+    },
+    {
+      "object_id": "50730725",
+      "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+      "hn_url": "https://news.ycombinator.com/item?id=50730725",
+      "points": 92,
+      "comments": 19,
+      "top_comments": [
+        "tombert: Bastard stole my idea! In all seriousness, this seems unbelievably neat. I have a pretty fancy gaming PC that doesn't get utilized nearly enough; being able to brute force my TLA+ seems like a responsible way to use it.",
+        "senderista: Very cool idea, but maybe don't outsource both the implementation and the blog post to Claude?",
+        "0xcafefood: This is very cool. I've wondered if something similar could be done to perform model checking on an FPGA. It would probably be easier to start with Spin, where the Promela spec and logic to check it are used to produce C code. That could then be translated to Verilog."
+      ]
+    }
+  ]
+}
