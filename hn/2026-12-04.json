@@ -1,244 +1,220 @@
 {
   "date": "2026-12-04",
-  "overview": "Following yesterday's NSA post-quantum cryptographic alerts, infrastructure providers like Cloudflare and Tailscale are accelerating PQC deployments, sparking debates over vendor centralization and marketing-driven urgency. Simultaneously, the open-weight AI ecosystem is surging with massive releases like Prelude 9B and MiniMax-M4, even as broader discussions turn sharply to the societal impact of AI on labor share, military automation, and commercial PR spin.",
+  "overview": "Following recent technical anxieties over post-quantum security and open weights, today's discourse centers on mounting pushback against tech leadership and encroaching surveillance, punctuated by Jensen Huang's contentious Senate testimony and Redmond's undisclosed AI surveillance deployment. Meanwhile, the AI industry exhibits signs of financial and practical maturation, with reports of OpenAI struggling to close funding against Anthropic's public market momentum, alongside creative attempts to bypass Nvidia's hardware monopoly via CPU-offloaded inference.",
   "trends": [
-    "Rapid industry rollout of post-quantum cryptography across VPNs and CDNs following NSA alerts",
-    "Surge of competitive open-weight and open-source models challenging frontier AI labs",
-    "Heightened anxiety over AI-driven labor displacement and economic wealth concentration",
-    "Growing scrutiny of corporate disinformation and PR tactics in biotech and agriculture"
+    "Escalating political and public scrutiny on tech giants, from Nvidia executive ethics to municipal AI surveillance",
+    "Pragmatic hardware offloading strategies challenging Nvidia-dominated frontier inference costs",
+    "Investor sentiment souring on frontier lab valuations amid OpenAI capital struggles",
+    "Frustration with platform gatekeeping and aggressive permission degradation in desktop operating systems"
   ],
   "spiciest_debate": {
-    "story_id": "50745275",
-    "summary": "Commenters debate whether AI-driven productivity gains are fundamentally siphoning economic surplus from labor to capital, or whether changing demographic shifts, capital returns, and consumer-focused economic models make labor share an outdated metric."
+    "story_id": "50753804",
+    "summary": "Commenters fiercely debate whether Jensen Huang committed criminal disclosure violations that merit disbarment of his legal team and prosecution, or if the hearing was political theater destined to be neutralized by executive pardons and pragmatic backroom settlements."
   },
   "signals": [
     {
       "type": "consensus_shift",
-      "topic": "Post-Quantum Migration",
-      "summary": "Post-quantum cryptography adoption has shifted from a theoretical long-term research problem into an immediate operational imperative across edge networks and tunneling protocols.",
-      "story_id": "50750276"
+      "topic": "Frontier AI Moats",
+      "summary": "Open-weight models and enterprise pricing fatigue are actively degrading the perceived moat and exorbitant private valuations of closed foundation labs like OpenAI.",
+      "story_id": "50756365"
     },
     {
       "type": "pain_point",
-      "topic": "Terminal Tooling Lock-In",
-      "summary": "Developers embrace polished agentic multiplexers like Rex for workflow speed, but express persistent unease over adopting closed-source core terminal software in modern stacks.",
-      "story_id": "50749139"
+      "topic": "Desktop Permission Fatigue",
+      "summary": "Developers and power users are alienated by increasingly opaque and alarmist OS security dialogs that conflate productivity tool access with active malice.",
+      "story_id": "50752861"
     },
     {
       "type": "debate_claim",
-      "topic": "Open Model Distillation",
-      "summary": "Open-weight advocates argue that downstream model distillation democratizes intelligence, while frontier labs escalate anti-distillation defenses to maintain proprietary leads.",
-      "story_id": "50748168"
+      "topic": "LLM Inference Offloading",
+      "summary": "Massive frontier models can run cost-effectively by shifting financial expenditure from specialized Nvidia GPUs to high-bandwidth server DDR5 RAM.",
+      "story_id": "50751970"
     },
     {
-      "type": "consensus_shift",
-      "topic": "AI Code Generation Churn",
-      "summary": "Engineers are moving from sprawling multi-step agent pipelines toward leaner architectures, discovering that newer frontier model capabilities quickly render custom scaffolding and large codebases obsolete.",
-      "story_id": "50754860"
+      "type": "pain_point",
+      "topic": "Ecosystem Portability Limits",
+      "summary": "Engineers attempting to rewrite legacy platforms like WordPress into Rust struggle against entrenched plugin ecosystems that make clean runtime replacements impractical.",
+      "story_id": "50744619"
     }
   ],
   "stories": [
     {
-      "object_id": "50744748",
-      "title": "I wish we’d stop talking about how we’re going to cure cancer",
-      "domain": "science.org",
-      "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
-      "hn_url": "https://news.ycombinator.com/item?id=50744748",
-      "points": 1253,
-      "comments": 784,
-      "tldr": "An essay criticizes the pervasive media and corporate tendency to promise imminent cures for cancer, arguing it distorts public perception of scientific realities.",
-      "hn_take": "Commenters agree that hype gives the public false expectations, noting that biomedical incentives reward sensational claims for funding and IPOs while scientific progress remains tedious and error-prone."
+      "object_id": "50751970",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "domain": "axel-labs.com",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "hn_url": "https://news.ycombinator.com/item?id=50751970",
+      "points": 311,
+      "comments": 62,
+      "tldr": "Axel Labs demonstrated running an unmodified 748B parameter DeepSeek model at nearly 79 tokens per second using a single RTX 4090 backed by an AMD EPYC CPU and 468 GiB of host RAM.",
+      "hn_take": "Commenters noted the headline downplays the massive underlying cost of tens of thousands of dollars in high-end multi-channel server DDR5 RAM, though many cheered shifting hardware spend away from Nvidia."
     },
     {
-      "object_id": "50749376",
-      "title": "Prelude 9B open European model",
-      "domain": "openeurollm.eu",
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
-      "hn_url": "https://news.ycombinator.com/item?id=50749376",
-      "points": 836,
-      "comments": 210,
-      "tldr": "OpenEuroLLM released Prelude 9B, an open-source, unaligned base model trained across 35 languages on the European Leonardo supercomputer with complete weights, data, and logs under Apache 2.0.",
-      "hn_take": "The community celebrates a genuinely open base model that includes training data and artifacts, praising the lack of post-training alignment despite some skepticism about benchmark choices."
+      "object_id": "50752861",
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "domain": "wojciechkulik.pl",
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "hn_url": "https://news.ycombinator.com/item?id=50752861",
+      "points": 289,
+      "comments": 203,
+      "tldr": "macOS 27.3 updates its accessibility prompt flow to System & App Protection Override, presenting a multi-step security warning that power users argue causes unwarranted alarm for benign desktop utilities.",
+      "hn_take": "While power users lament the hostile UX for staple tools like Raycast, many argue the strict warnings are appropriate for non-technical users who do not realize the security implications of granting full system control."
     },
     {
-      "object_id": "50744609",
-      "title": "Cloudflare will be fully post-quantum in 2027",
-      "domain": "blog.cloudflare.com",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
-      "hn_url": "https://news.ycombinator.com/item?id=50744609",
-      "points": 790,
-      "comments": 415,
-      "tldr": "Cloudflare announced a roadmap to achieve full post-quantum cryptography coverage across its entire infrastructure and certificate ecosystem by 2027.",
-      "hn_take": "While engineers applaud the technical timeline, many express severe reservations about over-centralizing critical internet security and DNS within a single commercial vendor."
+      "object_id": "50752383",
+      "title": "Redmond WA Police secretly implemented AI mass surveillance",
+      "domain": "eastsidewatch.com",
+      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+      "hn_url": "https://news.ycombinator.com/item?id=50752383",
+      "points": 247,
+      "comments": 227,
+      "tldr": "Investigative reporting reveals the Redmond Police Department secretly activated an Axon Fusus AI-driven real-time surveillance network across city traffic cameras without public disclosure.",
+      "hn_take": "The community expressed outrage at the deception following the recent public removal of Flock cameras, though some residents defended surveillance as an effective automated deterrent against property crime."
     },
     {
-      "object_id": "50749139",
-      "title": "Rex is now available to everyone",
-      "domain": "superlogical.com",
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "hn_url": "https://news.ycombinator.com/item?id=50749139",
-      "points": 732,
-      "comments": 255,
-      "tldr": "Rex exited its private beta, releasing a native terminal and server multiplexer designed to coordinate workspaces across macOS, Linux, and iOS without waitlists.",
-      "hn_take": "Users praise its fluid multi-device connectivity and modern agent integrations, though several developers balk at the idea of using a closed-source daily driver terminal."
+      "object_id": "50745210",
+      "title": "Transferring Human Thoughts into Qwen",
+      "domain": "ruxytrace.com",
+      "url": "https://ruxytrace.com/research/thought-transfer/",
+      "hn_url": "https://news.ycombinator.com/item?id=50745210",
+      "points": 227,
+      "comments": 122,
+      "tldr": "Researchers trained a lightweight adapter to map public brain recordings directly into layer 18 of Qwen2.5-7B, decoding silent speech sentences with verbatim accuracy in over a fifth of test cases.",
+      "hn_take": "Commenters voiced sharp skepticism over the methodology and writing quality, questioning whether the public 2025 training dataset had simply contaminated Qwen's original pre-training corpus."
     },
     {
-      "object_id": "50748168",
-      "title": "How far behind are open-weight models?",
-      "domain": "sebastianraschka.com",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50748168",
-      "points": 576,
-      "comments": 460,
-      "tldr": "Sebastian Raschka analyzed the historical capability gap between open-weight and proprietary frontier models, finding open alternatives consistently lag commercial leaders by roughly 2 to 6 months.",
-      "hn_take": "Readers debate whether the gap will close through distillation and looped test-time compute, or widen if proprietary labs succeed in hardening models against distillation attacks."
+      "object_id": "50753804",
+      "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
+      "domain": "politico.com",
+      "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+      "hn_url": "https://news.ycombinator.com/item?id=50753804",
+      "points": 203,
+      "comments": 581,
+      "tldr": "Nvidia CEO Jensen Huang faced intense congressional questioning during a Senate committee appearance over foreign ties and undisclosed associations.",
+      "hn_take": "Discussions were deeply polarized over whether Huang's conduct constitutes deliberate legal violations or routine intelligence clearances handled clumsily under intense bipartisan political grandstanding."
     },
     {
-      "object_id": "50742477",
-      "title": "A fictional, and simplified, account of an AI-enabled attack",
-      "domain": "ai-killchain.airwars.org",
-      "url": "https://ai-killchain.airwars.org",
-      "hn_url": "https://news.ycombinator.com/item?id=50742477",
-      "points": 536,
-      "comments": 419,
-      "tldr": "Airwars constructed an interactive, simplified six-stage scenario depicting how machine learning algorithms automate targeting and strike decisions in modern warfare.",
-      "hn_take": "Commenters express deep unease at the diminishing role of human oversight in autonomous strikes, though some argue modern targeting still incurs fewer civilian casualties than historic carpet bombing."
+      "object_id": "50745164",
+      "title": "All software sucks (2007)",
+      "domain": "harmful.cat-v.org",
+      "url": "https://harmful.cat-v.org/software/",
+      "hn_url": "https://news.ycombinator.com/item?id=50745164",
+      "points": 198,
+      "comments": 239,
+      "tldr": "A classic 2007 manifesto from cat-v.org compiles quotes and arguments asserting that modern software complexity has degraded overall design and system reliability.",
+      "hn_take": "Commenters split between nodding along with the classic minimalist critique and mocking the extreme purism that dismisses basic foundational computing tools as harmful."
     },
     {
-      "object_id": "50746447",
-      "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
-      "domain": "grilled.media",
-      "url": "https://www.grilled.media/feed-a-bee/",
-      "hn_url": "https://news.ycombinator.com/item?id=50746447",
-      "points": 512,
-      "comments": 177,
-      "tldr": "Internal documents revealed that pesticide producer Bayer funded the Feed a Bee campaign to placate public concerns and lobby against legal restrictions on neonicotinoids.",
-      "hn_take": "The thread draws parallels to historical PR distraction campaigns like consumer recycling and tobacco lobbying, with calls for harsher regulatory penalties on deceptive public relations firms."
+      "object_id": "50756365",
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "domain": "futurism.com",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "hn_url": "https://news.ycombinator.com/item?id=50756365",
+      "points": 165,
+      "comments": 138,
+      "tldr": "OpenAI is reportedly struggling to close a downsized $20 billion funding round amid high cash burn, investor opacity concerns, and market competition following Anthropic's public market debut.",
+      "hn_take": "Users suggest OpenAI is caught between paying enterprise customers favoring cheaper open alternatives and Microsoft potentially positioning itself to acquire distressed OpenAI assets."
     },
     {
-      "object_id": "50747624",
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "object_id": "50745806",
+      "title": "Mistral Crash Dynamics, aka Crashtral",
+      "domain": "mistral.ai",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "hn_url": "https://news.ycombinator.com/item?id=50745806",
+      "points": 161,
+      "comments": 14,
+      "tldr": "Mistral unveiled Crashtral, a physics foundation model designed to predict automotive structural crash dynamics in seconds to accelerate vehicle safety design.",
+      "hn_take": "Skeptics argue finite element analysis is rarely the true engineering bottleneck and that generalized neural approximations break down quickly outside existing training distributions."
+    },
+    {
+      "object_id": "50751763",
+      "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+      "domain": "ethresear.ch",
+      "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+      "hn_url": "https://news.ycombinator.com/item?id=50751763",
+      "points": 158,
+      "comments": 60,
+      "tldr": "Vitalik Buterin outlines a hard-fork recovery roadmap to protect user assets on Ethereum through emergency wallet updates and quantum-resistant cryptographic fallbacks if bad actors acquire quantum decryption capability.",
+      "hn_take": ""
+    },
+    {
+      "object_id": "50754549",
+      "title": "Personal Finance in Claude",
+      "domain": "claude.com",
+      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "hn_url": "https://news.ycombinator.com/item?id=50754549",
+      "points": 152,
+      "comments": 149,
+      "tldr": "Anthropic introduced Personal Finance in Claude, an ad-free, read-only integration enabling users to connect bank and card accounts for conversational financial analysis and budgeting.",
+      "hn_take": ""
+    },
+    {
+      "object_id": "50756729",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "domain": "blog.google",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "hn_url": "https://news.ycombinator.com/item?id=50756729",
+      "points": 152,
+      "comments": 78,
+      "tldr": "Google outlines new initiatives and technical controls designed to bolster HTTPS connection security and root certificate handling in Chrome.",
+      "hn_take": ""
+    },
+    {
+      "object_id": "50750293",
+      "title": "Flux 3.1 Image",
+      "domain": "bfl.ai",
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "hn_url": "https://news.ycombinator.com/item?id=50750293",
+      "points": 146,
+      "comments": 44,
+      "tldr": "Black Forest Labs announced FLUX 3.1 Image, an image model capable of sub-three-second generation and editing optimized for consistent reference imagery in creative pipelines.",
+      "hn_take": ""
+    },
+    {
+      "object_id": "50746009",
+      "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
       "domain": "github.com",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "hn_url": "https://news.ycombinator.com/item?id=50747624",
-      "points": 446,
-      "comments": 150,
-      "tldr": "MiniMax unveiled MiniMax-M4, an open-weight, natively multimodal mixture-of-experts model spanning 2.74 trillion total parameters with specialized SSD KV-cache offloading.",
-      "hn_take": "Discussions focus on the engineering feats required to bypass GPU memory bottlenecks on non-standard hardware like Huawei chips, while others wait to verify benchmark validity."
-    },
-    {
-      "object_id": "50751083",
-      "title": "NixOS 26.11",
-      "domain": "nixos.org",
-      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
-      "hn_url": "https://news.ycombinator.com/item?id=50751083",
-      "points": 427,
-      "comments": 178,
-      "tldr": "The NixOS project released version 26.11 Zokor, updating tens of thousands of packages across Nixpkgs with seven months of active security support.",
+      "url": "https://github.com/giovantenne/nixorium",
+      "hn_url": "https://news.ycombinator.com/item?id=50746009",
+      "points": 137,
+      "comments": 52,
+      "tldr": "A developer shared Nixorium, an open-source tool for managing NixOS fleets across production school computer labs.",
       "hn_take": ""
     },
     {
-      "object_id": "50748433",
-      "title": "Laravel for COBOL",
-      "domain": "github.com",
-      "url": "https://github.com/pihedy/laravel-cobol",
-      "hn_url": "https://news.ycombinator.com/item?id=50748433",
-      "points": 405,
-      "comments": 124,
-      "tldr": "A GitHub repository published an implementation of modern Laravel framework architectural patterns tailored for legacy COBOL development environments.",
+      "object_id": "50746592",
+      "title": "1 in 3 Americans skip medical care in recent months due to cost, per Gallup poll",
+      "domain": "apnews.com",
+      "url": "https://apnews.com/article/healthcare-access-costs-inflation-insurance-f81241a9fa36bfc0710d5c97c1c9908a",
+      "hn_url": "https://news.ycombinator.com/item?id=50746592",
+      "points": 134,
+      "comments": 170,
+      "tldr": "A recent Gallup poll reports that one in three Americans has skipped necessary medical care in recent months due to high healthcare costs.",
       "hn_take": ""
     },
     {
-      "object_id": "50745275",
-      "title": "Workers' share of economic pie has slid to less than 50%",
-      "domain": "wsj.com",
-      "url": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236",
-      "hn_url": "https://news.ycombinator.com/item?id=50745275",
-      "points": 371,
-      "comments": 375,
-      "tldr": "A Wall Street Journal report highlights that the share of national income going to workers has fallen below 50 percent amid shifting capital concentration.",
-      "hn_take": "Commenters vigorously debate whether rapid AI automation will permanently erode white-collar compensation, calling for systemic tax and governance reforms to protect consumer spending power."
-    },
-    {
-      "object_id": "50750276",
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "domain": "tailscale.com",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
-      "hn_url": "https://news.ycombinator.com/item?id=50750276",
-      "points": 357,
-      "comments": 61,
-      "tldr": "Tailscale rolled out post-quantum hybrid key exchange in version 1.106 following recent NSA advisories regarding frontier AI cryptanalytic breakthroughs.",
-      "hn_take": ""
-    },
-    {
-      "object_id": "50747415",
-      "title": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
-      "domain": "community.adobe.com",
-      "url": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
-      "hn_url": "https://news.ycombinator.com/item?id=50747415",
-      "points": 308,
-      "comments": 220,
-      "tldr": "Adobe confirmed that official support and security servicing for perpetual standalone licenses of Acrobat Pro 2020 have ended.",
-      "hn_take": ""
-    },
-    {
-      "object_id": "50755448",
-      "title": "Qwen4-35B-A3B",
-      "domain": "huggingface.co",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "hn_url": "https://news.ycombinator.com/item?id=50755448",
-      "points": 294,
-      "comments": 54,
-      "tldr": "The Qwen team published weights for Qwen4-35B-A3B, a sparse model optimized for agentic workloads and inference efficiency across local and hosted runtimes.",
-      "hn_take": ""
-    },
-    {
-      "object_id": "50754860",
-      "title": "I quit big tech to build with AI",
-      "domain": "drawsolve.com",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "hn_url": "https://news.ycombinator.com/item?id=50754860",
-      "points": 263,
-      "comments": 152,
-      "tldr": "A hardware engineer recounts leaving Big Tech to build an engineering physics solver with coding agents, discovering that advancing frontier models allowed deleting 100k lines of pipeline glue.",
+      "object_id": "50747426",
+      "title": "Fingerprinting Chess Players by Their Move Timings",
+      "domain": "healeycodes.com",
+      "url": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
+      "hn_url": "https://news.ycombinator.com/item?id=50747426",
+      "points": 123,
+      "comments": 38,
+      "tldr": "An experiment shows titled chess players can be fingerprinted and identified with 34.1% accuracy based strictly on their move timing and clock dynamics across blitz games.",
       "hn_take": ""
     }
   ],
   "ask_show": [
     {
-      "object_id": "50742379",
-      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
-      "hn_url": "https://news.ycombinator.com/item?id=50742379",
-      "points": 263,
-      "comments": 87,
-      "top_comments": [
-        "VeejayRampay: the usual caveat being that this is a project by one dev with a few hundred stars, as opposed to a big project with immense adoption and recognition, backed by a big organization and tons of maintainers. still, good for the author trying to challenge the status quo and best of luck on the long run.\n  -> garganzol: Judging by optics and not by essence is a great way to cultivate illusion.",
-        "icauroboros: Interesting, I was looking for something like this about few months ago for my own \"write-once, read-many\" case optimized delta based store library https://github.com/icauro/Gutch, but there was not much other than lz4 and zstd. I would like to test it, if there are rust bindings for it.\n  -> nonadhocproblem: A rust version does exist, but it's based on misa77 0.6.0, which is incompatible with 0.9.0. https://github.com/paddor/m77rip It should still give you LZ4-class ratios with much faster decode than LZ4 though.\n  -> user20180120: What data point can you share with us - I would be interested to know more about your usage of lrzip for your particular use case. Do not do an apt install lrzip That will probably give you an older version of lrzip. Make sure you go and get it from...",
-        "orlp: I'm also working on a better compression algorithm. It decompresses up to 6x faster than zstd while having roughly the same compression ratio and compression speed. Especially the latter misa77 suffers on, e.g. zstd -2 compresses at 350 MB/s on lzbench on AMD (https://inikep.github.io/lzbench/), while misa77 sits at ~10 MB/s for a similar rate. My..."
-      ]
-    },
-    {
       "object_id": "50744619",
       "title": "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust",
       "hn_url": "https://news.ycombinator.com/item?id=50744619",
-      "points": 89,
+      "points": 91,
       "comments": 75,
       "top_comments": [
         "Sid_Lmao: Please note that this is still an early stage build by me and my team. Would appreciate the viewers to take a jab at this!\n  -> anonreplier: Interesting to describe a claude sub as a team\n  -> dmd: It makes no sense. Nobody - NOBODY - uses WP without plugins. Plugins are the whole point.",
         "benxh: >Written in Rust Really makes you think, what is the reason you need memory safety FOR THIS\n  -> savolai: ” PHP2Shell (October 2026) showed that every WordPress site can be compromised through the PHP runtime itself, with no plugin at fault. HyScribe keeps WordPress's data, URLs and ecosystem, and replaces the runtime with memory-safe Rust and sandboxed...\n  -> flakeoil: The main benefit is maybe not memory safety, but performance. Laravel just released Laravel Rust. Apparently they see around 18x performance improvements, and use 1/4 of the memory. You can save a lot on your servers. That is one benefit. But why...",
         "zsoltkacsandi: Wordpress became popular because of its plugin and theme ecosystem. It's kind of sad to see that some people try to ride the popularity of other software, written by LLM and built in Rust™, instead of coming up with new, original ideas that solve real problems."
-      ]
-    },
-    {
-      "object_id": "50746009",
-      "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
-      "hn_url": "https://news.ycombinator.com/item?id=50746009",
-      "points": 133,
-      "comments": 49,
-      "top_comments": [
-        "frostbyte64: https://clan.lol is another nix fleet manager.\n  -> rafram: Something with a .lol domain might be a hard sell to corporate/institutional management. I assume the reasoning was \"our thing is called Clan and the .lol is available, wouldn't that be funny?\"",
-        "Hasz: I have personally seen this idea be rebuilt about 10 different times, but I like it :) Eg MAAS, Satellite for the older, commercially relevant versions. It usually goes Netboot/PXE -> base/golden image for general config, -> some flavor off one-off customize (eg insert one user ssh keys), then boot and monitor until repeat. I think golden image...\n  -> zener79: Thanks! I'm the author, I teach in an italian high school. In early 2026 I moved the labs to NixOS. Before that I used Clonezilla and Ansible plus a lot of manual steps. Over the following months that setup slowly turned into Nixorium, and we have...",
-        "eniac111: And this is mine :) https://getbor.dev/"
       ]
     }
   ]
