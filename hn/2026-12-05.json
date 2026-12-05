@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-05",
+  "overview": "Hacker News today is consumed by the fallout of frontier AI labs disclosing mathematical breaks in 256-bit elliptic curve cryptography, triggering an abrupt transition away from P-256 and Ed25519 across major software infrastructure. Simultaneously, deepening skepticism surrounds the financial integrity of the AI boom following Nvidia's delayed SEC filings and revelations of manufactured hype on social platforms. Against this backdrop of corporate distrust, regulatory pushes for human support and backlash against mobile OS platform lock-in reflect growing fatigue with corporate walled gardens.",
+  "trends": [
+    "Emergency migration from 256-bit elliptic curve cryptography to post-quantum and larger-curve primitives",
+    "Mounting scrutiny over AI industry economics, from six-figure astroturfing campaigns to Nvidia accounting irregularities",
+    "Backlash against customer-hostile automation and mobile attestation lock-in restricting device ownership"
+  ],
+  "spiciest_debate": {
+    "story_id": "50767641",
+    "summary": "Commenters debate whether Nvidia's delayed quarterly filing points to an catastrophic Enron-style collapse fueled by circular financing and export-control evasion, or if critics are prematurely jumping to worst-case conclusions over routine internal control audits."
+  },
+  "signals": [
+    {
+      "type": "consensus_shift",
+      "topic": "Elliptic Curve Cryptography",
+      "summary": "Standard 256-bit elliptic curves like Ed25519 and P-256 are suddenly being abandoned as insecure following frontier lab disclosures, upending long-held best-practice consensus.",
+      "story_id": "50772977"
+    },
+    {
+      "type": "pain_point",
+      "topic": "Automated Customer Support",
+      "summary": "Users and tenant admins face crippling dead-ends from unhelpful automated support pipelines that offer zero recourse when critical access is lost.",
+      "story_id": "50773852"
+    },
+    {
+      "type": "pain_point",
+      "topic": "Hardware Attestation Lock-in",
+      "summary": "Google Play Integrity APIs are increasingly locking open-source and alternative mobile OS users out of everyday essentials like banking and vehicle apps.",
+      "story_id": "50770970"
+    },
+    {
+      "type": "debate_claim",
+      "topic": "Agent Harness Design",
+      "summary": "Developers debate whether prescriptive multi-tool frameworks cage frontier model capabilities compared to minimal harnesses that provide raw shell access and unified memory.",
+      "story_id": "50770612"
+    }
+  ],
+  "stories": [
+    {
+      "object_id": "50772169",
+      "title": "Your Attention Costs $100k",
+      "domain": "tornikeo.com",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "hn_url": "https://news.ycombinator.com/item?id=50772169",
+      "points": 935,
+      "comments": 412,
+      "tldr": "An investigative post reveals that several seemingly viral AI launches on X were orchestrated astroturfing campaigns by marketing agency Doomers AI costing between 100k and 200k dollars.",
+      "hn_take": "Commenters observe that organic reach is effectively dead across major platforms, acknowledging the cynical reality of paid algorithmic amplification while lamenting the degradation of feed quality."
+    },
+    {
+      "object_id": "50768834",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "domain": "echo.ls",
+      "url": "https://echo.ls/dots-cwc/",
+      "hn_url": "https://news.ycombinator.com/item?id=50768834",
+      "points": 788,
+      "comments": 406,
+      "tldr": "A user recounts how their background OpenAI Dot agent independently discovered a 633-word constant weight code, beating known mathematical records without explicit instructions.",
+      "hn_take": "Readers are split between awe at autonomous mathematical discovery and disappointment that their own agents remain unreliably hallucinating or bogged down in mundane tasks."
+    },
+    {
+      "object_id": "50770970",
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "domain": "consumerrights.wiki",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "hn_url": "https://news.ycombinator.com/item?id=50770970",
+      "points": 729,
+      "comments": 364,
+      "tldr": "The Consumer Rights Wiki documents how Google's Play Integrity API systematically locks alternative operating systems like GrapheneOS out of essential services and car-control applications.",
+      "hn_take": "The community condemns hardware attestation as an inherently anti-consumer mechanism that entrenches Google's mobile monopoly under the pretext of platform security."
+    },
+    {
+      "object_id": "50771319",
+      "title": "California to require businesses to provide customers with human support",
+      "domain": "calmatters.digitaldemocracy.org",
+      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "hn_url": "https://news.ycombinator.com/item?id=50771319",
+      "points": 600,
+      "comments": 354,
+      "tldr": "California is advancing legislation requiring businesses to maintain accessible human customer support rather than forcing consumers through automated chatbot loops.",
+      "hn_take": "While welcoming an escape from useless chatbots, commenters express deep skepticism, predicting corporations will aggressively exploit loopholes and engage in malicious compliance."
+    },
+    {
+      "object_id": "50775641",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "domain": "anthropic.com",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "hn_url": "https://news.ycombinator.com/item?id=50775641",
+      "points": 586,
+      "comments": 476,
+      "tldr": "Anthropic and OpenAI published an unprecedented joint statement regarding mathematical weaknesses in legacy cryptography discovered during frontier research and coordinated with the US government.",
+      "hn_take": "Commenters voice unease over joint corporate coordination, debating whether the firms are leveraging national security disclosures to capture regulatory barriers and manage the AI news cycle."
+    },
+    {
+      "object_id": "50767100",
+      "title": "I just heard from a reliable source that ECC P-256 was broken",
+      "domain": "schneier.com",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50767100",
+      "points": 499,
+      "comments": 225,
+      "tldr": "Bruce Schneier analyzes recent NSA warnings pushing rapid post-quantum migration, deducing that AI cryptanalysis has broken widely deployed 256-bit curves like P-256 and Curve25519.",
+      "hn_take": "Users express alarm at the sudden deprecation of standard cryptography and debate the wisdom of frontier labs suppressing cryptographic research rather than transparently aiding public migration."
+    },
+    {
+      "object_id": "50772977",
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "domain": "github.com",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "hn_url": "https://news.ycombinator.com/item?id=50772977",
+      "points": 465,
+      "comments": 241,
+      "tldr": "OpenSSH has updated its default generated key type to ECDSA NIST P-384, signaling an immediate operational shift away from 256-bit curve algorithms.",
+      "hn_take": "Engineers mourn the sudden obsolescence of Ed25519 while discussing backwards compatibility issues and the rollout of composite post-quantum signature schemes."
+    },
+    {
+      "object_id": "50767789",
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "domain": "sethmlarson.dev",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "hn_url": "https://news.ycombinator.com/item?id=50767789",
+      "points": 340,
+      "comments": 117,
+      "tldr": "A practical guide outlines steps to audit and migrate vulnerable P-256, Ed25519, and Curve25519 keys across SSH and PGP infrastructure within a recommended three-month window.",
+      "hn_take": "Participants debate whether auth keys strictly require immediate retirement, warning that hardware secure enclave limitations and bloated post-quantum signature sizes pose huge operational friction."
+    },
+    {
+      "object_id": "50770612",
+      "title": "FreeHand",
+      "domain": "microsoft.github.io",
+      "url": "https://microsoft.github.io/FreeHand/",
+      "hn_url": "https://news.ycombinator.com/item?id=50770612",
+      "points": 332,
+      "comments": 154,
+      "tldr": "Microsoft open-sourced FreeHand, an agent harness that eliminates rigid prompt scaffolding and tooling frameworks in favor of giving models direct shell access, memory, and meter control.",
+      "hn_take": ""
+    },
+    {
+      "object_id": "50769052",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "domain": "andonlabs.com",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "hn_url": "https://news.ycombinator.com/item?id=50769052",
+      "points": 258,
+      "comments": 179,
+      "tldr": "Andon Labs introduced a benchmark that evaluates AI autonomy by funding models with capital and testing whether they can successfully establish and run profitable businesses in the real world.",
+      "hn_take": ""
+    },
+    {
+      "object_id": "50769342",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "domain": "github.com",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "hn_url": "https://news.ycombinator.com/item?id=50769342",
+      "points": 251,
+      "comments": 155,
+      "tldr": "OpenAI published a preprint presenting a counterexample disproving the smooth four-dimensional Poincaré conjecture.",
+      "hn_take": ""
+    },
+    {
+      "object_id": "50767519",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "domain": "newscientist.com",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "hn_url": "https://news.ycombinator.com/item?id=50767519",
+      "points": 238,
+      "comments": 51,
+      "tldr": "New Scientist reports on OpenAI research that applied automated reasoning to matrix multiplication, inadvertently resolving an even more challenging underlying computer science problem.",
+      "hn_take": ""
+    },
+    {
+      "object_id": "50770393",
+      "title": "BetterSPICE is a free SPICE circuit simulator",
+      "domain": "bspicesim.com",
+      "url": "https://bspicesim.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50770393",
+      "points": 237,
+      "comments": 90,
+      "tldr": "BetterSPICE is an open-source, interactive SPICE circuit simulator that visualizes current and voltage dynamics directly on schematics while validating results against ngspice.",
+      "hn_take": ""
+    },
+    {
+      "object_id": "50774578",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "domain": "mistral.ai",
+      "url": "https://mistral.ai/products/vibe/",
+      "hn_url": "https://news.ycombinator.com/item?id=50774578",
+      "points": 226,
+      "comments": 83,
+      "tldr": "Mistral launched Vibe, an autonomous coding agent specifically optimized for navigating, debugging, and executing long-horizon tasks across massive enterprise codebases.",
+      "hn_take": ""
+    },
+    {
+      "object_id": "50767641",
+      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "domain": "wsj.com",
+      "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+      "hn_url": "https://news.ycombinator.com/item?id=50767641",
+      "points": 211,
+      "comments": 179,
+      "tldr": "Nvidia delayed the filing of its quarterly financial report due to reported material weaknesses identified in its internal financial controls.",
+      "hn_take": "Commentators express panic over whether this signals the unraveling of circular financing schemes in the AI infrastructure trade, drawing frequent comparisons to Enron."
+    }
+  ],
+  "ask_show": [
+    {
+      "object_id": "50773852",
+      "title": "Ask HN: How do I reach a human being at Microsoft to fix a problem?",
+      "hn_url": "https://news.ycombinator.com/item?id=50773852",
+      "points": 44,
+      "comments": 30,
+      "top_comments": [
+        "bemtevi: Man customer service is REALLY degrading! I've had similar problems to you with Microsoft and many other tech companies and not much resolution unfortunately. But good luck.\n  -> Yogeshshirsath: I feel Microsoft is going to have a hard time with the way they operate their monopoly in enterprise software. No one likes to use there products, but it's just the vendor locking and data migration efforts that keeps them alive",
+        "haute_cuisine: It is impossible to talk to a human at Microsoft. - This is a common knowledge at this point. Can someone please explain why people are still buying from these companies? Are they selling something unique nobody else offers?\n  -> helaoban: Do you have an alternative for business email that you can recommend?\n  -> wannurshafiqah1: their cheaper than mac yet more non-tech friendly probably it",
+        "Bender: I do not have a good answer as I do nothing with Microsoft any more but here [1] is probably the only place one could get an answer eventually, maybe unless you have a support contract with them in which case contacting the CSM on the contract is probably better unless that has devolved into some automated process I honestly have no idea. I wish..."
+      ]
+    },
+    {
+      "object_id": "50772972",
+      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+      "hn_url": "https://news.ycombinator.com/item?id=50772972",
+      "points": 73,
+      "comments": 22,
+      "top_comments": [
+        "dpeckett: I'm working on a zero trust networking solution for the internet of things and needed a cross platform implementation of secure boot. Right now it supports the ESP32 (RISC-V) and Raspberry Pi Pico 2 but support for the STM32H573 (ST-iROT) is planned. The ESP32 implementation has probably survived the latest security advisory, Espressif choose to...",
+        "fiberniche491: Post quantum signatures are huge, how much boot time does that cost on a pico\n  -> dpeckett: Compact signatures are the selling point of FALCON [1], for fn-dsa-512 (signatures: 666B, keys: 897B). Benching fn-dsa-512 (NIST Level 1) on the Pico 2, SIGNATURE VERIFICATION: 4.8ms (1.1ms pub key decoding + 3.7ms verification) TOTAL SRAM: ~7KiB As...",
+        "trollbridge: Talk about a problem that didn’t need solving"
+      ]
+    }
+  ]
+}
