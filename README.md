@@ -43,7 +43,7 @@ anything sensitive and **Variables** for the rest
 | `DEDUP_ENABLED`  | Variable | optional | `true` (default) to skip stories sent in the last 7 days via Actions Cache. |
 | `STATE_FILE`     | Variable | optional | Path to rolling seen-IDs JSON. Default `state/seen.json`.                  |
 | `FETCH_ARTICLES` | Variable | optional | `true` (default) to fetch article excerpts for grounded 1-line TL;DRs.     |
-| `COMMENT_TOP_K`  | Variable | optional | Number of top stories (+ spiciest debate) to fetch HN comments for. Default `8` (`0` disables). |
+| `COMMENT_TOP_K`  | Variable | optional | Number of top stories to fetch HN comments for. Default `TOP_N` (all stories; `0` disables). |
 
 ### GitHub Trending (`gh_trending.py`)
 

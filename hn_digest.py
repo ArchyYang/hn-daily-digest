@@ -15,7 +15,7 @@ Configuration is via environment variables (see README.md):
   DEDUP_ENABLED   true | false                      (default: true)
   STATE_FILE      path to rolling seen-stories JSON (default: state/seen.json)
   FETCH_ARTICLES  true | false                      (default: true)
-  COMMENT_TOP_K   stories to fetch comments for     (default: 8)
+  COMMENT_TOP_K   stories to fetch comments for     (default: TOP_N)
   ASK_SHOW_N      extra Ask/Show HN threads to mine (default: 3)
   ARCHIVE_DIR     optional dir for daily JSON archive (e.g. .data)
   LLM_REASONING_EFFORT  minimal|low|medium|high     (default: low for gemini)
@@ -1289,7 +1289,7 @@ def main() -> int:
     dedup_enabled = _env_bool("DEDUP_ENABLED", True)
     state_file = (os.environ.get("STATE_FILE") or "state/seen.json").strip()
     fetch_articles = _env_bool("FETCH_ARTICLES", True)
-    comment_top_k = _env_int("COMMENT_TOP_K", 8)
+    comment_top_k = _env_int("COMMENT_TOP_K", top_n)
     ask_show_n = _env_int("ASK_SHOW_N", 3)
     archive_dir = (os.environ.get("ARCHIVE_DIR") or "").strip()
 

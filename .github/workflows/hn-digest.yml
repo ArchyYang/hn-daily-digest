@@ -53,7 +53,7 @@ jobs:
           FETCH_MODE: ${{ vars.FETCH_MODE }}                      # optional, 24h (default) | front_page
           DEDUP_ENABLED: ${{ vars.DEDUP_ENABLED }}                # optional, default true
           FETCH_ARTICLES: ${{ vars.FETCH_ARTICLES }}              # optional, default true
-          COMMENT_TOP_K: ${{ vars.COMMENT_TOP_K }}                # optional, default 8
+          COMMENT_TOP_K: ${{ vars.COMMENT_TOP_K }}                # optional, default TOP_N (all stories)
           ASK_SHOW_N: ${{ vars.ASK_SHOW_N }}                      # optional, default 3
           ARCHIVE_DIR: .data
           # --- Email (SMTP) ---
