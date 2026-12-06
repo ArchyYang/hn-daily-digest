@@ -40,6 +40,7 @@ from hn_digest import (
     extract_domain,
     fetch_ask_show_stories,
     fetch_story_comments,
+    loads_llm_json,
     send_email,
     strip_html,
 )
@@ -585,8 +586,7 @@ def build_weekly_prompt(
 def parse_weekly_summary(content: str) -> dict:
     """Parse weekly structured JSON safely with graceful fallbacks."""
     try:
-        start, end = content.index("{"), content.rindex("}") + 1
-        obj = json.loads(content[start:end])
+        obj = loads_llm_json(content)
     except (ValueError, json.JSONDecodeError):
         return {
             "week_in_one_take": content,

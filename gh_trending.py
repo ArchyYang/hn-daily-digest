@@ -38,6 +38,7 @@ from hn_digest import (
     _env_int,
     call_llm,
     load_seen_ids,
+    loads_llm_json,
     save_seen_ids,
     send_email,
     strip_html,
@@ -393,10 +394,9 @@ def build_llm_prompt(
 
 
 def parse_summary(content: str) -> dict:
-    """Parse structured JSON response from the LLM; tolerate stray text."""
+    """Parse structured JSON response from the LLM; tolerate minor glitches."""
     try:
-        start, end = content.index("{"), content.rindex("}") + 1
-        obj = json.loads(content[start:end])
+        obj = loads_llm_json(content)
     except (ValueError, json.JSONDecodeError):
         return {
             "overview": content,

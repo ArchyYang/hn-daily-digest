@@ -998,6 +998,59 @@ def call_llm(
     raise SystemExit(last_error)
 
 
+def _repair_json_text(text: str) -> str:
+    """Repair common single-token LLM JSON glitches (mismatched ]/}, trailing commas)."""
+    out: list[str] = []
+    stack: list[str] = []
+    in_string = False
+    escaped = False
+    matching = {"{": "}", "[": "]"}
+
+    for ch in text:
+        if in_string:
+            out.append(ch)
+            if escaped:
+                escaped = False
+            elif ch == "\\":
+                escaped = True
+            elif ch == '"':
+                in_string = False
+            continue
+
+        if ch == '"':
+            in_string = True
+            out.append(ch)
+        elif ch in matching:
+            stack.append(matching[ch])
+            out.append(ch)
+        elif ch in {"}", "]"}:
+            if stack:
+                expected = stack.pop()
+                out.append(expected)
+            else:
+                out.append(ch)
+        else:
+            out.append(ch)
+
+    repaired = "".join(out)
+    # Remove trailing commas before closing } or ].
+    repaired = re.sub(r",\s*([}\]])", r"\1", repaired)
+    return repaired
+
+
+def loads_llm_json(content: str) -> dict:
+    """Extract and parse a JSON object from LLM output, repairing minor syntax glitches."""
+    start, end = content.index("{"), content.rindex("}") + 1
+    snippet = content[start:end]
+    try:
+        obj = json.loads(snippet)
+    except json.JSONDecodeError:
+        obj = json.loads(_repair_json_text(snippet))
+    if not isinstance(obj, dict):
+        raise ValueError("LLM JSON root is not an object")
+    return obj
+
+
 def summarize_with_llm(
     stories: list[dict],
     spiciest: dict | None = None,
@@ -1011,14 +1064,18 @@ def summarize_with_llm(
         recent_archives=recent_archives,
     )
     content = call_llm(system, user)
+    try:
+        loads_llm_json(content)
+    except (ValueError, json.JSONDecodeError):
+        print("LLM returned invalid JSON; retrying once...", file=sys.stderr)
+        content = call_llm(system, user)
     return parse_summary(content)
 
 
 def parse_summary(content: str) -> dict:
-    """Parse the LLM response into structured summary fields; tolerate stray text."""
+    """Parse the LLM response into structured summary fields; tolerate minor glitches."""
     try:
-        start, end = content.index("{"), content.rindex("}") + 1
-        obj = json.loads(content[start:end])
+        obj = loads_llm_json(content)
     except (ValueError, json.JSONDecodeError):
         return {
             "overview": content,

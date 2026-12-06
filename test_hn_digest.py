@@ -523,6 +523,27 @@ class TestSummaryParsingAndRendering(unittest.TestCase):
         self.assertIsNone(parsed["spiciest_debate"])
         self.assertEqual(parsed["stories"], {})
 
+    def test_parse_summary_repairs_mismatched_bracket_and_trailing_comma(self):
+        # Exact glitch emitted by Gemini: `]` closing an object instead of `}`, plus trailing comma.
+        broken = (
+            '{\n'
+            '  "overview": "Pragmatic AI vs hype [2026].",\n'
+            '  "trends": ["Local LLMs",],\n'
+            '  "spiciest_debate": {\n'
+            '    "story_id": "50783316",\n'
+            '    "summary": "Debate over local models."\n'
+            '  ],\n'
+            '  "stories": [\n'
+            '    {"story_id": "50783316", "tldr": "Local models work.", "hn_take": "Mixed views."}\n'
+            '  ]\n'
+            '}'
+        )
+        parsed = hn_digest.parse_summary(broken)
+        self.assertEqual(parsed["overview"], "Pragmatic AI vs hype [2026].")
+        self.assertEqual(parsed["trends"], ["Local LLMs"])
+        self.assertEqual(parsed["spiciest_debate"]["story_id"], "50783316")
+        self.assertEqual(parsed["stories"]["50783316"]["hn_take"], "Mixed views.")
+
     def test_render_html_and_text_include_enrichment_and_debate(self):
         stories = [
             {
