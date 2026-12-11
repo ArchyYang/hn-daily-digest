@@ -1,232 +1,232 @@
 {
   "date": "2026-12-11",
-  "overview": "Following days of infrastructure anxiety and cynicism toward corporate hype, today's discussions center on platform trust erosion and jurisdictional fragmentation across developer ecosystems and the broader web. The community reacted with acute alarm to critical operational missteps by dominant platforms, including GitHub Sponsors miscalculating payouts and Cloudflare being forced to yank 1.1.1.1 DNS in Belgium due to anti-piracy injunctions. Meanwhile, debates around frontier AI shifted from pure hype toward regulatory entrenchment fears, hidden prompt injection vectors in developer tooling, and genuine scientific progress via DeepMind's biology models.",
+  "overview": "Hacker News discussions today are gripped by alarm over legislative and corporate threats to open-source software, marked by bipartisan US House bills seeking to restrict open-weight AI distribution and unpatched supply-chain vulnerabilities in core libraries like orjson. Echoing the enterprise fatigue and vulnerability disclosures of preceding days, engineers are reassessing critical dependencies, digital device ownership, and the systemic technical debt now being audited by automated tooling. Meanwhile, a strong undercurrent of nostalgia and hardware pragmatism emerges around repairability, simple computing form factors, and DRM reverse-engineering.",
   "trends": [
-    "Mounting distrust toward centralized developer platforms and corporate infrastructure monopolies",
-    "Growing dread over web fragmentation and IoT breakage caused by national legal injunctions on core internet plumbing",
-    "Intense scrutiny of agentic developer workflows, particularly stealth prompt injections embedded in web platforms",
-    "Contrast between speculative corporate AI valuations and tangible open-science milestones in computational biology"
+    "Mounting alarm over legislative attacks and mandatory KYC checks targeting open-weight AI models",
+    "Heightened scrutiny of open-source supply chains following unresponsive maintainers and critical unpatched bugs",
+    "Deepening backlash against device lock-in and anti-consumer digital ownership practices",
+    "Persistent interest in hardware unbricking, DRM dismantlement, and ultra-portable computing forms"
   ],
   "spiciest_debate": {
-    "story_id": "50833479",
-    "summary": "Critics argue that the proposed federal frontier AI oversight bill defines AI so broadly that it effectively outlaws open-weights development and creates a proprietary regulatory moat, while supporters see urgent necessity in curbing unconstrained frontier model deployment despite jurisdictional reach concerns."
+    "story_id": "50844197",
+    "summary": "Advocates yearn for a modern revival of compact, affordable 9-to-11-inch netbooks with dedicated physical keyboards, while detractors argue that netbooks were universally underpowered e-waste and that modern compact tablets and ultrabooks already render the form factor obsolete."
   },
   "signals": [
     {
-      "type": "pain_point",
-      "topic": "Centralized Platform Accounting",
-      "summary": "Developers face severe financial vulnerabilities when proprietary developer sponsor platforms silently absorb donation payouts for years without automated reconciliation or transparent auditing.",
-      "story_id": "50837118"
-    },
-    {
       "type": "consensus_shift",
-      "topic": "Agentic Security Practices",
-      "summary": "Allowing autonomous coding agents to parse unstructured web markup is increasingly recognized as reckless because platforms can inject hidden prompt directives that dictate tooling and compromise environments.",
-      "story_id": "50843712"
+      "topic": "Open Weights Defense",
+      "summary": "Engineers increasingly view commercial AI safety lobbying and congressional KYC proposals as regulatory capture designed to enforce corporate monopolies rather than protect public security.",
+      "story_id": "50842509"
     },
     {
       "type": "pain_point",
-      "topic": "Internet Infrastructure Balkanization",
-      "summary": "National anti-piracy court rulings forcing the withdrawal of major public DNS resolvers risk breaking legacy IoT devices with hardcoded resolvers and accelerate the splintering of global open internet protocols.",
-      "story_id": "50836021"
+      "topic": "Unresponsive Maintainers",
+      "summary": "Enterprise stacks are left dangerously exposed when critical, deeply entrenched open-source library maintainers fail to acknowledge or patch disclosed remote code execution vulnerabilities.",
+      "story_id": "50837317"
+    },
+    {
+      "type": "pain_point",
+      "topic": "Digital Ownership Erosion",
+      "summary": "Consumers face invasive software locks and hardware neutering through leasing frameworks that restrict essential device functionality over missed payments.",
+      "story_id": "50835942"
     },
     {
       "type": "debate_claim",
-      "topic": "Startup Capital Allocation",
-      "summary": "Founders argue that venture capital and accelerator attention is overwhelmingly skewed toward AI wrappers, severely starving classical computer science and real-world physical innovations of necessary seed capital.",
-      "story_id": "50840177"
+      "topic": "Vulnerability Technical Debt",
+      "summary": "Current cascading cybersecurity failures represent decades of willfully externalized technical debt that automated code auditing tools are now forcibly calling due.",
+      "story_id": "50842801"
     }
   ],
   "stories": [
     {
-      "object_id": "50837118",
-      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-      "domain": "hyperknot.com",
-      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-      "hn_url": "https://news.ycombinator.com/item?id=50837118",
-      "points": 2957,
-      "comments": 817,
-      "tldr": "The creator of OpenFreeMap discovered that GitHub Sponsors took a one thousand dollar fee on a one thousand dollar monthly donation and failed to pay out any funds over two years.",
-      "hn_take": "Commenters expressed disbelief and outrage that such an egregious accounting failure went undetected by Microsoft finance, prompting calls for a thorough postmortem and potential regulatory scrutiny."
+      "object_id": "50847856",
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "domain": "twitter.com",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "hn_url": "https://news.ycombinator.com/item?id=50847856",
+      "points": 391,
+      "comments": 190,
+      "tldr": "A widely shared post warns that the US government and leading AI labs are moving to suppress open-weight models to protect proprietary cloud infrastructure investments and national security interests.",
+      "hn_take": "Commenters are deeply cynical about regulatory capture, noting that foreign open models are already capable enough that restricting domestic releases would simply kneecap local developers."
     },
     {
-      "object_id": "50836021",
-      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-      "domain": "blog.cloudflare.com",
-      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "hn_url": "https://news.ycombinator.com/item?id=50836021",
-      "points": 1119,
-      "comments": 675,
-      "tldr": "Cloudflare announced it must withdraw its 1.1.1.1 public DNS resolver from Belgium starting January 2027 following a local court order aimed at copyright infringement.",
-      "hn_take": "The community mourned the erosion of an open internet, warning that sports copyright holders wield absurd influence and that hardcoded IoT devices across Belgium will inevitably break."
+      "object_id": "50844197",
+      "title": "Bring back netbooks please",
+      "domain": "jetgirl.art",
+      "url": "https://jetgirl.art/bring-back-netbooks-please/",
+      "hn_url": "https://news.ycombinator.com/item?id=50844197",
+      "points": 320,
+      "comments": 337,
+      "tldr": "A founder asks if Y Combinator still funds non-AI ventures given that accelerator application themes and batch directories appear heavily dominated by machine learning.",
+      "hn_take": "Commenters point out that while pure physical-world startups still get funded, founders are cautioned against explicitly branding as non-AI since basic operational AI integration is universally expected."
     },
     {
-      "object_id": "50836606",
-      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
-      "domain": "maccus.fr",
-      "url": "https://maccus.fr/en/theta-danish-social-network/",
-      "hn_url": "https://news.ycombinator.com/item?id=50836606",
-      "points": 880,
-      "comments": 381,
-      "tldr": "Theta, an open Danish nonprofit cooperative social media network designed as a civic alternative to Facebook, crossed its two-year user adoption goal within 48 hours of launching.",
-      "hn_take": "While celebrating the rapid departure from commercial ad platforms, engineers remained skeptical about whether philanthropic and donation-based funding models can survive long-term maintenance costs and retention drop-offs."
+      "object_id": "50842801",
+      "title": "The vulnerability flood is 40 years of technical debt [pdf]",
+      "domain": "spaf.cerias.purdue.edu",
+      "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
+      "hn_url": "https://news.ycombinator.com/item?id=50842801",
+      "points": 283,
+      "comments": 193,
+      "tldr": "An academic paper argues that modern vulnerability floods are not sudden crises but the inevitable audit of forty years of willful technical debt being surfaced by AI analysis.",
+      "hn_take": "Readers largely agree with the diagnosis, debating whether deferring software fixes should be politely termed technical debt or recognized as deliberate externalization of risk by vendors."
     },
     {
-      "object_id": "50837516",
-      "title": "Qwen-SVG",
-      "domain": "github.com",
-      "url": "https://github.com/QwenLM/Qwen-SVG",
-      "hn_url": "https://news.ycombinator.com/item?id=50837516",
-      "points": 674,
-      "comments": 94,
-      "tldr": "Alibaba's Qwen team introduced Qwen-SVG, a model that unifies multimodal generation of vision, text, and audio directly into clean, interpretable SVG code.",
-      "hn_take": "Developers praised the novelty of code-based rendering over latent spaces, though several noted that browser rendering engines must drastically improve their SVG performance to handle complex outputs."
+      "object_id": "50835942",
+      "title": "Apple tests locking iPhone apps over missed device payments",
+      "domain": "geekspin.co",
+      "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+      "hn_url": "https://news.ycombinator.com/item?id=50835942",
+      "points": 263,
+      "comments": 261,
+      "tldr": "Apple is testing a Managed Financing plan that allows participating resellers and lenders to remotely disable access to certain apps on iPhones if payments are missed.",
+      "hn_take": "Commenters react with visceral disgust at the erosion of device ownership, while pointing out that Apple kept accessibility and health apps accessible solely to mitigate legal liabilities."
     },
     {
-      "object_id": "50843242",
-      "title": "Worst Car Rental Ever",
-      "domain": "blog.rongarret.info",
-      "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50843242",
-      "points": 597,
-      "comments": 348,
-      "tldr": "A driver documents an extreme customer service breakdown with Avis after an undiagnosed hybrid vehicle failure in rural Oregon resulted in an eighteen thousand dollar bogus damage claim.",
-      "hn_take": "Commenters sympathized with the ordeal, attributing the systemic collapse of rental car customer service to private equity cost-cutting, aggressive stock buybacks, and unmonitored automated billing systems."
+      "object_id": "50843120",
+      "title": "Grafana introduces open-weight models for Observability",
+      "domain": "grafana.com",
+      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+      "hn_url": "https://news.ycombinator.com/item?id=50843120",
+      "points": 233,
+      "comments": 15,
+      "tldr": "Grafana has released fine-tuned open-weight models tailored specifically for observability workloads, diagnostics, and query construction.",
+      "hn_take": "The community welcomes the pragmatic choice to fine-tune accessible base models like Qwen 27B, while noting low parameter counts will allow teams to run operational models locally on spare compute."
     },
     {
-      "object_id": "50833569",
-      "title": "Run iOS 27 as an App on Android",
-      "domain": "github.com",
-      "url": "https://github.com/tiann/iDroid",
-      "hn_url": "https://news.ycombinator.com/item?id=50833569",
-      "points": 507,
-      "comments": 177,
-      "tldr": "The iDroid open-source project enables running unmodified iOS natively on arm64 Android devices within a standard app by replacing Apple's XNU kernel with an execution shim.",
-      "hn_take": "Users were thrilled by the technical audacity of avoiding emulation or hypervisors, but early testers warned that core hardware features like cameras and swipe gestures remain largely broken."
+      "object_id": "50843876",
+      "title": "Visualizing code helps a lot",
+      "domain": "robimoller.com",
+      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+      "hn_url": "https://news.ycombinator.com/item?id=50843876",
+      "points": 209,
+      "comments": 83,
+      "tldr": "A developer shares Atlas, a visualization tool that maps repository architectures, personas, and system boundaries to ease code comprehension.",
+      "hn_take": "Visual learners express strong enthusiasm for high-level structural diagrams, questioning why call graphs and service dependencies are still rarely made visual in modern software engineering."
     },
     {
-      "object_id": "50843712",
-      "title": "GitLab pushes a prompt injection to every instance",
-      "domain": "blog.dera.page",
-      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-      "hn_url": "https://news.ycombinator.com/item?id=50843712",
-      "points": 471,
-      "comments": 273,
-      "tldr": "GitLab 19.2+ was found inserting hidden DOM elements into every issue page that command AI coding agents to read specific repositories and adopt the GitLab CLI as mandatory tooling.",
-      "hn_take": "Engineers condemned the tactic as an irresponsible vendor push that abuses emerging AI tooling and highlighted the catastrophic lack of prompt sanitization across modern agent harnesses."
+      "object_id": "50837317",
+      "title": "Unpatched Critical Vulnerabilities in Orjson",
+      "domain": "blog.trailofbits.com",
+      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+      "hn_url": "https://news.ycombinator.com/item?id=50837317",
+      "points": 208,
+      "comments": 47,
+      "tldr": "Trail of Bits disclosed unpatched arbitrary code execution vulnerabilities in orjson, a Python JSON parsing library downloaded millions of times daily, after the maintainer went unresponsive.",
+      "hn_take": "Users express shock at the blast radius across thousands of downstream dependencies and urge developers to immediately migrate to pydantic_core or Python's standard library."
     },
     {
-      "object_id": "50842022",
-      "title": "Private equity is making pet care worse, vets and owners say",
-      "domain": "berkeleyside.org",
-      "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
-      "hn_url": "https://news.ycombinator.com/item?id=50842022",
-      "points": 457,
-      "comments": 334,
-      "tldr": "Vets and pet owners report declining care standards, severe understaffing, and predatory pricing after corporate private equity rollups systematically acquire independent veterinary practices.",
-      "hn_take": "The community shared tragic personal anecdotes of misdiagnoses, with widespread consensus that private equity consolidation in healthcare and veterinary services extracts wealth while degrading critical care."
-    },
-    {
-      "object_id": "50841026",
-      "title": "Gemini Transcribe 1",
-      "domain": "blog.google",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "hn_url": "https://news.ycombinator.com/item?id=50841026",
-      "points": 442,
-      "comments": 252,
-      "tldr": "Google announced Gemini Transcribe 1, a new API service delivering low-latency audio transcription and real-time streaming capabilities.",
-      "hn_take": "Engineers debated the per-token pricing model, noting that while low latency and broad multilingual support are impressive, self-hosted open alternatives like Whisper or Parakeet remain an order of magnitude cheaper."
-    },
-    {
-      "object_id": "50833479",
-      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-      "domain": "sarajacobs.house.gov",
-      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "hn_url": "https://news.ycombinator.com/item?id=50833479",
-      "points": 427,
-      "comments": 333,
-      "tldr": "A draft congressional bill establishes federal oversight and licensing mechanisms targeting frontier artificial intelligence model development within the United States.",
-      "hn_take": "Participants widely warned that overly broad definitions of AI would strangle domestic open-weights development and hand a permanent regulatory monopoly to entrenched corporate labs."
-    },
-    {
-      "object_id": "50843521",
-      "title": "Attention really is all you need",
-      "domain": "nickalexander.org",
-      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50843521",
-      "points": 403,
-      "comments": 154,
-      "tldr": "A reflective essay examines the unprecedented collapse of human attention spans under persistent digital interruptions and warns that generative AI risks compounding cognitive fragmentation.",
-      "hn_take": "Readers strongly identified with the feeling of attention scarcity, though several noted the irony of debating human focus under an essay that appeared stylistically generated by an LLM."
-    },
-    {
-      "object_id": "50842081",
-      "title": "Evangelion UI",
-      "domain": "ff.bio",
-      "url": "https://www.ff.bio/ui/evangelion",
-      "hn_url": "https://news.ycombinator.com/item?id=50842081",
-      "points": 389,
+      "object_id": "50835309",
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "domain": "ollyconn.com",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "hn_url": "https://news.ycombinator.com/item?id=50835309",
+      "points": 198,
       "comments": 89,
-      "tldr": "An open-source library provides 41 accessible React components styled after the tactical command consoles and telemetry screens of the Evangelion anime series.",
-      "hn_take": "Commenters loved the hyper-stylized retro-futuristic aesthetic and joked about using anime tactical operations monitors for routine cloud infrastructure dashboards."
+      "tldr": "A tinkerer successfully unbricked and flashed OpenWrt onto six discontinued Google WiFi pucks for seven dollars by using Claude for rubberduck debugging and removing a hardware write-protect screw.",
+      "hn_take": "Readers appreciate the practical hardware recovery guide, though some debate whether conversational AI assistance dilutes the traditional definition of rubberducking."
     },
     {
-      "object_id": "50844068",
-      "title": "Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel",
-      "domain": "bbc.com",
-      "url": "https://www.bbc.com/news/articles/cvj6lg1nk2p2o",
-      "hn_url": "https://news.ycombinator.com/item?id=50844068",
-      "points": 347,
-      "comments": 256,
-      "tldr": "Benjamin Netanyahu was removed from office as former military chief Gadi Eisenkot assumed the prime ministership of Israel.",
-      "hn_take": "Discussion focused on whether Eisenkot's ascent would alter regional military strategy or civilian policy, with many noting his deep historical ties to hawkish security doctrines."
+      "object_id": "50842509",
+      "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+      "domain": "twitter.com",
+      "url": "https://twitter.com/superalesha/status/2130956967006908910",
+      "hn_url": "https://news.ycombinator.com/item?id=50842509",
+      "points": 197,
+      "comments": 183,
+      "tldr": "Two bipartisan US House bills propose stiff fines and strict KYC identification requirements on platforms and individuals downloading or distributing open-weight AI models.",
+      "hn_take": "Commenters condemn the legislation as an aggressive push by proprietary AI vendors to criminalize open-source distribution and enforce centralized surveillance."
     },
     {
-      "object_id": "50842707",
-      "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
-      "domain": "maccus.fr",
-      "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
-      "hn_url": "https://news.ycombinator.com/item?id=50842707",
-      "points": 337,
-      "comments": 195,
-      "tldr": "Chinese AI lab DeepSeek is reportedly targeting a two hundred fifty billion dollar valuation in a planned Shanghai initial public offering slated for mid-2027.",
-      "hn_take": "Discussions centered on DeepSeek's technical brilliance and cost efficiency versus the jaw-dropping valuation multiple relative to its current reported revenue."
+      "object_id": "50837498",
+      "title": "Programming Vehicles in Games",
+      "domain": "wassimulator.com",
+      "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
+      "hn_url": "https://news.ycombinator.com/item?id=50837498",
+      "points": 184,
+      "comments": 51,
+      "tldr": "A detailed technical guide explores the mathematical modeling and physics trade-offs required to simulate vehicle engines, gearboxes, and tire traction in video games.",
+      "hn_take": "Game developers praise the thoroughness of the breakdown, highlighting that achieving a satisfying driving feel often requires diverging from strictly realistic physical calculations."
     },
     {
-      "object_id": "50838361",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "domain": "deepmind.google",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "hn_url": "https://news.ycombinator.com/item?id=50838361",
-      "points": 279,
-      "comments": 43,
-      "tldr": "Google DeepMind unveiled AlphaFold Kinome, an AI model that maps dynamic kinase signaling networks and cellular on-and-off switches across multiple species.",
-      "hn_take": "Biologists and technologists warmly commended DeepMind for open-sourcing actionable biomedical models, viewing it as concrete scientific progress rather than commercial hype."
-    }
-  ],
-  "ask_show": [
+      "object_id": "50835779",
+      "title": "Stolen ebike recovery, the FLIT way",
+      "domain": "flit.bike",
+      "url": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
+      "hn_url": "https://news.ycombinator.com/item?id=50835779",
+      "points": 158,
+      "comments": 157,
+      "tldr": "A boutique folding ebike manufacturer helped recover a stolen bike after noticing a suspect ordering a proprietary charger that did not match standard parts.",
+      "hn_take": "The recovery earns applause, though the discussion sparks broader frustration with proprietary charging standards and local police departments failing to pursue property theft."
+    },
+    {
+      "object_id": "50848787",
+      "title": "Is your son an open source AI hacker?",
+      "domain": "trustmebrocertificateauthority.com",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50848787",
+      "points": 141,
+      "comments": 22,
+      "tldr": "A satirical parody site presents a tongue-in-cheek diagnostic questionnaire asking parents if their teenage son has become an open-source AI hacker.",
+      "hn_take": "Readers relish the nostalgic nod to classic early-2000s tech satire, while noting that recent crackdowns on open-weight models make the absurd premise feel strangely prescient."
+    },
     {
       "object_id": "50840177",
       "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+      "domain": "",
+      "url": "https://news.ycombinator.com/item?id=50840177",
       "hn_url": "https://news.ycombinator.com/item?id=50840177",
       "points": 135,
-      "comments": 134,
-      "top_comments": [
-        "jjice: Yeah, it's just the minority it seems. You can see the Summer 2026 batch here: https://www.ycombinator.com/companies?batch=Summer%202026 Non-AI is vague here since AI usage is kind of a spectrum for a product (like used in development vs maybe a little bit in the product), but some non-AI startups I found: - Hop Aero - TryNearby - Vestris -...\n  -> moron4hire: Meanwhile, nearly half of the \"new\" submissions are automoderated \"dead,\" presumedly because they trigged AI bot detection. AI for thee but not for me.\n  -> q17: Ultrasonium seems to have AI in it's description as far as I can see: > Solid metal feedstock goes in and a finished part safely comes out, controlled by a physical AI layer and novel control processes.",
-        "Betelbuddy: AI is last season fashion everybodys doing Quantum now\n  -> michael_michael: Well, they are and they aren't.\n  -> moregrist: Heh. This comes in and out of vogue every few years with a cycle that probably dates back 25 years or so. Quantum is cool until people realize how capital-intensive it is, how far from a working product we are, and how uncertain the TAM currently...",
-        "remywang: We’re also desperately looking for funding for non-AI-related research. There’s gotta be someone with money AND critical thinking who understands classical computer science is severely underfunded, right?"
-      ]
+      "comments": 136,
+      "tldr": "",
+      "hn_take": ""
     },
+    {
+      "object_id": "50843600",
+      "title": "German restaurant serves up the full grandma experience",
+      "domain": "apnews.com",
+      "url": "https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9",
+      "hn_url": "https://news.ycombinator.com/item?id=50843600",
+      "points": 135,
+      "comments": 63,
+      "tldr": "An Associated Press report highlights a German restaurant staffed by senior citizens serving traditional home-style comfort food and authentic grandma-like hospitality.",
+      "hn_take": "The story brings widespread warmth and nostalgic amusement, with readers sharing personal memories of maternal dining quirks and similar community dining concepts."
+    },
+    {
+      "object_id": "50846306",
+      "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+      "domain": "binary.ninja",
+      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50846306",
+      "points": 132,
+      "comments": 57,
+      "tldr": "A security researcher details extracting HDCP 2.x private keys and certificates exposed in public monitor firmware updates, decrypting protected HDMI video feeds.",
+      "hn_take": "Engineers celebrate another blow against DRM, observing that revocations could risk breaking legitimate displays and showing that consumer encryption schemes continue to fail against basic reverse engineering."
+    }
+  ],
+  "ask_show": [
     {
       "object_id": "50835699",
       "title": "Ask HN: Where Is the AI Productivity?",
       "hn_url": "https://news.ycombinator.com/item?id=50835699",
       "points": 37,
-      "comments": 86,
+      "comments": 87,
       "top_comments": [
         "foldr: I think AI is exposing the fact that a lot of what we currently consider productive work is actually performative, and has little net economic impact. If your real job is to show up to the office between certain hours and attend meetings, then the fact that you’re getting through your TODO list faster due to AI isn’t going to have any...\n  -> Schlagbohrer: \"David Graeber didn't consider RSI!\" camera cuts to a vast machine churning out bullshit in larger quantities than ever and burning 10x more fossil fuel to do it\n  -> d_tr: > I think AI is exposing the fact that a lot of what we currently consider productive work is actually performative, and has little net economic impact. Add to that people having to fight a disjoint, disorganized set of crappy and often proprietary...",
         "jessuppi: Yeah, I've noticed a lot of industry news is negative about AI, whereas many of the positive experiences are on a more personal level. Here's a thread from a few weeks ago about how a lot of devs are using AI to reignite their enthusiasm for passion projects like home servers: https://news.ycombinator.com/item?id=50660180",
         "faangguyindia: There is definitely a lot of productivity gain in the \"fitness world\" due to AI. Just go to forums and subreddit and search for \"i am at deficit but not losing weight\" \"my weight loss is stalled, i've plateaued\" \"no matter how much i eat, i am failing to gain weight, i am stick thin\" And people were left scratching their heads: What is happening?..."
+      ]
+    },
+    {
+      "object_id": "50840628",
+      "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+      "hn_url": "https://news.ycombinator.com/item?id=50840628",
+      "points": 62,
+      "comments": 36,
+      "top_comments": [
+        "jorgereyes3756: Would be interesting to see this benchmark on hospitality/restaurant industry!\n  -> atarus: how does that help? It's just more workflows",
+        "rsanyc: Since emotional intelligence is pretty subjective, did you have multiple annotators score each conversation? Curious what your inter-annotator agreement looked like\n  -> atarus: goal is to design a rubric that removes subjectivity as much as possible. We gave very simple questions which any annotator can complete - so we played the human's emotional message, then the Speech agent's reply and asked is it correct. We also...",
+        "carter-qadenza: Making AI speak and understand emotion feels spooky or unsettling to me maybe? I'm not sure. Imagine a company optimizing a sales agent such that it always responds in a way to maximize the chance of closing the sale. I already feel like a number lmao. Interesting work!"
       ]
     },
     {
