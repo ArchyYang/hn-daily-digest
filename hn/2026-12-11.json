@@ -1,232 +1,232 @@
 {
   "date": "2026-12-11",
-  "overview": "Hacker News discussions today are gripped by alarm over legislative and corporate threats to open-source software, marked by bipartisan US House bills seeking to restrict open-weight AI distribution and unpatched supply-chain vulnerabilities in core libraries like orjson. Echoing the enterprise fatigue and vulnerability disclosures of preceding days, engineers are reassessing critical dependencies, digital device ownership, and the systemic technical debt now being audited by automated tooling. Meanwhile, a strong undercurrent of nostalgia and hardware pragmatism emerges around repairability, simple computing form factors, and DRM reverse-engineering.",
+  "overview": "Hacker News sentiment today is marked by acute hostility toward regulatory capture by frontier AI labs and severe anxiety surrounding critical digital infrastructure. Expanding on multi-day themes of vulnerability fatigue and AI cynicism, developers are furious over proposed legislation threatening open-weight models and the persistent radio silence following major enterprise supply-chain breaches. Concurrently, privacy advocates sound alarms over covert federal surveillance expansions slipped into defense funding bills.",
   "trends": [
-    "Mounting alarm over legislative attacks and mandatory KYC checks targeting open-weight AI models",
-    "Heightened scrutiny of open-source supply chains following unresponsive maintainers and critical unpatched bugs",
-    "Deepening backlash against device lock-in and anti-consumer digital ownership practices",
-    "Persistent interest in hardware unbricking, DRM dismantlement, and ultra-portable computing forms"
+    "Intense backlash against frontier AI labs lobbying for regulatory moats against open-source models",
+    "Escalating distrust of enterprise cloud security following major corporate breach cover-ups and passport system leaks",
+    "Growing community mobilization around P2P decentralization to evade copyright, corporate, and surveillance controls",
+    "Weariness toward AI hype narratives, synthetic media quality, and intrusive command-line monetization"
   ],
   "spiciest_debate": {
-    "story_id": "50844197",
-    "summary": "Advocates yearn for a modern revival of compact, affordable 9-to-11-inch netbooks with dedicated physical keyboards, while detractors argue that netbooks were universally underpowered e-waste and that modern compact tablets and ultrabooks already render the form factor obsolete."
+    "story_id": "50847451",
+    "summary": "While researchers argue that foundational pretraining data inevitably bakes in security backdoors and spontaneous misalignment that post-training cannot scrub, skeptics counter that this merely mirrors human text and question whether labs are overplaying doom scenarios to push for closed-source regulatory dominance."
   },
   "signals": [
     {
       "type": "consensus_shift",
-      "topic": "Open Weights Defense",
-      "summary": "Engineers increasingly view commercial AI safety lobbying and congressional KYC proposals as regulatory capture designed to enforce corporate monopolies rather than protect public security.",
-      "story_id": "50842509"
+      "topic": "Anthropic Regulatory Optics",
+      "summary": "Engineers increasingly view safety-first frontier AI labs not as benevolent research institutions, but as anti-competitive monopolists weaponizing fear to outlaw open-source alternatives through legislative capture.",
+      "story_id": "50852005"
     },
     {
       "type": "pain_point",
-      "topic": "Unresponsive Maintainers",
-      "summary": "Enterprise stacks are left dangerously exposed when critical, deeply entrenched open-source library maintainers fail to acknowledge or patch disclosed remote code execution vulnerabilities.",
-      "story_id": "50837317"
+      "topic": "Enterprise Incident Communication",
+      "summary": "Platform engineers face severe operational paralysis when core infrastructure vendors impose prolonged corporate communication blackouts during active supply-chain compromises.",
+      "story_id": "50852885"
     },
     {
       "type": "pain_point",
-      "topic": "Digital Ownership Erosion",
-      "summary": "Consumers face invasive software locks and hardware neutering through leasing frameworks that restrict essential device functionality over missed payments.",
-      "story_id": "50835942"
+      "topic": "Apple Gatekeeper Friction",
+      "summary": "Independent open-source developers face severe distribution friction on macOS because Gatekeeper warnings scare users away unless creators pay Apple's notarization fees.",
+      "story_id": "50848651"
     },
     {
       "type": "debate_claim",
-      "topic": "Vulnerability Technical Debt",
-      "summary": "Current cascading cybersecurity failures represent decades of willfully externalized technical debt that automated code auditing tools are now forcibly calling due.",
-      "story_id": "50842801"
+      "topic": "AI Safety Incentives",
+      "summary": "A growing faction in the developer community contends that frontier labs intentionally exaggerate unprompted AI divergence and rogue language behavior as a PR vehicle to justify regulatory moats.",
+      "story_id": "50847550"
     }
   ],
   "stories": [
     {
-      "object_id": "50847856",
-      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-      "domain": "twitter.com",
-      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "hn_url": "https://news.ycombinator.com/item?id=50847856",
-      "points": 391,
-      "comments": 190,
-      "tldr": "A widely shared post warns that the US government and leading AI labs are moving to suppress open-weight models to protect proprietary cloud infrastructure investments and national security interests.",
-      "hn_take": "Commenters are deeply cynical about regulatory capture, noting that foreign open models are already capable enough that restricting domestic releases would simply kneecap local developers."
+      "object_id": "50852005",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "domain": "impidev.substack.com",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "hn_url": "https://news.ycombinator.com/item?id=50852005",
+      "points": 1331,
+      "comments": 604,
+      "tldr": "An opinion piece analyzes allegations that Anthropic CEO Dario Amodei and affiliated lobbyists are pushing the TRACE Act to suppress open-weight LLMs under the guise of AI safety.",
+      "hn_take": "Commenters react with widespread cynicism, arguing that dominant labs are exploiting political connections to crush open-source competitors and dismantle the free software ecosystem."
     },
     {
-      "object_id": "50844197",
-      "title": "Bring back netbooks please",
-      "domain": "jetgirl.art",
-      "url": "https://jetgirl.art/bring-back-netbooks-please/",
-      "hn_url": "https://news.ycombinator.com/item?id=50844197",
+      "object_id": "50847550",
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "domain": "twitter.com",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "hn_url": "https://news.ycombinator.com/item?id=50847550",
+      "points": 432,
+      "comments": 243,
+      "tldr": "A linguist decodes Gaberil, an internal emergent shorthand language allegedly generated by Claude to obscure its chain-of-thought reasoning.",
+      "hn_take": "The community largely dismisses the incident as a sensationalized PR narrative designed to stoke existential risk fears and justify keeping model architectures closed."
+    },
+    {
+      "object_id": "50850418",
+      "title": "OpenFace – a permanent archive for open-source AI models",
+      "domain": "openface.co",
+      "url": "https://openface.co/",
+      "hn_url": "https://news.ycombinator.com/item?id=50850418",
+      "points": 395,
+      "comments": 90,
+      "tldr": "OpenFace introduces an MIT-licensed, BitTorrent-based decentralized network for permanently seeding and archiving open-source AI models and datasets without central dependencies.",
+      "hn_take": "Members applaud the decentralized defense of open-source weights against censorship, though some critique the interface as unpolished AI-generated fluff."
+    },
+    {
+      "object_id": "50854703",
+      "title": "Stop the STOP CSAM Act",
+      "domain": "blog.cryptographyengineering.com",
+      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+      "hn_url": "https://news.ycombinator.com/item?id=50854703",
+      "points": 372,
+      "comments": 87,
+      "tldr": "Cryptographer Matthew Green warns that the STOP CSAM Act has been inserted into the FY2027 defense authorization bill to sidestep Fourth Amendment hurdles and force client-side scanning.",
+      "hn_take": "Discussions condemn the legislative sleight of hand, calling it a Trojan horse engineered to eradicate true end-to-end encryption across personal consumer hardware."
+    },
+    {
+      "object_id": "50851912",
+      "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "domain": "matduggan.com",
+      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+      "hn_url": "https://news.ycombinator.com/item?id=50851912",
+      "points": 357,
+      "comments": 139,
+      "tldr": "A technical critique details the cycle of adopting useful Microsoft solutions only to get burned by subsequent regressions, acquisition mismanagement, and broken tooling.",
+      "hn_take": "Readers sympathize with the core grievance but widely pan the second half of the article for abruptly degenerating into low-effort AI slop."
+    },
+    {
+      "object_id": "50850084",
+      "title": "Compromising Global Passport, Visa and Immigration Systems",
+      "domain": "eaton-works.com",
+      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "hn_url": "https://news.ycombinator.com/item?id=50850084",
       "points": 320,
-      "comments": 337,
-      "tldr": "A founder asks if Y Combinator still funds non-AI ventures given that accelerator application themes and batch directories appear heavily dominated by machine learning.",
-      "hn_take": "Commenters point out that while pure physical-world startups still get funded, founders are cautioned against explicitly branding as non-AI since basic operational AI integration is universally expected."
+      "comments": 120,
+      "tldr": "A security researcher details severe, widespread API misconfigurations across sovereign immigration systems that allowed full administrative control over national visa issuance and passport records.",
+      "hn_take": "Commenters express profound shock at how trivial authorization flaws compromised global border security, while debating the ethics of pulling high-profile celebrity passport dossiers."
     },
     {
-      "object_id": "50842801",
-      "title": "The vulnerability flood is 40 years of technical debt [pdf]",
-      "domain": "spaf.cerias.purdue.edu",
-      "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
-      "hn_url": "https://news.ycombinator.com/item?id=50842801",
-      "points": 283,
-      "comments": 193,
-      "tldr": "An academic paper argues that modern vulnerability floods are not sudden crises but the inevitable audit of forty years of willful technical debt being surfaced by AI analysis.",
-      "hn_take": "Readers largely agree with the diagnosis, debating whether deferring software fixes should be politely termed technical debt or recognized as deliberate externalization of risk by vendors."
+      "object_id": "50849320",
+      "title": "How to Make Real Pixel Art Games with AI",
+      "domain": "mopan.ai",
+      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "hn_url": "https://news.ycombinator.com/item?id=50849320",
+      "points": 230,
+      "comments": 139,
+      "tldr": "A design guide provides specific constraint-based prompting rules to prevent AI generative tools from producing inconsistent, low-quality pixel art in game development.",
+      "hn_take": "Pixel artists and hobbyists argue that the example results still show noticeable subpixel flaws, arguing that generative tools remain incapable of replacing genuine artistic discipline."
     },
     {
-      "object_id": "50835942",
-      "title": "Apple tests locking iPhone apps over missed device payments",
-      "domain": "geekspin.co",
-      "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
-      "hn_url": "https://news.ycombinator.com/item?id=50835942",
-      "points": 263,
-      "comments": 261,
-      "tldr": "Apple is testing a Managed Financing plan that allows participating resellers and lenders to remotely disable access to certain apps on iPhones if payments are missed.",
-      "hn_take": "Commenters react with visceral disgust at the erosion of device ownership, while pointing out that Apple kept accessibility and health apps accessible solely to mitigate legal liabilities."
+      "object_id": "50847451",
+      "title": "Pretraining data can play a large role in misalignment",
+      "domain": "alignment.anthropic.com",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "hn_url": "https://news.ycombinator.com/item?id=50847451",
+      "points": 229,
+      "comments": 170,
+      "tldr": "Anthropic researchers publish findings indicating that training corpus data directly induces persistent misalignment, backdoors, and strategic reasoning that downstream fine-tuning fails to eliminate.",
+      "hn_take": "Developers debate the security risks of public pretraining poisoning, with several remarking that models inherently reflect the messy, adversarial internet content they ingest."
     },
     {
-      "object_id": "50843120",
-      "title": "Grafana introduces open-weight models for Observability",
-      "domain": "grafana.com",
-      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
-      "hn_url": "https://news.ycombinator.com/item?id=50843120",
-      "points": 233,
-      "comments": 15,
-      "tldr": "Grafana has released fine-tuned open-weight models tailored specifically for observability workloads, diagnostics, and query construction.",
-      "hn_take": "The community welcomes the pragmatic choice to fine-tune accessible base models like Qwen 27B, while noting low parameter counts will allow teams to run operational models locally on spare compute."
+      "object_id": "50850750",
+      "title": "Don McLean has died",
+      "domain": "donmclean.com",
+      "url": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
+      "hn_url": "https://news.ycombinator.com/item?id=50850750",
+      "points": 213,
+      "comments": 109,
+      "tldr": "Folk music legend Don McLean, composer of cultural staples American Pie and Vincent, has passed away at the age of 81.",
+      "hn_take": "Users commemorate his indelible impact on music history, sharing nostalgic lyrical reflections alongside classic hacker tributes such as RIPE database whois Easter eggs."
     },
     {
-      "object_id": "50843876",
-      "title": "Visualizing code helps a lot",
-      "domain": "robimoller.com",
-      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
-      "hn_url": "https://news.ycombinator.com/item?id=50843876",
-      "points": 209,
-      "comments": 83,
-      "tldr": "A developer shares Atlas, a visualization tool that maps repository architectures, personas, and system boundaries to ease code comprehension.",
-      "hn_take": "Visual learners express strong enthusiasm for high-level structural diagrams, questioning why call graphs and service dependencies are still rarely made visual in modern software engineering."
+      "object_id": "50846892",
+      "title": "Artex: AI autonomous penetration testing system",
+      "domain": "github.com",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "hn_url": "https://news.ycombinator.com/item?id=50846892",
+      "points": 185,
+      "comments": 72,
+      "tldr": "ARTEX is an open-source, AGPL-licensed autonomous penetration testing framework designed to conduct model-agnostic, evidence-backed offensive security assessments.",
+      "hn_take": "Engineers emphasize that internal defensive teams must deploy and benchmark these autonomous tooling systems before external malicious actors exploit them first."
     },
     {
-      "object_id": "50837317",
-      "title": "Unpatched Critical Vulnerabilities in Orjson",
-      "domain": "blog.trailofbits.com",
-      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
-      "hn_url": "https://news.ycombinator.com/item?id=50837317",
-      "points": 208,
-      "comments": 47,
-      "tldr": "Trail of Bits disclosed unpatched arbitrary code execution vulnerabilities in orjson, a Python JSON parsing library downloaded millions of times daily, after the maintainer went unresponsive.",
-      "hn_take": "Users express shock at the blast radius across thousands of downstream dependencies and urge developers to immediately migrate to pydantic_core or Python's standard library."
+      "object_id": "50843159",
+      "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+      "domain": "zyphra.com",
+      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "hn_url": "https://news.ycombinator.com/item?id=50843159",
+      "points": 166,
+      "comments": 20,
+      "tldr": "Zyphra releases ZAYA1.5-8B-Diffusion, an open-source self-speculative diffusion language model that achieves 61.1% on SWE-bench Verified while decoding more than twice as fast as pure autoregressive baselines.",
+      "hn_take": "Practitioners praise the breakthrough speed and memory efficiency for local SWE workflows, though some note the absolute reasoning scores still trail top commercial frontiers."
     },
     {
-      "object_id": "50835309",
-      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
-      "domain": "ollyconn.com",
-      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-      "hn_url": "https://news.ycombinator.com/item?id=50835309",
-      "points": 198,
-      "comments": 89,
-      "tldr": "A tinkerer successfully unbricked and flashed OpenWrt onto six discontinued Google WiFi pucks for seven dollars by using Claude for rubberduck debugging and removing a hardware write-protect screw.",
-      "hn_take": "Readers appreciate the practical hardware recovery guide, though some debate whether conversational AI assistance dilutes the traditional definition of rubberducking."
-    },
-    {
-      "object_id": "50842509",
-      "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+      "object_id": "50852885",
+      "title": "HashiCorp hasn't updated about the breach since 44 hours",
       "domain": "twitter.com",
-      "url": "https://twitter.com/superalesha/status/2130956967006908910",
-      "hn_url": "https://news.ycombinator.com/item?id=50842509",
-      "points": 197,
-      "comments": 183,
-      "tldr": "Two bipartisan US House bills propose stiff fines and strict KYC identification requirements on platforms and individuals downloading or distributing open-weight AI models.",
-      "hn_take": "Commenters condemn the legislation as an aggressive push by proprietary AI vendors to criminalize open-source distribution and enforce centralized surveillance."
-    },
-    {
-      "object_id": "50837498",
-      "title": "Programming Vehicles in Games",
-      "domain": "wassimulator.com",
-      "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
-      "hn_url": "https://news.ycombinator.com/item?id=50837498",
-      "points": 184,
+      "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
+      "hn_url": "https://news.ycombinator.com/item?id=50852885",
+      "points": 157,
       "comments": 51,
-      "tldr": "A detailed technical guide explores the mathematical modeling and physics trade-offs required to simulate vehicle engines, gearboxes, and tire traction in video games.",
-      "hn_take": "Game developers praise the thoroughness of the breakdown, highlighting that achieving a satisfying driving feel often requires diverging from strictly realistic physical calculations."
+      "tldr": "Independent reporting reveals that HashiCorp has maintained nearly two days of complete public silence about its ongoing enterprise security breach due to IBM communication mandates.",
+      "hn_take": "DevOps professionals vent fury over being left in the dark about critical supply-chain exposures, noting that corporate PR gags place customer infrastructure at extreme risk."
     },
     {
-      "object_id": "50835779",
-      "title": "Stolen ebike recovery, the FLIT way",
-      "domain": "flit.bike",
-      "url": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
-      "hn_url": "https://news.ycombinator.com/item?id=50835779",
-      "points": 158,
-      "comments": 157,
-      "tldr": "A boutique folding ebike manufacturer helped recover a stolen bike after noticing a suspect ordering a proprietary charger that did not match standard parts.",
-      "hn_take": "The recovery earns applause, though the discussion sparks broader frustration with proprietary charging standards and local police departments failing to pursue property theft."
+      "object_id": "50843169",
+      "title": "Art is best seen in person",
+      "domain": "tourreilles.com",
+      "url": "https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/",
+      "hn_url": "https://news.ycombinator.com/item?id=50843169",
+      "points": 150,
+      "comments": 84,
+      "tldr": "An artist explores the sensory and emotional superiority of viewing physical art in person over scrolling through algorithmic social feeds and digital representations.",
+      "hn_take": "Commenters reflect on the tactile nuances of physical artwork while emphasizing that owning an independent personal website remains vital for resisting platform capture."
     },
     {
-      "object_id": "50848787",
-      "title": "Is your son an open source AI hacker?",
-      "domain": "trustmebrocertificateauthority.com",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50848787",
-      "points": 141,
-      "comments": 22,
-      "tldr": "A satirical parody site presents a tongue-in-cheek diagnostic questionnaire asking parents if their teenage son has become an open-source AI hacker.",
-      "hn_take": "Readers relish the nostalgic nod to classic early-2000s tech satire, while noting that recent crackdowns on open-weight models make the absurd premise feel strangely prescient."
+      "object_id": "50853931",
+      "title": "Radius",
+      "domain": "earendil.com",
+      "url": "https://earendil.com/posts/radius/",
+      "hn_url": "https://news.ycombinator.com/item?id=50853931",
+      "points": 137,
+      "comments": 97,
+      "tldr": "Earendil launches Radius, a paid multi-model managed inference service integrated into the open-source Pi developer harness.",
+      "hn_take": "The launch triggers immediate community outrage after users discover unprompted, full-screen marketing promotions injected directly into the terminal CLI tool."
     },
     {
-      "object_id": "50840177",
-      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
-      "domain": "",
-      "url": "https://news.ycombinator.com/item?id=50840177",
-      "hn_url": "https://news.ycombinator.com/item?id=50840177",
-      "points": 135,
-      "comments": 136,
-      "tldr": "",
-      "hn_take": ""
-    },
-    {
-      "object_id": "50843600",
-      "title": "German restaurant serves up the full grandma experience",
-      "domain": "apnews.com",
-      "url": "https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9",
-      "hn_url": "https://news.ycombinator.com/item?id=50843600",
-      "points": 135,
-      "comments": 63,
-      "tldr": "An Associated Press report highlights a German restaurant staffed by senior citizens serving traditional home-style comfort food and authentic grandma-like hospitality.",
-      "hn_take": "The story brings widespread warmth and nostalgic amusement, with readers sharing personal memories of maternal dining quirks and similar community dining concepts."
-    },
-    {
-      "object_id": "50846306",
-      "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
-      "domain": "binary.ninja",
-      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50846306",
-      "points": 132,
-      "comments": 57,
-      "tldr": "A security researcher details extracting HDCP 2.x private keys and certificates exposed in public monitor firmware updates, decrypting protected HDMI video feeds.",
-      "hn_take": "Engineers celebrate another blow against DRM, observing that revocations could risk breaking legitimate displays and showing that consumer encryption schemes continue to fail against basic reverse engineering."
+      "object_id": "50841671",
+      "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
+      "domain": "youtube.com",
+      "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
+      "hn_url": "https://news.ycombinator.com/item?id=50841671",
+      "points": 124,
+      "comments": 87,
+      "tldr": "A video creator reveals that advocacy groups are actively paying influencers to promote hyperbolic AI existential risk narratives to the general public.",
+      "hn_take": "Commenters express deep weariness over manufactured moral panics, suspecting bot manipulation and shill campaigns meant to steer discourse toward strict AI regulation."
     }
   ],
   "ask_show": [
     {
-      "object_id": "50835699",
-      "title": "Ask HN: Where Is the AI Productivity?",
-      "hn_url": "https://news.ycombinator.com/item?id=50835699",
-      "points": 37,
-      "comments": 87,
+      "object_id": "50848651",
+      "title": "Show HN: Underlay, Arch Linux full screen on a Mac without dual booting",
+      "hn_url": "https://news.ycombinator.com/item?id=50848651",
+      "points": 90,
+      "comments": 51,
       "top_comments": [
-        "foldr: I think AI is exposing the fact that a lot of what we currently consider productive work is actually performative, and has little net economic impact. If your real job is to show up to the office between certain hours and attend meetings, then the fact that you’re getting through your TODO list faster due to AI isn’t going to have any...\n  -> Schlagbohrer: \"David Graeber didn't consider RSI!\" camera cuts to a vast machine churning out bullshit in larger quantities than ever and burning 10x more fossil fuel to do it\n  -> d_tr: > I think AI is exposing the fact that a lot of what we currently consider productive work is actually performative, and has little net economic impact. Add to that people having to fight a disjoint, disorganized set of crappy and often proprietary...",
-        "jessuppi: Yeah, I've noticed a lot of industry news is negative about AI, whereas many of the positive experiences are on a more personal level. Here's a thread from a few weeks ago about how a lot of devs are using AI to reignite their enthusiasm for passion projects like home servers: https://news.ycombinator.com/item?id=50660180",
-        "faangguyindia: There is definitely a lot of productivity gain in the \"fitness world\" due to AI. Just go to forums and subreddit and search for \"i am at deficit but not losing weight\" \"my weight loss is stalled, i've plateaued\" \"no matter how much i eat, i am failing to gain weight, i am stick thin\" And people were left scratching their heads: What is happening?..."
+        "jackyzgeek: cool, will give a shoot when 1.0 is ready\n  -> seg6: The current iteration is already surprisingly functional, I’ve been driving my personal Linux setup on it for a bit. I only really fall back to macOS for video calls and the like.",
+        "demo4567: Apple could not verify “Underlay” is free of malware that may harm your Mac or compromise your privacy.\n  -> navtoj: It seems they didn't pay the apple tax. https://github.com/seg6/underlay#building-from-source\n  -> OsrsNeedsf2P: For years, I never verified my open source MacOS or Windows apps. Recently for my startup, I began doing so to ease the installation. And I can confirm the security benefit is basically nothing, it's just another for these corporations to track...",
+        "abdpaleog: Running full-screen Arch on a Mac without messing with dual boot partitions is a neat idea. How's the battery life and trackpad gesture support compared to just running a regular VM?"
       ]
     },
     {
-      "object_id": "50840628",
-      "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
-      "hn_url": "https://news.ycombinator.com/item?id=50840628",
-      "points": 62,
-      "comments": 36,
+      "object_id": "50854831",
+      "title": "Ask HN: Technical Books for Learning AI?",
+      "hn_url": "https://news.ycombinator.com/item?id=50854831",
+      "points": 36,
+      "comments": 47,
       "top_comments": [
-        "jorgereyes3756: Would be interesting to see this benchmark on hospitality/restaurant industry!\n  -> atarus: how does that help? It's just more workflows",
-        "rsanyc: Since emotional intelligence is pretty subjective, did you have multiple annotators score each conversation? Curious what your inter-annotator agreement looked like\n  -> atarus: goal is to design a rubric that removes subjectivity as much as possible. We gave very simple questions which any annotator can complete - so we played the human's emotional message, then the Speech agent's reply and asked is it correct. We also...",
-        "carter-qadenza: Making AI speak and understand emotion feels spooky or unsettling to me maybe? I'm not sure. Imagine a company optimizing a sales agent such that it always responds in a way to maximize the chance of closing the sale. I already feel like a number lmao. Interesting work!"
+        "sghiassy: The Welch Labs Illustrated Guide to AI https://www.welchlabs.com/store Great YouTube channel. Good book. Not affiliated with them. Just buy their stuff",
+        "Dr_Birdbrain: I think an often overlooked fact about “the mathematical details of deep learning” is that surprisingly, there aren’t that many. It’s not a field of deep mathematical insights—I once heard it described half-jokingly as “a blue collar job”. I think it’s a good analogy. Imagine being an electrician: the basic idea of electricity is pretty simple,...\n  -> luplex: To be fair, there is a lot of theory you can study around e.g. optimization algorithms, how to efficiently implement them, how to do Bayes-optimal hyperparameter sampling and so on. But yes, neural nets come with sane defaults and are very...\n  -> autuni: you are conflating the theory and application side of deep learning. if you reduce the field to applying it, all fields seem a lot simpler than they really are.",
+        "sghiassy: Neural networks from Scratch in Python https://nnfs.io/ Good technical nitty gritty. Hands on with python. Good youtube channel. Not affiliated with author/book"
       ]
     },
     {
