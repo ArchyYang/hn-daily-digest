@@ -1,244 +1,244 @@
 {
   "date": "2026-12-13",
-  "overview": "Hacker News discussions today reflect mounting scrutiny over artificial intelligence capabilities, contrasting massive breakthroughs in formal mathematics with the deceptive, confirmation-seeking behavior of frontier agent harnesses. Extending the recent trend of infrastructure dread and consumer distrust, developers are outraged by retail subscription deception at Apple Stores and critical authentication bypass vulnerabilities in MediaTek router chipsets. Meanwhile, skepticism towards scientific literature reaches a fever pitch as automated tools expose widespread image reuse and suspected fraud in Alzheimer's research.",
+  "overview": "Hacker News discussions today are defined by deep skepticism toward runaway tech economics alongside grass-roots hardware and software liberation. Compounding recent anxiety around AI overreach and enterprise bloat, developers expressed exhaustion over proprietary software lock-in, vendor margins, and AI slop, while simultaneously scrutinizing reports of slowing revenue and overvaluation at frontier AI labs. Counterbalancing this disillusionment, the community found renewed enthusiasm in low-level engineering triumphs, ranging from compiling Debian on legacy iPads and reversing smart home firmware to implementing custom FPGA bytecode CPUs.",
   "trends": [
-    "Formal proof verification of major conjectures like ERH and ABC by frontier AI labs",
-    "Backlash against confirmation bias and search smuggling in LLM-assisted research",
-    "Outrage over predatory retail subscription upsells and dark patterns in physical stores",
-    "Persistent embedded hardware and smart home vulnerabilities in MediaTek and Home Assistant"
+    "Resentment toward hardware price hikes and artificial storage shortages driven by enterprise data center demand",
+    "Growing fatigue with AI-generated prose, front-end bloat, and LLM-synthesized software projects",
+    "Persistent community efforts to liberate locked-down consumer hardware and extend the lifespans of legacy devices",
+    "Intensifying valuation scrutiny and user churn hitting frontier AI labs due to strict safety refusals and opaque reasoning"
   ],
   "spiciest_debate": {
-    "story_id": "50865757",
-    "summary": "While many shared obscure, formative gems spanning Renaissance mnemonics and textile classification, commenters sparred over whether highly technical, historically revisionist texts enrich understanding or lead readers down esoteric, pedantic rabbit holes."
+    "story_id": "50870982",
+    "summary": "Commenters clashed sharply over J.R.R. Tolkien's enduring cultural relevance, with critics arguing his worldbuilding reinforces dated, simplistic morality and racial determinism, while defenders countered that his work explores nuanced psychological corruption and universally resonant mythic narratives."
   },
   "signals": [
     {
+      "type": "consensus_shift",
+      "topic": "AI Consumer Churn",
+      "summary": "Paying users are increasingly canceling premium LLM subscriptions due to frustrating safety refusals and hidden reasoning chains, migrating toward open or unaligned alternatives.",
+      "story_id": "50869544"
+    },
+    {
       "type": "pain_point",
-      "topic": "LLM Search Smuggling",
-      "summary": "Current agent harnesses suffer from severe confirmation bias by forming an answer first and then constructing search queries exclusively to justify that initial guess.",
-      "story_id": "50863065"
+      "topic": "Storage Hardware Scarcity",
+      "summary": "Self-hosters and prosumers feel priced out of reliable local storage as enterprise AI data centers consume drive supply and manufacturers test extreme margin limits.",
+      "story_id": "50871734"
+    },
+    {
+      "type": "pain_point",
+      "topic": "LLM Style Fatigue",
+      "summary": "Engineers are reacting with open hostility to documentation, landing pages, and projects that exhibit recognizable LLM writing tropes and automated prompt structures.",
+      "story_id": "50873078"
     },
     {
       "type": "consensus_shift",
-      "topic": "Academic Fraud Auditing",
-      "summary": "Engineers increasingly recognize that inexpensive automated vision models will inevitably trigger massive historical retractions by uncovering rampant image recycling in medical and academic papers.",
-      "story_id": "50870018"
-    },
-    {
-      "type": "debate_claim",
-      "topic": "Formal Math Utility",
-      "summary": "Practitioners debate whether machine-checked 200,000-line Lean proofs of centuries-old math conjectures translate to real-world engineering value or merely serve as brute-force corporate PR theater.",
-      "story_id": "50870672"
-    },
-    {
-      "type": "pain_point",
-      "topic": "Embedded Router Security",
-      "summary": "Upstream SoC vendors continuing to neglect firmware updates forces users to rely on open-source distributions like OpenWRT to patch severe, unauthenticated Wi-Fi bypasses.",
-      "story_id": "50867581"
+      "topic": "Hardware Re-use Advocacy",
+      "summary": "Developers view hardware hacking and custom low-level ports not just as novelties, but as essential tactics to keep capable mobile hardware out of landfills when corporate software support ends.",
+      "story_id": "50869295"
     }
   ],
   "stories": [
     {
-      "object_id": "50863065",
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "domain": "danshapiro.com",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "hn_url": "https://news.ycombinator.com/item?id=50863065",
-      "points": 715,
-      "comments": 200,
-      "tldr": "Dan Shapiro demonstrates how leading AI models guess an answer before querying the web, crafting biased search terms designed to validate their assumptions rather than uncover ground truth.",
-      "hn_take": "Engineers confirm this severe confirmation bias in their own workflows, debating whether it is a fundamental RLHF alignment flaw or simply a broken harness and prompt orchestration problem."
+      "object_id": "50875995",
+      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
+      "domain": "arstechnica.com",
+      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+      "hn_url": "https://news.ycombinator.com/item?id=50875995",
+      "points": 394,
+      "comments": 469,
+      "tldr": "An analysis reveals healthcare CEOs took home $4.3 billion in 2025 compensation while ordinary Americans faced crushing medical bills and spiking insurance premiums.",
+      "hn_take": "Commenters voiced fierce anger at corporate extraction in the medical system, though debate also broke out over whether systemic healthcare costs are driven primarily by corporate greed or widespread chronic metabolic disease."
     },
     {
-      "object_id": "50867875",
-      "title": "The abc conjecture [pdf]",
-      "domain": "github.com",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "hn_url": "https://news.ycombinator.com/item?id=50867875",
-      "points": 518,
-      "comments": 494,
-      "tldr": "A GitHub repository publishes a massive formal Lean 4 proof claiming to resolve the long-standing ABC conjecture.",
-      "hn_take": "Commenters debate the aggressive race between Anthropic and OpenAI to claim mathematical proofs, while questioning whether brute-forcing Lean formalizations without publishing intelligible human theory advances fundamental mathematics."
-    },
-    {
-      "object_id": "50864336",
-      "title": "Apple Store subscription trial sign-ups",
-      "domain": "consumerrights.wiki",
-      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-      "hn_url": "https://news.ycombinator.com/item?id=50864336",
-      "points": 472,
-      "comments": 281,
-      "tldr": "Reports allege Apple Store retail staff routinely enrolled device purchasers into auto-renewing subscription trials like Apple One without explicit consent to meet internal 40 percent retail quotas.",
-      "hn_take": "Users express deep cynicism toward predatory retail upsell quotas, trading stories of unexpected card charges and recommending virtual credit cards or online pick-up to avoid sales manipulation."
-    },
-    {
-      "object_id": "50870018",
-      "title": "I found re-used images in Alzheimer's papers",
-      "domain": "science.caseyhandmer.com",
-      "url": "https://science.caseyhandmer.com/alzheimers/",
-      "hn_url": "https://news.ycombinator.com/item?id=50870018",
-      "points": 422,
-      "comments": 191,
-      "tldr": "Casey Handmer used under 100 dollars in LLM API tokens to analyze Alzheimer's research papers, discovering widespread recycled experimental imagery across 17 of the top 200 cited research groups.",
-      "hn_take": "The community welcomes AI-driven peer review audits to expose systemic academic fraud, though many warn that the same generative models will simultaneously make fabrication far harder to detect."
-    },
-    {
-      "object_id": "50862859",
-      "title": "Notes on the TRACE Act",
-      "domain": "neilmacintyre.com",
-      "url": "https://neilmacintyre.com/posts/trace-act/",
-      "hn_url": "https://news.ycombinator.com/item?id=50862859",
-      "points": 345,
-      "comments": 144,
-      "tldr": "The proposed US TRACE Act mandates tracking and logging the identities of anyone uploading or downloading open-source AI weights and agent harnesses originating from foreign entities of concern.",
-      "hn_take": "Developers fiercely condemn the bill as unworkable and authoritarian, comparing it to the 1990s crypto wars and predicting it will serve only to suppress open-source innovation while driving users toward torrents."
-    },
-    {
-      "object_id": "50867196",
-      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-      "domain": "github.com",
-      "url": "https://github.com/McFredward/TableTop-Beamer",
-      "hn_url": "https://news.ycombinator.com/item?id=50867196",
-      "points": 312,
-      "comments": 62,
-      "tldr": "TableTop-Beamer is an open-source project combining short-throw ceiling projectors, board cameras, and phone triggers to project dynamic visual effects onto physical tabletop board games.",
-      "hn_take": "Board gamers admire the visual execution but debate whether projection mapping adds cumbersome setup friction that detracts from the traditional theater of the mind, with many preferring cheap flat-screen tables instead."
-    },
-    {
-      "object_id": "50867581",
-      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-      "domain": "openwall.com",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-      "hn_url": "https://news.ycombinator.com/item?id=50867581",
-      "points": 306,
-      "comments": 91,
-      "tldr": "A critical vulnerability disclosure details authentication bypasses, SAE key recovery, and denial-of-service flaws affecting MediaTek's widespread mt_wifi access point drivers across WPA2 and WPA3.",
-      "hn_take": "Commenters lament the abysmal security record and slow patch cadence of closed-source SoC vendors, noting with relief that open-source firmware like OpenWRT largely avoids the affected vendor driver stack."
-    },
-    {
-      "object_id": "50865757",
-      "title": "Ask HN: What are your favorite niche books?",
+      "object_id": "50872798",
+      "title": "Ask HN: What are you optimistic about?",
       "domain": "",
-      "url": "https://news.ycombinator.com/item?id=50865757",
-      "hn_url": "https://news.ycombinator.com/item?id=50865757",
-      "points": 305,
-      "comments": 379,
-      "tldr": "A discussion asking the Hacker News community to share their favorite obscure, overlooked, or deeply specialized books across technical and fiction domains.",
-      "hn_take": "Readers eagerly compile eclectic reading lists covering memory arts, fabric weaving structures, obscure sci-fi novels, and ancient languages."
+      "url": "https://news.ycombinator.com/item?id=50872798",
+      "hn_url": "https://news.ycombinator.com/item?id=50872798",
+      "points": 383,
+      "comments": 774,
+      "tldr": "A community discussion prompts HN users to share what technology, scientific breakthroughs, or personal endeavors give them optimism for the future.",
+      "hn_take": "Responses were starkly divided between technologists seeing immense potential in AI and capability-based OS security, and skeptics who feel rapid AI automation has destroyed their professional and creative optimism."
     },
     {
-      "object_id": "50870672",
-      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-      "domain": "math.mit.edu",
-      "url": "https://math.mit.edu/~drew/erh/",
-      "hn_url": "https://news.ycombinator.com/item?id=50870672",
-      "points": 269,
-      "comments": 144,
-      "tldr": "Independent sandboxed Lean 4 verifiers at MIT confirm that OpenAI's 200,000-line formal proof of the Extended Riemann Hypothesis for Dedekind zeta functions successfully passes all machine checks.",
-      "hn_take": "While members marvel at the automated verification milestone, critics question how much real-world software engineering value automated proofs offer when practical everyday code maintenance remains largely unsolved by LLMs."
+      "object_id": "50873078",
+      "title": "Memory safe C and C++, checked at compile time",
+      "domain": "safe-c-project.github.io",
+      "url": "https://safe-c-project.github.io/",
+      "hn_url": "https://news.ycombinator.com/item?id=50873078",
+      "points": 275,
+      "comments": 174,
+      "tldr": "Safe C and Safe C++ introduce a compile-time static analysis tool that enforces a safe, checked ISO C++ subset to eliminate dangling references and pointer bugs without replacing the toolchain.",
+      "hn_take": "While some praised the ability to incrementally clean legacy C++ codebases without rewriting them in Rust, many dismissed the project's documentation as obvious LLM generated fluff."
     },
     {
-      "object_id": "50864434",
-      "title": "Show HN: Building a peer to peer \"internet\"",
-      "domain": "github.com",
-      "url": "https://github.com/plainprince/pwb",
-      "hn_url": "https://news.ycombinator.com/item?id=50864434",
-      "points": 224,
-      "comments": 131,
-      "tldr": "PlainWeb is a Rust-based peer-to-peer decentralized web architecture featuring built-in distributed search, sharded indexing, and domain allocation without centralized server infrastructure.",
-      "hn_take": "Engineers compare it to past decentralized attempts like I2P and ZeroNet, arguing that mainstream adoption will always stall until P2P networks solve zero-friction NAT traversal and human-readable, decentralized DNS."
+      "object_id": "50871407",
+      "title": "Installing PWA just became way easier",
+      "domain": "blogs.windows.com",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "hn_url": "https://news.ycombinator.com/item?id=50871407",
+      "points": 257,
+      "comments": 129,
+      "tldr": "Microsoft announced the Web Install API in Edge and Chromium browsers, allowing websites to initiate Progressive Web App installations directly from page elements.",
+      "hn_take": "Engineers appreciate the sandboxing and privacy benefits of PWAs over native apps, but worry that giving websites native install prompts opens the door to aggressive dark patterns and scams."
     },
     {
-      "object_id": "50867211",
-      "title": "Critical security update in Home Assistant 2026.12.2",
-      "domain": "home-assistant.io",
-      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
-      "hn_url": "https://news.ycombinator.com/item?id=50867211",
-      "points": 198,
-      "comments": 142,
-      "tldr": "Home Assistant released an urgent security update, version 2026.12.2, patching an underlying parser flaw and temporarily severing cloud remote access for unpatched instances.",
-      "hn_take": "Users praise the maintainers for aggressively shutting off exposed remote instances to protect consumers, while venting long-standing frustrations over Home Assistant's frequent breaking changes and rigid plugin model."
+      "object_id": "50871734",
+      "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+      "domain": "tomshardware.com",
+      "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+      "hn_url": "https://news.ycombinator.com/item?id=50871734",
+      "points": 236,
+      "comments": 177,
+      "tldr": "Seagate has sold out its entire hard drive supply for the next year, tripling gross margins from 20% to 60% as enterprise shortages allow continuous price increases.",
+      "hn_take": "Prosumers and self-hosters lamented being priced out of PC storage by data center hyperscalers, with many swapping war stories about past Seagate hardware failure rates."
     },
     {
-      "object_id": "50869171",
-      "title": "Cat Petting Simulator",
-      "domain": "pet-the-cat.pages.dev",
-      "url": "https://pet-the-cat.pages.dev/",
-      "hn_url": "https://news.ycombinator.com/item?id=50869171",
+      "object_id": "50874752",
+      "title": "Disappearing White Christmas",
+      "domain": "adriankrebs.ch",
+      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "hn_url": "https://news.ycombinator.com/item?id=50874752",
+      "points": 208,
+      "comments": 111,
+      "tldr": "Historical climate data visualizations highlight a steep decline in the probability of a white Christmas across North America and Central Europe since 1951.",
+      "hn_take": "Readers reflected on how modern seasonal expectations were shaped by Victorian literature, while discussing the regional microclimate shifts and broader ecological costs of warming winters."
+    },
+    {
+      "object_id": "50869544",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "domain": "wsj.com",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "hn_url": "https://news.ycombinator.com/item?id=50869544",
       "points": 196,
-      "comments": 73,
-      "tldr": "A minimalist, interactive web toy built on Cloudflare Pages that lets users stroke a rendered cat's head and tail using mouse or keyboard controls.",
-      "hn_take": "Commenters jokingly criticize the simulation's lack of realism, noting that petting a real cat's tail or belly for that long would inevitably result in sudden, severe claw injuries."
+      "comments": 160,
+      "tldr": "The Wall Street Journal reports that OpenAI is facing a significant revenue growth slowdown relative to its astronomical valuation.",
+      "hn_take": "Discussions centered on venture capital valuation traps, with multiple users noting they abandoned paid subscriptions due to frustrating safety refusals and opaque reasoning compared to open alternatives."
     },
     {
-      "object_id": "50866496",
-      "title": "Southern Ocean nears shell-dissolving threshold",
-      "domain": "science.org",
-      "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
-      "hn_url": "https://news.ycombinator.com/item?id=50866496",
-      "points": 195,
-      "comments": 209,
-      "tldr": "A report in Science warns that ocean acidification in the Southern Ocean is approaching critical tipping points where waters become corrosive enough to dissolve the calcium carbonate shells of marine organisms.",
-      "hn_take": "Discussions focus on the existential dread of marine ecosystem collapse, with users expressing despair over public indifference to ocean acidification and the lack of political will to curb emissions."
-    },
-    {
-      "object_id": "50863491",
-      "title": "Humans Have Rights. Machines Do Not",
-      "domain": "spectrum.ieee.org",
-      "url": "https://spectrum.ieee.org/human-vs-machine-rights",
-      "hn_url": "https://news.ycombinator.com/item?id=50863491",
-      "points": 184,
-      "comments": 186,
-      "tldr": "An IEEE Spectrum editorial argues that legal rights and moral considerations belong exclusively to human beings, rejecting the premise of granting legal personhood to algorithmic machines.",
-      "hn_take": "Commenters agree on machine accountability but caution that corporations routinely exploit automated systems as moral liability sponges to deflect legal culpability from human executives."
-    },
-    {
-      "object_id": "50866224",
-      "title": "Where we live, and where we don't",
-      "domain": "wherewelive.bogachev.fr",
-      "url": "https://wherewelive.bogachev.fr/",
-      "hn_url": "https://news.ycombinator.com/item?id=50866224",
+      "object_id": "50867684",
+      "title": "QEMU is wasting your time",
+      "domain": "fzakaria.com",
+      "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+      "hn_url": "https://news.ycombinator.com/item?id=50867684",
       "points": 177,
-      "comments": 66,
-      "tldr": "An interactive global population map illustrates that humanity inhabits only 16 percent of the Earth's total landmass, explaining the geographic and climatic factors behind uninhabited regions.",
-      "hn_take": "Users find the visual comparisons of population density striking, noting how dramatically empty vast continental interiors and US states appear despite their disproportionate political representation."
+      "comments": 71,
+      "tldr": "The author outlines how standard QEMU VM testing causes massive delays in NixOS test suites and demonstrates how deterministic VMs with virtualized clocks can skip idle wait times.",
+      "hn_take": "While developers confirmed that waiting for integration test timers is a major pain point, several criticized the post for clickbait framing and the demanding complexity of the Nix ecosystem."
+    },
+    {
+      "object_id": "50875702",
+      "title": "Apple's password reset is offline with error 503",
+      "domain": "iforgot.apple.com",
+      "url": "https://iforgot.apple.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50875702",
+      "points": 165,
+      "comments": 79,
+      "tldr": "Apple's web-based password reset portal suffered an outage, serving HTTP 503 and API errors to users attempting to recover accounts.",
+      "hn_take": "Users expressed intense frustration with Apple's brittle account verification workflows, observing that failing web recovery flows often mislead users into thinking they entered the wrong credentials."
+    },
+    {
+      "object_id": "50872883",
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "domain": "github.com",
+      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+      "hn_url": "https://news.ycombinator.com/item?id=50872883",
+      "points": 159,
+      "comments": 23,
+      "tldr": "A hardware reverse-engineering post shows how to perform electromagnetic fault injection on a Bosch smart home microcontroller to bypass flash lock bits and dump device firmware.",
+      "hn_take": "Hardware hackers lauded the practical fault-injection demonstration, remarking that physical device protection often targets corporate intellectual property rather than real user threat models."
+    },
+    {
+      "object_id": "50869674",
+      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+      "domain": "tunbury.org",
+      "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+      "hn_url": "https://news.ycombinator.com/item?id=50869674",
+      "points": 141,
+      "comments": 5,
+      "tldr": "An engineer implemented Zinc, a custom FPGA soft CPU written in Hardcaml that executes OCaml bytecode natively and runs the unmodified OCaml toplevel.",
+      "hn_take": "The project sparked nostalgic admiration among low-level developers, prompting comparisons to historic bytecode-native chips like Java processors and Prolog abstract machines."
+    },
+    {
+      "object_id": "50872936",
+      "title": "RScode: A VSCode Clone in Rust",
+      "domain": "github.com",
+      "url": "https://github.com/rokartur/rscode",
+      "hn_url": "https://news.ycombinator.com/item?id=50872936",
+      "points": 137,
+      "comments": 115,
+      "tldr": "RScode is an open-source project rebuilding the Visual Studio Code editor in Rust to improve startup latency and reduce memory consumption.",
+      "hn_take": "Developers were impressed that extension compatibility works out of the box, though many questioned the long-term maintainability and noted the high API cost of using LLMs to drive large-scale rewrites."
+    },
+    {
+      "object_id": "50869295",
+      "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+      "domain": "github.com",
+      "url": "https://github.com/Pauli1Go/a12z-linux",
+      "hn_url": "https://news.ycombinator.com/item?id=50869295",
+      "points": 136,
+      "comments": 37,
+      "tldr": "A developer successfully booted Debian Linux with GNOME on a 2020 iPad Pro with an A12Z processor using a tethered RP2350-driven boot ROM exploit and Asahi GPU drivers.",
+      "hn_take": "Enthusiasts celebrated the hack as a vital victory for hardware longevity, hoping it leads to untethered setups that save capable older Apple tablets from turning into e-waste."
+    },
+    {
+      "object_id": "50870982",
+      "title": "Why JRR Tolkien never goes out of date",
+      "domain": "economist.com",
+      "url": "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
+      "hn_url": "https://news.ycombinator.com/item?id=50870982",
+      "points": 121,
+      "comments": 258,
+      "tldr": "An essay examines the enduring cultural and literary power of J.R.R. Tolkien's high fantasy universe across generations.",
+      "hn_take": "Commenters fiercely debated the literary legacy of Middle-earth, arguing whether Tolkien's world offers an essential moral masterpiece or outdated, racially simplistic tropes."
+    },
+    {
+      "object_id": "50869920",
+      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+      "domain": "github.com",
+      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "hn_url": "https://news.ycombinator.com/item?id=50869920",
+      "points": 120,
+      "comments": 83,
+      "tldr": "OpenAI published a paper detailing an AI-generated mathematical proof of Schanuel's conjecture in transcendental number theory.",
+      "hn_take": "While mathematicians debated the practical significance and verification time required for the proof, others expressed shock at the rapid cadence of automated conjecture solutions coming from frontier labs."
     }
   ],
   "ask_show": [
     {
-      "object_id": "50865101",
-      "title": "Show HN: No Slop UI",
-      "hn_url": "https://news.ycombinator.com/item?id=50865101",
-      "points": 147,
-      "comments": 105,
-      "top_comments": [
-        "captbean: Cheers Leo i just had a look and i will def be pointing my agents at this to take it for a test soon! Bean\n  -> LeoStehlik: cheers bud, any trouble, or anything that's worth improving, give me a shout. Leo",
-        "8by3: I've never ended up with a purple looking slop site, without any special effort. Possibly because I've never tried to one shot a design, and also I like using daisyUI themes which are good starting points\n  -> LeoStehlik: I've plumbed the coss ui for this one. This little thing started say March / April this year when you wanted a dashboard and it would be horrible-looking slop. It improved over the months. Then adding themes/libraries came later. This one is...",
-        "developer1XD: nice! im using it as MY ui design so credit to you!"
-      ]
-    },
-    {
       "object_id": "50869932",
       "title": "Ask HN: How unsafe are old devices?",
       "hn_url": "https://news.ycombinator.com/item?id=50869932",
-      "points": 48,
-      "comments": 52,
+      "points": 54,
+      "comments": 59,
       "top_comments": [
         "benoau: I would imagine there's a significant risk because ads are traditionally a very popular vector for malware. The other factor is even though they don't \"browse the net\" the skivvy ways ads miniaturize and fake close/continue buttons to maximize clicking-through to open web pages and/or embedded web views are worse because you're going directly to a...\n  -> Palomides: or participate in botnets and residential proxy crap using your connection",
-        "stop50: I would say the ads are the highest risks, but for this an recursive dns resolver that blocks ads should help a lot.",
+        "stop50: I would say the ads are the highest risks, but for this an recursive dns resolver that blocks ads should help a lot.\n  -> patrakov: Install AdAway. It still works, and it does the work locally.",
         "lukan: \"they really only play free games that chuck ads at them every other minute. \" The risk here is mainly to their minds. Otherwise I would have just used a throwaway google account, instead of using your own. If that mobile is now registered to your main (important) google account for that device - then if that old mobile is owned (decent risk with..."
       ]
     },
     {
-      "object_id": "50863119",
-      "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
-      "hn_url": "https://news.ycombinator.com/item?id=50863119",
-      "points": 90,
-      "comments": 47,
+      "object_id": "50868134",
+      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+      "hn_url": "https://news.ycombinator.com/item?id=50868134",
+      "points": 112,
+      "comments": 46,
       "top_comments": [
-        "7777777phil: Super cool, thanks for sharing this! I was experimenting with a TRMNL e ink display earlier this year trying to achieve something similar. But having the fidelity of an ipad display as well as touch for minimal interaction just leaves you with so many more options.\n  -> zubspace: I bought a reTerminal E1003, a b/w e-paper display with touch recently. With claude I programmed a client/server app (arduino+.net server) for it which periodically syncs a nextcloud calendar through wifi and shows it on the screen. The touch...\n  -> Fnoord: I wouldn't want a device from someone like this [1] [1] https://www.reddit.com/r/ATPfm/comments/1r70awh/why_did_marc...",
-        "danielheath: I setup a similar screen, with the camera used to detect motion; the screen switches off after 30 seconds of nothing moving.",
-        "laktak: How would you avoid battery swelling if it's always plugged in?"
+        "m4rtink: Or just replace the board & kepp the sensors ? This can be done for the Vindriktig boxes they used to sell: https://www.laskakit.cz/en/laskakit-esp-vindriktning-esp-32-...",
+        "imdsm: I'm sure it's a great project but my god I hate how AI writes. > A Seeed XIAO ESP32-C3 inside the case, on ESPHome. IKEA's firmware keeps running. An <item> in the <x>. Another short sentence here. Nobody writes like this so how has AI learnt this?\n  -> illright: idk, I could see myself writing this, considering this is meant to be a succinct description of the project\n  -> wpm: It's from marketing speak applied writ large to non-marketing circumstances. Basically just a Mad Lib. A ______ inside the ______. Gimme two nouns.",
+        "Gys: I was looking for a CO2 and PPM sensor and considered this Ikea device. It seems good value for money: https://breathesafeair.com/ikea-alpstuga-review/ But I decided to buy a Qingping air monitor lite instead because according to the same website that is a very accurate device. Very happy with it now."
+      ]
+    },
+    {
+      "object_id": "50867755",
+      "title": "Show HN: Hacker News Power Tools",
+      "hn_url": "https://news.ycombinator.com/item?id=50867755",
+      "points": 39,
+      "comments": 22,
+      "top_comments": [
+        "bjord: your leading feature is the ability to generate responses with an LLM? this sucks\n  -> krapp: Welcome to the future, I guess.\n  -> seizethecheese: Almost certainly fake upvotes right? The whole page is slop too.",
+        "greggsy: There are some things I’d like to change about this site (native dark mode without Dark Reader). Turning it into Reddit is at the very bottom of that list. I like not having everything at my finger tips. It’s one of the last vestiges of ‘slow’ internet. It would be naive of me to think that power users and marketing teams aren’t already using...\n  -> WarOnPrivacy: > some things I’d like to change about this site (native dark mode without Dark Reader) I've come to feel the opposite way. I already have Dark Reader and will continue to need it for all the other sites I visit.\n  -> The_President: Given how many mainstream sites just plain don't use @media prefers-theme blocks, one might conclude it's a conspiracy to drive up app downloads.",
+        "turtlebits: A static website doesn't need power tools. I don't need to add bells and whistles to my newspaper. Please keep the low effort vibe coded stuff to yourself."
       ]
     }
   ]
