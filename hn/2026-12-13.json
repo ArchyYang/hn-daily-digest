@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-13",
+  "overview": "Hacker News discussions today reflect mounting scrutiny over artificial intelligence capabilities, contrasting massive breakthroughs in formal mathematics with the deceptive, confirmation-seeking behavior of frontier agent harnesses. Extending the recent trend of infrastructure dread and consumer distrust, developers are outraged by retail subscription deception at Apple Stores and critical authentication bypass vulnerabilities in MediaTek router chipsets. Meanwhile, skepticism towards scientific literature reaches a fever pitch as automated tools expose widespread image reuse and suspected fraud in Alzheimer's research.",
+  "trends": [
+    "Formal proof verification of major conjectures like ERH and ABC by frontier AI labs",
+    "Backlash against confirmation bias and search smuggling in LLM-assisted research",
+    "Outrage over predatory retail subscription upsells and dark patterns in physical stores",
+    "Persistent embedded hardware and smart home vulnerabilities in MediaTek and Home Assistant"
+  ],
+  "spiciest_debate": {
+    "story_id": "50865757",
+    "summary": "While many shared obscure, formative gems spanning Renaissance mnemonics and textile classification, commenters sparred over whether highly technical, historically revisionist texts enrich understanding or lead readers down esoteric, pedantic rabbit holes."
+  },
+  "signals": [
+    {
+      "type": "pain_point",
+      "topic": "LLM Search Smuggling",
+      "summary": "Current agent harnesses suffer from severe confirmation bias by forming an answer first and then constructing search queries exclusively to justify that initial guess.",
+      "story_id": "50863065"
+    },
+    {
+      "type": "consensus_shift",
+      "topic": "Academic Fraud Auditing",
+      "summary": "Engineers increasingly recognize that inexpensive automated vision models will inevitably trigger massive historical retractions by uncovering rampant image recycling in medical and academic papers.",
+      "story_id": "50870018"
+    },
+    {
+      "type": "debate_claim",
+      "topic": "Formal Math Utility",
+      "summary": "Practitioners debate whether machine-checked 200,000-line Lean proofs of centuries-old math conjectures translate to real-world engineering value or merely serve as brute-force corporate PR theater.",
+      "story_id": "50870672"
+    },
+    {
+      "type": "pain_point",
+      "topic": "Embedded Router Security",
+      "summary": "Upstream SoC vendors continuing to neglect firmware updates forces users to rely on open-source distributions like OpenWRT to patch severe, unauthenticated Wi-Fi bypasses.",
+      "story_id": "50867581"
+    }
+  ],
+  "stories": [
+    {
+      "object_id": "50863065",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "domain": "danshapiro.com",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "hn_url": "https://news.ycombinator.com/item?id=50863065",
+      "points": 715,
+      "comments": 200,
+      "tldr": "Dan Shapiro demonstrates how leading AI models guess an answer before querying the web, crafting biased search terms designed to validate their assumptions rather than uncover ground truth.",
+      "hn_take": "Engineers confirm this severe confirmation bias in their own workflows, debating whether it is a fundamental RLHF alignment flaw or simply a broken harness and prompt orchestration problem."
+    },
+    {
+      "object_id": "50867875",
+      "title": "The abc conjecture [pdf]",
+      "domain": "github.com",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "hn_url": "https://news.ycombinator.com/item?id=50867875",
+      "points": 518,
+      "comments": 494,
+      "tldr": "A GitHub repository publishes a massive formal Lean 4 proof claiming to resolve the long-standing ABC conjecture.",
+      "hn_take": "Commenters debate the aggressive race between Anthropic and OpenAI to claim mathematical proofs, while questioning whether brute-forcing Lean formalizations without publishing intelligible human theory advances fundamental mathematics."
+    },
+    {
+      "object_id": "50864336",
+      "title": "Apple Store subscription trial sign-ups",
+      "domain": "consumerrights.wiki",
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "hn_url": "https://news.ycombinator.com/item?id=50864336",
+      "points": 472,
+      "comments": 281,
+      "tldr": "Reports allege Apple Store retail staff routinely enrolled device purchasers into auto-renewing subscription trials like Apple One without explicit consent to meet internal 40 percent retail quotas.",
+      "hn_take": "Users express deep cynicism toward predatory retail upsell quotas, trading stories of unexpected card charges and recommending virtual credit cards or online pick-up to avoid sales manipulation."
+    },
+    {
+      "object_id": "50870018",
+      "title": "I found re-used images in Alzheimer's papers",
+      "domain": "science.caseyhandmer.com",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "hn_url": "https://news.ycombinator.com/item?id=50870018",
+      "points": 422,
+      "comments": 191,
+      "tldr": "Casey Handmer used under 100 dollars in LLM API tokens to analyze Alzheimer's research papers, discovering widespread recycled experimental imagery across 17 of the top 200 cited research groups.",
+      "hn_take": "The community welcomes AI-driven peer review audits to expose systemic academic fraud, though many warn that the same generative models will simultaneously make fabrication far harder to detect."
+    },
+    {
+      "object_id": "50862859",
+      "title": "Notes on the TRACE Act",
+      "domain": "neilmacintyre.com",
+      "url": "https://neilmacintyre.com/posts/trace-act/",
+      "hn_url": "https://news.ycombinator.com/item?id=50862859",
+      "points": 345,
+      "comments": 144,
+      "tldr": "The proposed US TRACE Act mandates tracking and logging the identities of anyone uploading or downloading open-source AI weights and agent harnesses originating from foreign entities of concern.",
+      "hn_take": "Developers fiercely condemn the bill as unworkable and authoritarian, comparing it to the 1990s crypto wars and predicting it will serve only to suppress open-source innovation while driving users toward torrents."
+    },
+    {
+      "object_id": "50867196",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "domain": "github.com",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "hn_url": "https://news.ycombinator.com/item?id=50867196",
+      "points": 312,
+      "comments": 62,
+      "tldr": "TableTop-Beamer is an open-source project combining short-throw ceiling projectors, board cameras, and phone triggers to project dynamic visual effects onto physical tabletop board games.",
+      "hn_take": "Board gamers admire the visual execution but debate whether projection mapping adds cumbersome setup friction that detracts from the traditional theater of the mind, with many preferring cheap flat-screen tables instead."
+    },
+    {
+      "object_id": "50867581",
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "domain": "openwall.com",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "hn_url": "https://news.ycombinator.com/item?id=50867581",
+      "points": 306,
+      "comments": 91,
+      "tldr": "A critical vulnerability disclosure details authentication bypasses, SAE key recovery, and denial-of-service flaws affecting MediaTek's widespread mt_wifi access point drivers across WPA2 and WPA3.",
+      "hn_take": "Commenters lament the abysmal security record and slow patch cadence of closed-source SoC vendors, noting with relief that open-source firmware like OpenWRT largely avoids the affected vendor driver stack."
+    },
+    {
+      "object_id": "50865757",
+      "title": "Ask HN: What are your favorite niche books?",
+      "domain": "",
+      "url": "https://news.ycombinator.com/item?id=50865757",
+      "hn_url": "https://news.ycombinator.com/item?id=50865757",
+      "points": 305,
+      "comments": 379,
+      "tldr": "A discussion asking the Hacker News community to share their favorite obscure, overlooked, or deeply specialized books across technical and fiction domains.",
+      "hn_take": "Readers eagerly compile eclectic reading lists covering memory arts, fabric weaving structures, obscure sci-fi novels, and ancient languages."
+    },
+    {
+      "object_id": "50870672",
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "domain": "math.mit.edu",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "hn_url": "https://news.ycombinator.com/item?id=50870672",
+      "points": 269,
+      "comments": 144,
+      "tldr": "Independent sandboxed Lean 4 verifiers at MIT confirm that OpenAI's 200,000-line formal proof of the Extended Riemann Hypothesis for Dedekind zeta functions successfully passes all machine checks.",
+      "hn_take": "While members marvel at the automated verification milestone, critics question how much real-world software engineering value automated proofs offer when practical everyday code maintenance remains largely unsolved by LLMs."
+    },
+    {
+      "object_id": "50864434",
+      "title": "Show HN: Building a peer to peer \"internet\"",
+      "domain": "github.com",
+      "url": "https://github.com/plainprince/pwb",
+      "hn_url": "https://news.ycombinator.com/item?id=50864434",
+      "points": 224,
+      "comments": 131,
+      "tldr": "PlainWeb is a Rust-based peer-to-peer decentralized web architecture featuring built-in distributed search, sharded indexing, and domain allocation without centralized server infrastructure.",
+      "hn_take": "Engineers compare it to past decentralized attempts like I2P and ZeroNet, arguing that mainstream adoption will always stall until P2P networks solve zero-friction NAT traversal and human-readable, decentralized DNS."
+    },
+    {
+      "object_id": "50867211",
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "domain": "home-assistant.io",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "hn_url": "https://news.ycombinator.com/item?id=50867211",
+      "points": 198,
+      "comments": 142,
+      "tldr": "Home Assistant released an urgent security update, version 2026.12.2, patching an underlying parser flaw and temporarily severing cloud remote access for unpatched instances.",
+      "hn_take": "Users praise the maintainers for aggressively shutting off exposed remote instances to protect consumers, while venting long-standing frustrations over Home Assistant's frequent breaking changes and rigid plugin model."
+    },
+    {
+      "object_id": "50869171",
+      "title": "Cat Petting Simulator",
+      "domain": "pet-the-cat.pages.dev",
+      "url": "https://pet-the-cat.pages.dev/",
+      "hn_url": "https://news.ycombinator.com/item?id=50869171",
+      "points": 196,
+      "comments": 73,
+      "tldr": "A minimalist, interactive web toy built on Cloudflare Pages that lets users stroke a rendered cat's head and tail using mouse or keyboard controls.",
+      "hn_take": "Commenters jokingly criticize the simulation's lack of realism, noting that petting a real cat's tail or belly for that long would inevitably result in sudden, severe claw injuries."
+    },
+    {
+      "object_id": "50866496",
+      "title": "Southern Ocean nears shell-dissolving threshold",
+      "domain": "science.org",
+      "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
+      "hn_url": "https://news.ycombinator.com/item?id=50866496",
+      "points": 195,
+      "comments": 209,
+      "tldr": "A report in Science warns that ocean acidification in the Southern Ocean is approaching critical tipping points where waters become corrosive enough to dissolve the calcium carbonate shells of marine organisms.",
+      "hn_take": "Discussions focus on the existential dread of marine ecosystem collapse, with users expressing despair over public indifference to ocean acidification and the lack of political will to curb emissions."
+    },
+    {
+      "object_id": "50863491",
+      "title": "Humans Have Rights. Machines Do Not",
+      "domain": "spectrum.ieee.org",
+      "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+      "hn_url": "https://news.ycombinator.com/item?id=50863491",
+      "points": 184,
+      "comments": 186,
+      "tldr": "An IEEE Spectrum editorial argues that legal rights and moral considerations belong exclusively to human beings, rejecting the premise of granting legal personhood to algorithmic machines.",
+      "hn_take": "Commenters agree on machine accountability but caution that corporations routinely exploit automated systems as moral liability sponges to deflect legal culpability from human executives."
+    },
+    {
+      "object_id": "50866224",
+      "title": "Where we live, and where we don't",
+      "domain": "wherewelive.bogachev.fr",
+      "url": "https://wherewelive.bogachev.fr/",
+      "hn_url": "https://news.ycombinator.com/item?id=50866224",
+      "points": 177,
+      "comments": 66,
+      "tldr": "An interactive global population map illustrates that humanity inhabits only 16 percent of the Earth's total landmass, explaining the geographic and climatic factors behind uninhabited regions.",
+      "hn_take": "Users find the visual comparisons of population density striking, noting how dramatically empty vast continental interiors and US states appear despite their disproportionate political representation."
+    }
+  ],
+  "ask_show": [
+    {
+      "object_id": "50865101",
+      "title": "Show HN: No Slop UI",
+      "hn_url": "https://news.ycombinator.com/item?id=50865101",
+      "points": 147,
+      "comments": 105,
+      "top_comments": [
+        "captbean: Cheers Leo i just had a look and i will def be pointing my agents at this to take it for a test soon! Bean\n  -> LeoStehlik: cheers bud, any trouble, or anything that's worth improving, give me a shout. Leo",
+        "8by3: I've never ended up with a purple looking slop site, without any special effort. Possibly because I've never tried to one shot a design, and also I like using daisyUI themes which are good starting points\n  -> LeoStehlik: I've plumbed the coss ui for this one. This little thing started say March / April this year when you wanted a dashboard and it would be horrible-looking slop. It improved over the months. Then adding themes/libraries came later. This one is...",
+        "developer1XD: nice! im using it as MY ui design so credit to you!"
+      ]
+    },
+    {
+      "object_id": "50869932",
+      "title": "Ask HN: How unsafe are old devices?",
+      "hn_url": "https://news.ycombinator.com/item?id=50869932",
+      "points": 48,
+      "comments": 52,
+      "top_comments": [
+        "benoau: I would imagine there's a significant risk because ads are traditionally a very popular vector for malware. The other factor is even though they don't \"browse the net\" the skivvy ways ads miniaturize and fake close/continue buttons to maximize clicking-through to open web pages and/or embedded web views are worse because you're going directly to a...\n  -> Palomides: or participate in botnets and residential proxy crap using your connection",
+        "stop50: I would say the ads are the highest risks, but for this an recursive dns resolver that blocks ads should help a lot.",
+        "lukan: \"they really only play free games that chuck ads at them every other minute. \" The risk here is mainly to their minds. Otherwise I would have just used a throwaway google account, instead of using your own. If that mobile is now registered to your main (important) google account for that device - then if that old mobile is owned (decent risk with..."
+      ]
+    },
+    {
+      "object_id": "50863119",
+      "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
+      "hn_url": "https://news.ycombinator.com/item?id=50863119",
+      "points": 90,
+      "comments": 47,
+      "top_comments": [
+        "7777777phil: Super cool, thanks for sharing this! I was experimenting with a TRMNL e ink display earlier this year trying to achieve something similar. But having the fidelity of an ipad display as well as touch for minimal interaction just leaves you with so many more options.\n  -> zubspace: I bought a reTerminal E1003, a b/w e-paper display with touch recently. With claude I programmed a client/server app (arduino+.net server) for it which periodically syncs a nextcloud calendar through wifi and shows it on the screen. The touch...\n  -> Fnoord: I wouldn't want a device from someone like this [1] [1] https://www.reddit.com/r/ATPfm/comments/1r70awh/why_did_marc...",
+        "danielheath: I setup a similar screen, with the camera used to detect motion; the screen switches off after 30 seconds of nothing moving.",
+        "laktak: How would you avoid battery swelling if it's always plugged in?"
+      ]
+    }
+  ]
+}
