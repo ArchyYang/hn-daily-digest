@@ -1,238 +1,244 @@
 {
   "date": "2026-12-16",
-  "overview": "Hacker News discussions today blend deep frustration over corporate AI pricing models, software bloat, and aggressive digital monitoring with fascination for low-level engineering and alternative runtime implementations. Building on recent days' anxiety surrounding vendor lock-in and agentic overhead, developers are increasingly questioning the compounding costs and productivity trade-offs of modern AI tooling.",
+  "overview": "Hacker News discussions today reflect mounting anxiety over the asymmetric impact of autonomous AI on security and labor, alongside deep mourning for independent digital preservation following the seizure of Anna's Archive. Expanding on yesterday's tensions regarding model safety and enterprise fragility, engineers are confronting real-world fallout from autonomous offensive AI exploiting legacy systems while corporate defenses scramble to respond. Concurrently, pushback against invasive platform controls and tech gatekeeping continues, visible across grassroots movements for mobile hardware sovereignty and regulatory settlements reining in big tech in schools.",
   "trends": [
-    "Growing developer revolt against escalating AI agent costs, strict token consumption limits, and aggressive vendor rent-seeking",
-    "Fascination with low-level runtime reimplementations, alternative GPU compatibility layers, and standalone system tools",
-    "Escalating anxiety over software bloat, massive SDK sizes, and heavy binary footprints caused by automated tooling",
-    "Outrage at corporate and judicial overreach regarding digital censorship, forced app lock-in, and benchmark gaming"
+    "Escalating enterprise disruption from automated AI attack tools exposing systemic legacy tech debt",
+    "Deep mourning and decentralization debates following the sudden shutdown of Anna's Archive",
+    "Growing civic and regulatory backlash against Big Tech incursions into education and consumer device control",
+    "Skepticism toward frontier model benchmarks that fail to reflect real-world professional domain expertise"
   ],
   "spiciest_debate": {
-    "story_id": "50911359",
-    "summary": "Commenters clashed over whether soaring AI operational costs and strict usage ceilings will force a mass migration toward affordable open-weight models, or if developers will remain trapped by proprietary agentic ecosystems they cannot live without."
+    "story_id": "50918608",
+    "summary": "Commenters expressed fierce outrage over reports that Howard Lutnick sought an equity stake in Samsung, comparing the maneuver to mob-style shakedowns and unchecked corruption. Others debated whether such transactional leverage is simply modern industrial geopolitics, pointing to prior interventions in Intel and sovereign trade deals."
   },
   "signals": [
     {
       "type": "pain_point",
-      "topic": "AI SDK Binary Bloat",
-      "summary": "Developers are frustrated by massive, auto-generated SDKs that inflate compiled binary sizes by tens of megabytes for basic API calls.",
-      "story_id": "50906767"
+      "topic": "Offensive AI Asymmetry",
+      "summary": "Autonomous AI attack tools rapidly weaponize legacy corporate tech debt while defensive responses remain agonizingly manual and reactive.",
+      "story_id": "50914441"
+    },
+    {
+      "type": "pain_point",
+      "topic": "Hardware Remote Attestation",
+      "summary": "Hardware-backed integrity attestations like Google Play Integrity increasingly lock consumers out of basic societal infrastructure like banking on alternative operating systems.",
+      "story_id": "50925154"
     },
     {
       "type": "consensus_shift",
-      "topic": "Vibe-Coding Utility Fatigue",
-      "summary": "Engineering teams are noticing that while AI can rapidly generate bespoke internal tools, nobody except the original creator actually uses them.",
-      "story_id": "50908326"
+      "topic": "Clinical AI Viability",
+      "summary": "A decade after claims that AI would replace radiologists, developers and clinicians agree generalist models still fail overwhelmingly on comprehensive medical scan interpretation.",
+      "story_id": "50917761"
     },
     {
       "type": "debate_claim",
-      "topic": "AI Skill Atrophy",
-      "summary": "Junior developers express deep concern that heavy reliance on automated coding agents is causing their foundational problem-solving skills to deteriorate.",
-      "story_id": "50906074"
+      "topic": "Classroom Phone Bans",
+      "summary": "While educators often view smartphones as persistent addiction engines that require total bans, some tech advocates argue classrooms should teach responsible pedagogical usage instead.",
+      "story_id": "50915069"
     }
   ],
   "stories": [
     {
-      "object_id": "50906571",
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "domain": "github.com",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "hn_url": "https://news.ycombinator.com/item?id=50906571",
-      "points": 2017,
-      "comments": 1041,
-      "tldr": "A security researcher published an iOS sandbox escape zero-day affecting multiple system roots after receiving no response from Apple.",
-      "hn_take": "Users expressed dismay over Apple's sluggish vulnerability response times and the grim reality that automated report queues swallow independent submissions."
+      "object_id": "50924202",
+      "title": "The end of Anna's Archive",
+      "domain": "annas-archive.gl",
+      "url": "https://annas-archive.gl/",
+      "hn_url": "https://news.ycombinator.com/item?id=50924202",
+      "points": 1354,
+      "comments": 305,
+      "tldr": "Anna's Archive announced it has likely shut down after an apparent law enforcement action locked the team out of their servers and funds.",
+      "hn_take": "Commenters mourn the massive blow to open access while debating whether scraping Spotify drew fatal legal heat and criticizing the lack of fully decentralized, resilient torrent infrastructure."
     },
     {
-      "object_id": "50909348",
-      "title": "OpenPilot 1.0",
-      "domain": "blog.comma.ai",
-      "url": "https://blog.comma.ai/openpilot1.0/",
-      "hn_url": "https://news.ycombinator.com/item?id=50909348",
-      "points": 748,
-      "comments": 285,
-      "tldr": "Comma.ai released OpenPilot 1.0, an end-to-end vision-based driving model trained on 10 million minutes of human driving data.",
-      "hn_take": "Commenters celebrated the major milestone while debating hardware compatibility limitations and complex insurance regulations."
+      "object_id": "50915069",
+      "title": "I figured out how to handle cell phones in my classroom",
+      "domain": "jaywamsted.substack.com",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "hn_url": "https://news.ycombinator.com/item?id=50915069",
+      "points": 611,
+      "comments": 484,
+      "tldr": "A teacher shares practical classroom management strategies for handling student smartphone use without relying purely on punitive top-down measures.",
+      "hn_take": "The thread is split between those who view smartphones as purely addictive distractions best solved by strict bans and those arguing schools should adapt devices as educational tools."
     },
     {
-      "object_id": "50913048",
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "domain": "openintelligence.foundation",
-      "url": "https://openintelligence.foundation/protect-open-models/",
-      "hn_url": "https://news.ycombinator.com/item?id=50913048",
-      "points": 634,
-      "comments": 239,
-      "tldr": "An open coalition published an open letter calling upon the US Congress to protect open-source and open-weight artificial intelligence.",
-      "hn_take": "The community drew heavy parallels to OpenAI's historical pivot away from open principles, viewing centralized restrictions with extreme cynicism."
-    },
-    {
-      "object_id": "50906074",
-      "title": "Ask HN: How do I stop getting dumber",
-      "domain": "",
-      "url": "https://news.ycombinator.com/item?id=50906074",
-      "hn_url": "https://news.ycombinator.com/item?id=50906074",
-      "points": 600,
-      "comments": 430,
-      "tldr": "A junior developer started an Ask HN thread asking how to prevent cognitive decline and skill atrophy while depending heavily on AI assistants.",
-      "hn_take": "Developers fiercely debated the necessity of enforcing strict, hand-written coding practice to combat the dangers of outsourcing human thought."
-    },
-    {
-      "object_id": "50903585",
-      "title": "Principles of Loop Engineering",
-      "domain": "jonathannen.com",
-      "url": "https://jonathannen.com/principles-of-loop-engineering/",
-      "hn_url": "https://news.ycombinator.com/item?id=50903585",
-      "points": 554,
-      "comments": 368,
-      "tldr": "An instructional post outlined the core principles of Loop Engineering to design self-correcting, autonomous AI agent workflows.",
-      "hn_take": "Skeptics dismissed the concept as repackaged management jargon designed to feed the frontier AI token duopoly."
-    },
-    {
-      "object_id": "50912948",
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "domain": "youtube.com",
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "hn_url": "https://news.ycombinator.com/item?id=50912948",
-      "points": 480,
-      "comments": 94,
-      "tldr": "Rtings discovered TV firmware actively detecting their testing patterns to artificially manipulate judder performance benchmarks.",
-      "hn_take": "Users expressed widespread outrage, comparing the hardware cheating to automotive emissions scandals and historical GPU benchmark gaming."
-    },
-    {
-      "object_id": "50905666",
-      "title": "Go Contributions in the LLM Era",
-      "domain": "go.dev",
-      "url": "https://go.dev/blog/llm-era",
-      "hn_url": "https://news.ycombinator.com/item?id=50905666",
-      "points": 390,
-      "comments": 135,
-      "tldr": "The Go project published new contribution guidelines requiring developers to fully review and understand code generated via LLMs.",
-      "hn_take": "HN praised the Go team for enforcing strict human accountability while remaining skeptical about how compliance can realistically be verified."
-    },
-    {
-      "object_id": "50910525",
-      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "domain": "health100.com",
-      "url": "https://www.health100.com/phr_privacy_policy",
-      "hn_url": "https://news.ycombinator.com/item?id=50910525",
-      "points": 362,
-      "comments": 103,
-      "tldr": "A privacy and security notice highlighted aggressive health record data collection practices tied to pharmacy mobile applications.",
-      "hn_take": "Users criticized corporate healthcare conglomerates for pushing mandatory digital interfaces that obscure health data tracking."
-    },
-    {
-      "object_id": "50911482",
-      "title": "Gemini Decision 2",
+      "object_id": "50921547",
+      "title": "Gemini Titanium",
       "domain": "blog.google",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "hn_url": "https://news.ycombinator.com/item?id=50911482",
-      "points": 336,
-      "comments": 96,
-      "tldr": "Google announced Gemini Decision 2, a low-cost model specialized for decision-making tasks and verification workflows.",
-      "hn_take": "Engineers discussed the surprising pricing strategy and explored potential use cases for cheap automated validation and reasoning loops."
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "hn_url": "https://news.ycombinator.com/item?id=50921547",
+      "points": 570,
+      "comments": 268,
+      "tldr": "Google announced Gemini Titanium, a specialized cybersecurity AI model designed to assist defenders in discovering vulnerabilities and securing systems.",
+      "hn_take": "Users expressed fatigue with inaccessible enterprise security announcements, criticizing Google for restricting the model to vetted partners and calling for open defensive models."
     },
     {
-      "object_id": "50908326",
-      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-      "domain": "",
-      "url": "https://news.ycombinator.com/item?id=50908326",
-      "hn_url": "https://news.ycombinator.com/item?id=50908326",
-      "points": 306,
-      "comments": 253,
-      "tldr": "An Ask HN thread explored why internal 'vibe-coded' team tools are rarely adopted by anyone other than their original creators.",
-      "hn_take": "Contributors noted that zero-cost creation leads to infinite fragmentation, and that products still require traditional user buy-in to survive."
+      "object_id": "50917761",
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "domain": "radaibench.org",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "hn_url": "https://news.ycombinator.com/item?id=50917761",
+      "points": 556,
+      "comments": 333,
+      "tldr": "A new benchmark called RadAIBench evaluated frontier multimodal AI models on full medical imaging scans and found they fail to generate accurate clinical reports 81-93% of the time.",
+      "hn_take": "Clinicians and engineers emphasized that Geoffrey Hinton's famous replacement prediction was deeply naive, though some debated whether general LLMs are unfair stand-ins for bespoke clinical models."
     },
     {
-      "object_id": "50910683",
-      "title": "Ask HN: Is Hacker News getting slower?",
-      "domain": "",
-      "url": "https://news.ycombinator.com/item?id=50910683",
-      "hn_url": "https://news.ycombinator.com/item?id=50910683",
-      "points": 243,
-      "comments": 126,
-      "tldr": "An Ask HN thread questioned whether Hacker News is experiencing noticeable navigational lag due to a surge in AI scraping bots.",
-      "hn_take": "Site moderator dang confirmed that heavy crawler traffic is impacting performance and that mitigation measures are being investigated."
+      "object_id": "50914441",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "domain": "krebsonsecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "hn_url": "https://news.ycombinator.com/item?id=50914441",
+      "points": 491,
+      "comments": 280,
+      "tldr": "Automated AI penetration testing tools like ARTEX and its forks are driving a wave of corporate breaches by rapidly finding and chaining together mundane misconfigurations and technical debt.",
+      "hn_take": "Engineers agree that widespread AI attack agents are making unaddressed tech debt untenable, though many lament that defensive tools remain largely gatekept by top research labs."
     },
     {
-      "object_id": "50906148",
-      "title": "ZRuby: A Ruby Implementation in Zig",
+      "object_id": "50921426",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "domain": "reuters.com",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "hn_url": "https://news.ycombinator.com/item?id=50921426",
+      "points": 486,
+      "comments": 201,
+      "tldr": "Google agreed to a $1 billion FTC settlement requiring the company to allow schools to opt out of AI search modes within educational products.",
+      "hn_take": "Commenters strongly supported the decision, arguing tech monopolies have aggressively pushed disruptive generative AI into formative education spaces without pedagogical justification."
+    },
+    {
+      "object_id": "50917360",
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "domain": "cloud-lab-lovis.vercel.app",
+      "url": "https://cloud-lab-lovis.vercel.app",
+      "hn_url": "https://news.ycombinator.com/item?id=50917360",
+      "points": 418,
+      "comments": 82,
+      "tldr": "Cloud Lab is a real-time browser demonstration rendering dynamic, photorealistic volumetric skies and clouds using WebGL 2.",
+      "hn_take": "Developers praised the rendering fidelity and interactive lighting controls, noting that implementing volumetric raymarching without modern WebGPU compute shaders is a remarkable technical feat."
+    },
+    {
+      "object_id": "50918608",
+      "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+      "domain": "ft.com",
+      "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+      "hn_url": "https://news.ycombinator.com/item?id=50918608",
+      "points": 392,
+      "comments": 383,
+      "tldr": "The Financial Times reported that Howard Lutnick sought a 15% equity stake in Samsung ahead of a bilateral U.S.-South Korea summit.",
+      "hn_take": "The discussion exploded into accusations of blatant state-level extortion, with users debating whether such strong-arm tactics represent standard economic statecraft or systemic institutional rot."
+    },
+    {
+      "object_id": "50920167",
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "domain": "apple.com",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "hn_url": "https://news.ycombinator.com/item?id=50920167",
+      "points": 364,
+      "comments": 151,
+      "tldr": "Apple and Micron expanded their partnership via an $8.5 billion agreement to manufacture low-power LPDDR5X memory for Apple's cellular modems in Virginia.",
+      "hn_take": "Readers welcomed domestic semiconductor fab expansion, while discussing the engineering reasons why dedicated cellular baseband processors require high-speed, power-efficient DRAM."
+    },
+    {
+      "object_id": "50921788",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "domain": "allstate.com",
+      "url": "https://www.allstate.com/serviceupdate",
+      "hn_url": "https://news.ycombinator.com/item?id=50921788",
+      "points": 340,
+      "comments": 267,
+      "tldr": "Allstate revealed it has experienced weeks of rolling customer-facing outages caused by continuous, aggressive automated attacks from AI-driven exploitation tools.",
+      "hn_take": "Commenters commended Allstate for rare corporate transparency about an active attack, but heavily criticized the insurer's call for AI regulation as an attempt to outsource blame for legacy security neglect."
+    },
+    {
+      "object_id": "50920909",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
       "domain": "github.com",
-      "url": "https://github.com/tenderlove/zruby",
-      "hn_url": "https://news.ycombinator.com/item?id=50906148",
-      "points": 232,
-      "comments": 41,
-      "tldr": "Ruby core contributor Aaron Patterson released ZRuby, a clean-room implementation of Ruby written in Zig.",
-      "hn_take": "The community enthusiastically welcomed a project from an esteemed Ruby legend, marveling at his prolific output and technical scope."
+      "url": "https://github.com/saadkamal/opensky",
+      "hn_url": "https://news.ycombinator.com/item?id=50920909",
+      "points": 338,
+      "comments": 95,
+      "tldr": "Opensky is an open-source alternative to OpenAI's Skydive desktop automation agent that supports voice and text control via cloud or local models.",
+      "hn_take": "While commenters praised the community's rapid reverse-engineering velocity, several raised skepticism over misleading sped-up demo videos and unmaintainable AI-generated spaghetti code."
     },
     {
-      "object_id": "50906352",
-      "title": "Spanish court has ordered Proton to comply with LaLiga's request and block sites",
-      "domain": "twitter.com",
-      "url": "https://twitter.com/ProtonVPN/status/2132843995231666445",
-      "hn_url": "https://news.ycombinator.com/item?id=50906352",
-      "points": 204,
-      "comments": 137,
-      "tldr": "A Spanish court ordered Proton to comply with LaLiga's sweeping request to block hundreds of thousands of entries over piracy concerns.",
-      "hn_take": "Commenters condemned the court's impossible demands and warned that overbroad VPN blocks will only push users toward riskier proxy networks."
+      "object_id": "50916849",
+      "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+      "domain": "upi.com",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+      "hn_url": "https://news.ycombinator.com/item?id=50916849",
+      "points": 317,
+      "comments": 212,
+      "tldr": "A new industry cybersecurity report claims North Korean state-sponsored threat actors were responsible for 83% of all global cryptocurrency theft throughout 2026.",
+      "hn_take": "Commenters cited the staggering figure as further evidence that cryptocurrency primarily functions as a vector for crime, though some noted a single massive exchange hack heavily skewed the percentage."
     },
     {
-      "object_id": "50906767",
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "domain": "jo3-l.dev",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "hn_url": "https://news.ycombinator.com/item?id=50906767",
-      "points": 196,
-      "comments": 113,
-      "tldr": "A developer discovered that integrating the Anthropic and OpenAI SDKs added 75 MB of bloat to a small Go binary.",
-      "hn_take": "Developers lamented the atrocious state of modern SDK supply chains and massive auto-generated codebases that bypass dead-code elimination."
+      "object_id": "50925154",
+      "title": "Own Your Phone Initiative",
+      "domain": "ownyourphone.org",
+      "url": "https://www.ownyourphone.org/",
+      "hn_url": "https://news.ycombinator.com/item?id=50925154",
+      "points": 257,
+      "comments": 58,
+      "tldr": "The Own Your Phone Initiative is a campaign advocating for international legal protections guaranteeing consumer rights to unlock bootloaders and run alternative OSs on mobile hardware.",
+      "hn_take": "Supporters agreed locked hardware creates unacceptable e-waste, but pointed out that hardware-backed attestation APIs like Play Integrity represent an even harder choke point than locked bootloaders."
     },
     {
-      "object_id": "50911359",
-      "title": "AI was cheap until we couldn't work without it",
-      "domain": "thepricer.org",
-      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "hn_url": "https://news.ycombinator.com/item?id=50911359",
-      "points": 171,
-      "comments": 207,
-      "tldr": "An analysis detailed how advanced AI computer assistants can rapidly consume dozens of dollars in usage credits per minute.",
-      "hn_take": "Readers argued that high-cost proprietary subscriptions make open-weight models the only viable future for avoiding perpetual rent-seeking."
+      "object_id": "50921804",
+      "title": "AI undermines decades of research on effective problem solving",
+      "domain": "fast.ai",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "hn_url": "https://news.ycombinator.com/item?id=50921804",
+      "points": 255,
+      "comments": 111,
+      "tldr": "Fast.ai founder Jeremy Howard argues that generative AI threatens human problem solving because models excel only at predefined tasks, ignoring the crucial discovery phase of framing problems.",
+      "hn_take": "The community debated whether this reflects inherent LLM limitations or poor user workflows, with several noting that AI-assisted iterative brainstorming often helps clarify ambiguous requirements."
+    },
+    {
+      "object_id": "50918356",
+      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "domain": "blog.ui.com",
+      "url": "https://blog.ui.com/article/introducing-unifi-remote",
+      "hn_url": "https://news.ycombinator.com/item?id=50918356",
+      "points": 255,
+      "comments": 107,
+      "tldr": "Ubiquiti announced UniFi Remote and a dedicated hardware IP KVM to provide out-of-band remote console management integrated into the UniFi ecosystem.",
+      "hn_take": "Homelabbers and network engineers welcomed the turnkey central management integration, though some raised concerns over high hardware costs and centralizing root access inside a single cloud account."
     }
   ],
   "ask_show": [
     {
-      "object_id": "50905886",
-      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
-      "hn_url": "https://news.ycombinator.com/item?id=50905886",
-      "points": 116,
-      "comments": 54,
+      "object_id": "50922488",
+      "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
+      "hn_url": "https://news.ycombinator.com/item?id=50922488",
+      "points": 120,
+      "comments": 183,
       "top_comments": [
-        "dhruv3006: How is this different from https://cua.ai/ - or maybe how does cua add on to this?\n  -> windsor: Cua is for computer use. Screenshots, mouse and keyboard, GUI, etc. It's one layer above. They build the interface on top of some server with their desktop image and give the API to agents. A Dedalus Machine is that \"some server,\" in the form of a...",
-        "leonkennedycall: Scale-to-zero with a real kernel + /dev/kvm is super interesting — especially for bursty browser/GUI agent sandboxes where cold-booting a full VM per task usually kills latency. Out of curiosity, how does dedalusfs handle heavy random writes (like SQLite or browser profile directories) before the WAL checkpoints back to S3 on rapid sleep/wake...\n  -> windsor: We try to do everything locally, either in-memory or on scratch disk, as much as we can. The local journal is ack'd and replicated for durability before a checkpointing algorithm (similar to Postgres) is applied to the local WAL checkpoints to send...",
-        "nicksuperb: What's the pitch if I'm already on lambda microvms or fly.io sprites?"
+        "bubblegumcrisis: I want to add one addendum. I think, if the AIs were trained on non-copyright material- from 100 years ago - I'd have no problem. It's not that they create copies - it's that they create copies of living work.\n  -> rerdavies: Expression should be copyrightable; ideas should not. And it isn't illegal to draw a picture of Mickey Mouse for your own purposes. (It only becomes illegal when you try to profit off the picture you have drawn, whether you used pink crayons to draw...",
+        "infamouscow: Software is full of neurodivergent (ND) people. The ND experience is noticing deep underlying patterns and inefficiencies that neurotypical (NT) seemingly refuse to entertain or address because doing so undermines some braindead social norm. Then we get AI and company executives desperately AI-maxxing their orgs because they know market forces...\n  -> cbluth: I agree with your point to a large degree, but you could omit details about ND folks and still be spot on, why make it about neurodivergency?\n  -> ChrisLTD: Or maybe AI is going to hyper charge politics because that’s all that’s going to be left for workers.",
+        "D-Machine: I suppose if you are downtrodden and un-accomplished, and/or otherwise filled with ressentiment and/or destructive envy, then AI being a Great Equalizer could be a source of comfort (provided you neglect to consider that, insofar as it equalizes, it could also concentrate power so profoundly as to undermine any social gains that come from that..."
       ]
     },
     {
-      "object_id": "50906026",
-      "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
-      "hn_url": "https://news.ycombinator.com/item?id=50906026",
-      "points": 147,
-      "comments": 35,
+      "object_id": "50914832",
+      "title": "Ask HN: Is the mood tense?",
+      "hn_url": "https://news.ycombinator.com/item?id=50914832",
+      "points": 100,
+      "comments": 115,
       "top_comments": [
-        "cleett: Hi HN, I built AMDA, a clean-room CUDA-compatible GPU stack for AMD GPUs written from scratch in std-only Rust (zero external crates, zero /opt/rocm userspace libraries, zero nvcc). The goal was to see what happens if you skip the 10-25 GB HIP -> CLR -> ROCr -> Thunk stack entirely and talk directly to Linux /dev/kfd and 64-byte HSA AQL user-mode...\n  -> latchkey: first off, really love seeing people come up with these sorts of things. > awaiting 8x MI300X cloud availability for live head-to-head runs against RCCL hot aisle has 8x mi300x available on-demand. disclosure, ceo.\n  -> sheepscreek: sounds impressive, congrats! could you share a sense of the effort it took to get to this point?",
-        "flying-kestrel: Okay, this is seriously cool. I've long since wondered why AMD didn't provide something like this (namely, a relatively thin direct translation layer) instead of just the relatively heavyweight ROCm, and assumed I was just misunderstanding the problem space. I'll go submit a hardware report for my AMD GPUs and will be keeping an eye on this!\n  -> pyreko: I remember there was a project they were originally backing that did this, but they backed out... I think people were speculating that there may have been legal fears? EDIT: it was https://github.com/vosen/ZLUDA I believe.\n  -> wmf: It's possible that Nvidia would sue over this, although such a suit would invite antitrust scrutiny. It's similar to the Oracle v. Google lawsuit about reimplementing Java. CUDA kernels optimized for Nvidia's 32-wide architecture don't run well on...",
-        "bigwheels: Super cool and clever. How does this deal with the inherent differences of how CUDA breaks down Thread/Block/Grid/Warp work compared to AMD Wavefront?"
+        "joegibbs: It’s advancing at a bit of a worrying pace. I think people can feel that it’s perhaps too fast for society to deal with. Imagine if it was 20 years from GPT 3.5 to 6.3: it would have felt like a very natural progression. But in four years it seems like a breakneck speed, the disruption from the last model is itself disrupted by the next one before...\n  -> bojanm07: This speed of advancement is not sustainable, I think we are already seeing the start of it: more and more billions (and trees burnt) are necessary for lesser increment in performance that before.",
+        "zenincognito: It is tense and I feel it too. Although, I make it a daily habit to practice some kindness. For example, today as I was driving to work there was a terrible driver who cut me off and I said to myself maybe today is the day he deserves my kindness and so I did not honk or swear and just let it go. This also has spreaded to other parts of my work...",
+        "ThrowawayR2: I'd say the tension has more to do with the waves of mass layoffs of developers for the past 2-3 years. It's too early in the adoption cycle for AI to have been a large part of the cause of those layoffs yet but if it keeps improving, we can expect a steady stream of mass layoffs to continue in the future instead of tapering off. The best part is..."
       ]
     },
     {
-      "object_id": "50903238",
-      "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
-      "hn_url": "https://news.ycombinator.com/item?id=50903238",
-      "points": 41,
-      "comments": 31,
+      "object_id": "50914988",
+      "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+      "hn_url": "https://news.ycombinator.com/item?id=50914988",
+      "points": 118,
+      "comments": 28,
       "top_comments": [
-        "codingdave: I see nothing wrong with doing what you used to do. Candidates just use different tools now. If everyone is coming up with the same solution, that does not indicate a problem with the format of the interview, but does indicate that you need less definition in the problem statement. Make them fill in the gaps and come up with their own answers....",
-        "markus_zhang: Just show some of your code without spilling the secrets, and ask the candidate to go through the code. Throw in a few bugs for the fun. You can also ask the candidate to implement a small feature on top of it.",
-        "unsloppable: I had a coding test a while back where they asked for a specific UX requirement that isn't typical and unless candidates could review the code and test the solution they wouldn't be able to fix the bug correctly. AI would do the first bit fine and it would be functionally correct but not what they were after from a UX standpoint. They also asked..."
+        "1sairajbalaji: Also a 3rd device can relay the message between devices if the device is out of reach without being able to read it, people can also relay coded messages to each other by encoding texts in songs. steps to use are: click turn on button, then go to messages tab and add contact do the same o other dveice, bring them close and let them exchange keys....",
+        "teo_zero: Brilliant! I wonder if the same technology could be applied to IoT devices, think home automation, with a local-only link between them without the need to connect to Internet. Is an audio subsystem cheaper than wifi? Does ot consume more or less energy?\n  -> 1sairajbalaji: Thank you! Actually it could be applied to IoT but data transfer rates are extremely slow with this and near ultrasonic is still audbile and honestly i think i fried my ears testing this for the past few days haha\n  -> dingensundso: ZigBee, z-wave, Bluetooth, thread, matter....",
+        "cobychapple: Neat! I guess now the threat model includes anyone under 25 and every dog in the neighborhood hearing your ciphertext tho."
       ]
     }
   ]
