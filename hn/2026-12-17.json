@@ -1,240 +1,216 @@
 {
   "date": "2026-12-17",
-  "overview": "Hacker News discussions today are dominated by outrage over state surveillance and systemic software vulnerabilities, spotlighted by Canada's controversial Bill C-22 which prompted privacy services like Windscribe to leave the country. A sharp cultural backlash against AI etiquette emerged alongside severe security patches in the Linux kernel and PHP runtime, while a high-profile Redis breach underscored cloud supply chain fragility. Continuing the multi-day arc of anxiety over AI weaponization, developers expressed exhaustion with low-effort generative slop, corporate obfuscation of academic research, and the constant overhead of legacy maintenance.",
+  "overview": "Hacker News discussions today are dominated by a blend of holiday anxiety over autonomous AI cyber threats and growing excitement around frontier efficiency breakthroughs in models and native desktop stacks. Continuing the multi-day narrative of autonomous AI breaking legacy enterprise defenses, engineers are bracing for holiday skeleton crews facing scalable attack swarms while governments react with states of emergency and controversial lawful access laws. Counterbalancing this dread is celebration over desktop software throwing away Electron for Rust, alongside philosophical reflections on how platform gatekeepers and AI conjecture generators are reshaping modern human connection and scientific discovery.",
   "trends": [
-    "Corporate and developer backlash against Canada's surveillance-expanding Bill C-22",
-    "Growing professional resentment and exhaustion toward raw LLM generated communication and PR dumps",
-    "Persistent critical vulnerabilities in foundational infrastructure software like the Linux kernel and PHP",
-    "Frustration with automated account termination loops and vendor lock-in across major cloud ecosystems"
+    "Ditching Electron in favor of lightweight native Rust application architectures",
+    "Holiday operational dread driven by scalable autonomous AI cyberattack fears and public sector emergency declarations",
+    "Shifting frontier AI competition toward cheap, compact models specialized for agentic workflows",
+    "Skepticism and fear regarding Big Tech cloud opacity and unilateral project terminations"
   ],
   "spiciest_debate": {
-    "story_id": "50930674",
-    "summary": "Mathematicians and developers debate whether Anthropic employee Levent Alpöge committed an anti-scientific offense by publishing obfuscated Lean proofs, or if the condemnation is overblown corporate compliance theatre given that the obfuscation was trivial to reverse."
+    "story_id": "50933620",
+    "summary": "Engineers debate whether the combination of holiday skeleton crews and autonomous AI exploit agents will trigger unprecedented, devastating cyberattacks or if the alarmism is inflated hype exploited by AI executives seeking regulatory capture."
   },
   "signals": [
     {
+      "type": "pain_point",
+      "topic": "Cloud Account Suspension",
+      "summary": "Small businesses face existential enterprise risk due to opaque, automated hyperscaler account shutdowns over suspected AI policy violations without human review.",
+      "story_id": "50938539"
+    },
+    {
       "type": "consensus_shift",
-      "topic": "LLM Communication Etiquette",
-      "summary": "Forwarding raw, unedited AI output to coworkers is increasingly recognized as professional disrespect and an asymmetric burden rather than a productivity boost.",
-      "story_id": "50927814"
+      "topic": "Desktop App Architecture",
+      "summary": "Developers are actively abandoning Electron runtimes in production tooling to embrace native Rust stacks for massive memory and performance gains.",
+      "story_id": "50936753"
     },
     {
       "type": "pain_point",
-      "topic": "Google Account Recovery",
-      "summary": "Automated account bans with non-existent human support leave small businesses and developers stranded without recourse when single-sign-on or billing email loops break.",
-      "story_id": "50936177"
-    },
-    {
-      "type": "pain_point",
-      "topic": "Legacy Runtime Maintenance",
-      "summary": "Self-hosters and sysadmins express acute fatigue over frequent critical security releases in legacy runtimes like PHP that mandate disruptive patch cycles.",
-      "story_id": "50925121"
+      "topic": "Legacy Code Vulnerabilities",
+      "summary": "Pervasive legacy technical debt in fundamental C and PHP infrastructure is becoming acutely dangerous as automated security agents rapidly uncover decades-old flaws.",
+      "story_id": "50936130"
     },
     {
       "type": "debate_claim",
-      "topic": "Academic Credit Standards",
-      "summary": "Full disclosure and transparent source material are argued to be the only legitimate standard for claiming mathematical and scientific breakthroughs generated via AI.",
-      "story_id": "50930674"
+      "topic": "Automated Scientific Conjectures",
+      "summary": "Frontier AI lab initiatives to mass-generate scientific conjectures risk turning human researchers into mere lab hands while centralizing the direction of basic science inside private walled gardens.",
+      "story_id": "50938868"
     }
   ],
   "stories": [
     {
-      "object_id": "50927980",
-      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-      "domain": "",
-      "url": "https://news.ycombinator.com/item?id=50927980",
-      "hn_url": "https://news.ycombinator.com/item?id=50927980",
-      "points": 2287,
-      "comments": 920,
-      "tldr": "A Tell HN post outlines Canada's passage of Bill C-22, which grants the government powers to mandate product surveillance tools without judicial authorization.",
-      "hn_take": "Commenters from both political spectrums express deep dismay, comparing the bill to foreign authoritarian surveillance regimes and discussing moves to relocate infrastructure outside Canada."
+      "object_id": "50936753",
+      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+      "domain": "opencode.ai",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "hn_url": "https://news.ycombinator.com/item?id=50936753",
+      "points": 487,
+      "comments": 256,
+      "tldr": "OpenCode replaced its Electron runtime with native Rust on Rune, slashing memory usage down to 40 MB RAM and boosting performance by up to 100x.",
+      "hn_take": "Engineers cheer the retreat from heavy Electron wrappers while debating whether native TUI or GUI workflows are superior and whether AI coding assistants make Rust adoption painless."
     },
     {
-      "object_id": "50927814",
-      "title": "I don't want your goddamn Claude output",
-      "domain": "",
-      "url": "https://news.ycombinator.com/item?id=50927814",
-      "hn_url": "https://news.ycombinator.com/item?id=50927814",
-      "points": 1720,
-      "comments": 771,
-      "tldr": "A viral rant vents frustration at the pervasive habit of people dumping unread, verbose Claude output into workplace conversations and assigning human review effort.",
-      "hn_take": "The community overwhelmingly agrees, framing raw AI slop as a breach of professional etiquette that demonstrates contempt for the recipient's time."
+      "object_id": "50928992",
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "domain": "pgbouncer.org",
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "hn_url": "https://news.ycombinator.com/item?id=50928992",
+      "points": 283,
+      "comments": 84,
+      "tldr": "PgBouncer released version 1.26.2 to resolve ten CVEs, notably fixing a thirteen-year-old flaw where accounts with null or expired passwords accepted literal md5 as valid authentication.",
+      "hn_take": "Commenters express disbelief over the longevity and simplicity of the hardcoded fallback flaw, sparking discussions on whether internal connection poolers are practically exploitable or ripe for replacement."
     },
     {
-      "object_id": "50926931",
-      "title": "Windscribe Is Leaving Canada",
-      "domain": "windscribe.com",
-      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
-      "hn_url": "https://news.ycombinator.com/item?id=50926931",
-      "points": 753,
-      "comments": 159,
-      "tldr": "VPN provider Windscribe announces its departure from Canada after nearly 11 years, stating that the newly passed Bill C-22 undermines its no-logs privacy model.",
-      "hn_take": "Engineers applaud Windscribe for holding the line on user privacy, while questioning whether larger tech giants like Signal or Meta will follow through on similar threats."
+      "object_id": "50937919",
+      "title": "Mistral 5 Flash and Nano",
+      "domain": "huggingnews.com",
+      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+      "hn_url": "https://news.ycombinator.com/item?id=50937919",
+      "points": 273,
+      "comments": 86,
+      "tldr": "Mistral released Mistral 5 Flash and Nano open-weight models featuring a 1M token context window, distributing them via torrent links without initial formal announcements.",
+      "hn_take": "The community praises the torrent distribution amid regulatory pushes against open weights and welcomes consumer-hardware-friendly parameter sizing with modern hybrid architectures."
     },
     {
-      "object_id": "50924121",
-      "title": "Internet Friends",
-      "domain": "xkcd.com",
-      "url": "https://xkcd.com/3338/",
-      "hn_url": "https://news.ycombinator.com/item?id=50924121",
-      "points": 735,
-      "comments": 158,
-      "tldr": "An xkcd comic reflects on the nostalgic, fragile bonds formed with anonymous internet friends and the lost ideal of cryptographic webs of trust.",
-      "hn_take": "Readers share emotional nostalgia for early web subcultures while debating whether in-person cryptographic key signing and web-of-trust protocols could revitalize authentic digital identity."
+      "object_id": "50925648",
+      "title": "Muse Ember 1.1",
+      "domain": "dev.meta.ai",
+      "url": "https://dev.meta.ai/models/muse-ember",
+      "hn_url": "https://news.ycombinator.com/item?id=50925648",
+      "points": 221,
+      "comments": 88,
+      "tldr": "Meta announced Muse Ember 1.1, a cost-efficient multimodal model designed specifically for high-throughput agentic workflows, long context processing, and multi-step automation.",
+      "hn_take": "Developers note Meta is proving itself as a top-tier lab, praising the model strong code-porting benchmark results and extreme cost reduction compared to heavier proprietary models."
     },
     {
-      "object_id": "50928210",
-      "title": "Linux privilege escalation on every kernel from v4.20",
-      "domain": "seclists.org",
-      "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "hn_url": "https://news.ycombinator.com/item?id=50928210",
-      "points": 572,
-      "comments": 243,
-      "tldr": "A vulnerability disclosure reveals a local privilege escalation flaw affecting every Linux kernel since version 4.20 via the kernel TLS module.",
-      "hn_take": "Discussions analyze distribution configurations, noting that while kTLS is rarely active on routers or Android, modern enterprise distros like Ubuntu load it automatically, leaving many systems vulnerable."
+      "object_id": "50931374",
+      "title": "Reflections on xkcd's “Internet Friends”",
+      "domain": "standingpad.org",
+      "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+      "hn_url": "https://news.ycombinator.com/item?id=50931374",
+      "points": 207,
+      "comments": 166,
+      "tldr": "A reflective essay explores an xkcd comic detailing the loss of early internet culture, authentic community spaces, and long-form personal communication in modern algorithmic walled gardens.",
+      "hn_take": "Readers share deep nostalgia for forums, IRC, and thoughtful email correspondences, observing that algorithmic feeds destroyed communities of interest while hobbyist communities of practice quietly survive."
     },
     {
-      "object_id": "50924548",
-      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-      "domain": "dbg.re",
-      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-      "hn_url": "https://news.ycombinator.com/item?id=50924548",
-      "points": 552,
+      "object_id": "50937717",
+      "title": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
+      "domain": "bloatberg.com",
+      "url": "https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists",
+      "hn_url": "https://news.ycombinator.com/item?id=50937717",
+      "points": 205,
+      "comments": 87,
+      "tldr": "Satirical publication Bloatberg poked fun at Spotify for expressing outrage that an outside entity was distributing music without paying artists.",
+      "hn_take": "Users enjoy the dry industry satire regarding royalty pay thresholds and pirate origins, while a few defend Spotify revenue share realities versus traditional record labels."
+    },
+    {
+      "object_id": "50925118",
+      "title": "Xorg-Server 26.1.0",
+      "domain": "lists.x.org",
+      "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50925118",
+      "points": 202,
       "comments": 155,
-      "tldr": "Security researchers demonstrate an iOS vulnerability where sandboxed apps could access live camera feeds and bypass indicators by spoofing the Measure app's permission tokens.",
-      "hn_take": "Commenters criticize Apple's software-only indicator implementation and reinforce long-standing advice that physical camera covers remain the only foolproof privacy guard."
-    },
-    {
-      "object_id": "50933107",
-      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-      "domain": "",
-      "url": "https://news.ycombinator.com/item?id=50933107",
-      "hn_url": "https://news.ycombinator.com/item?id=50933107",
-      "points": 524,
-      "comments": 251,
-      "tldr": "A user discovers that Anthropic's Opus 5.5 model triggers safety guardrails and refuses assistance when asked how to deploy local models on Huawei Atlas GPUs.",
-      "hn_take": "Developers debate whether these refusals are regional compliance blocks or subtle trade-war restrictions, expressing unease over central AI platforms steering hardware and software research."
-    },
-    {
-      "object_id": "50936183",
-      "title": "Bill C-22's passage is a generational mistake",
-      "domain": "openmedia.org",
-      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "hn_url": "https://news.ycombinator.com/item?id=50936183",
-      "points": 524,
-      "comments": 108,
-      "tldr": "OpenMedia argues that the passage of Canada's Bill C-22 represents a generational policy mistake that will systematically dismantle digital civil liberties.",
-      "hn_take": "Participants voice frustration with political apathy and point out looming successor legislation like Bill C-34, which could introduce further surveillance mandates on AI services."
-    },
-    {
-      "object_id": "50927560",
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "domain": "wisdomtable.ai",
-      "url": "https://wisdomtable.ai/",
-      "hn_url": "https://news.ycombinator.com/item?id=50927560",
-      "points": 433,
-      "comments": 122,
-      "tldr": "An 80-year-old non-programmer built a dialogue tool using Claude to simulate philosophical conversations among historical and spiritual figures.",
-      "hn_take": "The community warmly celebrates the project as an inspiring, soulful application of generative models that highlights the creative empowerment of accessible LLM tooling."
-    },
-    {
-      "object_id": "50923985",
-      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-      "domain": "redis.io",
-      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-      "hn_url": "https://news.ycombinator.com/item?id=50923985",
-      "points": 411,
-      "comments": 102,
-      "tldr": "Redis discloses a security breach where attackers accessed 8.4 MB of backup data across 26 customer databases, prompting a rotation of packaging signing keys to AWS KMS.",
-      "hn_take": "Engineers debate the perennial tradeoff between managed cloud databases and self-hosting, pointing out recurring supply chain vulnerabilities tied to secret management in CI pipelines."
-    },
-    {
-      "object_id": "50923220",
-      "title": "Hebrew Wikipedia's Erasure of Palestinians",
-      "domain": "tandfonline.com",
-      "url": "https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869",
-      "hn_url": "https://news.ycombinator.com/item?id=50923220",
-      "points": 397,
-      "comments": 97,
-      "tldr": "An academic paper analyzes systemic editorial bias and the erasure of Palestinian history and geography on the Hebrew edition of Wikipedia.",
-      "hn_take": "Commenters discuss how localized Wikipedia editions frequently become hyper-politicized battlegrounds with conflicting standards of reliable sourcing."
-    },
-    {
-      "object_id": "50925121",
-      "title": "Upcoming Critical PHP Security Release",
-      "domain": "php.net",
-      "url": "https://www.php.net/archive/2026.php",
-      "hn_url": "https://news.ycombinator.com/item?id=50925121",
-      "points": 363,
-      "comments": 221,
-      "tldr": "The PHP team issues an advisory for an upcoming out-of-band release addressing a critical security flaw across all supported engine versions.",
-      "hn_take": "Developers express dread over the impending patch race, lamenting the relentless maintenance debt and recurring memory safety hazards plaguing legacy web infrastructure."
-    },
-    {
-      "object_id": "50925298",
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "domain": "blog.google",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "hn_url": "https://news.ycombinator.com/item?id=50925298",
-      "points": 351,
-      "comments": 137,
-      "tldr": "Google announces Gemini Live 1 and Gemini Live Duplex 1, low-latency conversational audio models aimed at real-time voice interaction.",
-      "hn_take": "Initial user testing finds the latency impressive and pricing competitive with OpenAI, though early adopters note occasional verbosity and difficulty following concise instructions."
-    },
-    {
-      "object_id": "50936177",
-      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "domain": "",
-      "url": "https://news.ycombinator.com/item?id=50936177",
-      "hn_url": "https://news.ycombinator.com/item?id=50936177",
-      "points": 292,
-      "comments": 113,
-      "tldr": "An Ask HN founder appeals for help after Google abruptly disabled their company's core billing email account with no avenue for human appeal.",
-      "hn_take": "Commenters offer grim warnings that automated Google account terminations are essentially irreversible, urging founders to avoid reliance on generic consumer Gmail addresses for operational business."
-    },
-    {
-      "object_id": "50930674",
-      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-      "domain": "proofsandprompts.com",
-      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
-      "hn_url": "https://news.ycombinator.com/item?id=50930674",
-      "points": 286,
-      "comments": 285,
-      "tldr": "A mathematics professor calls for a boycott of Anthropic researcher Levent Alpöge, alleging anti-scientific behavior through releasing obfuscated Lean proofs.",
-      "hn_take": "The community splits between those demanding strict disclosure norms for scientific recognition and those who argue the trivial variable renaming was harmless corporate compliance rather than malicious secrecy."
-    }
-  ],
-  "ask_show": [
-    {
-      "object_id": "50922488",
-      "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
-      "hn_url": "https://news.ycombinator.com/item?id=50922488",
-      "points": 160,
-      "comments": 260,
-      "top_comments": [
-        "bubblegumcrisis: I want to add one addendum. I think, if the AIs were trained on non-copyright material- from 100 years ago - I'd have no problem. It's not that they create copies - it's that they create copies of living work.\n  -> rerdavies: Expression should be copyrightable; ideas should not. And it isn't illegal to draw a picture of Mickey Mouse for your own purposes. (It only becomes illegal when you try to profit off the picture you have drawn, whether you used pink crayons to draw...",
-        "infamouscow: Software is full of neurodivergent (ND) people. The ND experience is noticing deep underlying patterns and inefficiencies that neurotypical (NT) seemingly refuse to entertain or address because doing so undermines some braindead social norm. Then we get AI and company executives desperately AI-maxxing their orgs because they know market forces...\n  -> cbluth: I agree with your point to a large degree, but you could omit details about ND folks and still be spot on, why make it about neurodivergency?\n  -> ChrisLTD: Or maybe AI is going to hyper charge politics because that’s all that’s going to be left for workers.",
-        "D-Machine: I suppose if you are downtrodden and un-accomplished, and/or otherwise filled with ressentiment and/or destructive envy, then AI being a Great Equalizer could be a source of comfort (provided you neglect to consider that, insofar as it equalizes, it could also concentrate power so profoundly as to undermine any social gains that come from that..."
-      ]
+      "tldr": "X.Org released xorg-server 26.1.0, updating legacy non-Xwayland display servers including Xorg, Xephyr, Xvfb, Xwin, and Xquartz after a multi-year development cycle.",
+      "hn_take": "Commenters appreciate maintainer Alan Coopersmith keeping legacy display infrastructure alive on niche platforms, while acknowledging growing driver breakages and inevitable forks like XLibre."
     },
     {
       "object_id": "50933620",
       "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
+      "domain": "",
+      "url": "https://news.ycombinator.com/item?id=50933620",
       "hn_url": "https://news.ycombinator.com/item?id=50933620",
-      "points": 171,
-      "comments": 219,
-      "top_comments": [
-        "Kim_Bruning: A little bit, I'll admit!",
-        "Tepix: Luckily at Christmas people have too much food around, usually. Just make sure you also have enough water and some cash.\n  -> lysace: Also relatively mild weather around christmas/new year's in most of Europe: https://forest-fire.emergency.copernicus.eu/apps/effis.longt...",
-        "jjgreen: Sorry boss, my pager was hacked!"
-      ]
+      "points": 179,
+      "comments": 233,
+      "tldr": "An Ask HN inquiry questions whether the upcoming holiday season will face an unprecedented spike in scalable, automated cyberattacks while IT security teams operate on skeleton crews.",
+      "hn_take": "Responses range from dry humor about turning off pagers to serious concern that automated attack tool proliferation and legacy tech debt make holiday outages highly probable."
     },
+    {
+      "object_id": "50924467",
+      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+      "domain": "math.mit.edu",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50924467",
+      "points": 173,
+      "comments": 125,
+      "tldr": "An MIT-hosted page catalogues an expanded list of formal Lean mathematical theorems solved beyond the initial 41 dropped by the Alpöge-Anon-Claude collaboration.",
+      "hn_take": "The forum debates whether AI is currently just brute-forcing known conjectures or generating truly novel mathematics, while marveling at the astronomical constants found in formal Lean proofs."
+    },
+    {
+      "object_id": "50934184",
+      "title": "TikTok Fined a Record $2B in Europe over 'Addictive Design'",
+      "domain": "nytimes.com",
+      "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50934184",
+      "points": 172,
+      "comments": 153,
+      "tldr": "European regulators levied a record two billion dollar fine against TikTok for deploying deceptive and addictive design patterns targeted at younger users.",
+      "hn_take": "Commenters question how design will tangibly change under enforcement and criticize regulatory focus on TikTok while YouTube addictive recommendation algorithms remain ubiquitous in schools and homes."
+    },
+    {
+      "object_id": "50936130",
+      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "domain": "github.com",
+      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "hn_url": "https://news.ycombinator.com/item?id=50936130",
+      "points": 163,
+      "comments": 61,
+      "tldr": "A critical vulnerability advisory revealed that PHP shell escaping functions can be bypassed using legacy multibyte charsets, enabling remote command injection.",
+      "hn_take": "Engineers lament that dangerous interfaces like mail() continue to execute shells by default in modern PHP, speculating that automated vulnerability scanners are uncovering these decades-old edge cases."
+    },
+    {
+      "object_id": "50938539",
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "domain": "canarics.com",
+      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "hn_url": "https://news.ycombinator.com/item?id=50938539",
+      "points": 162,
+      "comments": 76,
+      "tldr": "A business owner recounts waking up to find their entire Google Cloud project arbitrarily suspended after automated systems suspected a terms of service violation in Gemini.",
+      "hn_take": "Users voice collective frustration over hyperscalers using automated takedown bots with nonexistent human appeals, arguing that shutting down whole cloud tenancies for API flags threatens SME survival."
+    },
+    {
+      "object_id": "50936494",
+      "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
+      "domain": "michaelgeist.ca",
+      "url": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
+      "hn_url": "https://news.ycombinator.com/item?id=50936494",
+      "points": 162,
+      "comments": 18,
+      "tldr": "Legal scholar Michael Geist explains how Canada Bill C-22 creates massive honeypots by requiring service providers to retain six months of sensitive subscriber metadata.",
+      "hn_take": "Commenters highlight the hypocrisy of state threat assessments warning against bulk data targets while simultaneously mandating them, pointing to VPN provider Windscribe fleeing Canada in protest."
+    },
+    {
+      "object_id": "50938868",
+      "title": "Claude Conjectures",
+      "domain": "anthropic.com",
+      "url": "https://www.anthropic.com/conjectures",
+      "hn_url": "https://news.ycombinator.com/item?id=50938868",
+      "points": 136,
+      "comments": 52,
+      "tldr": "Anthropic announced Claude Conjectures, publishing an open catalog of biological patterns discovered by agent swarms and launching a 100 million dollar grant program for lab validation.",
+      "hn_take": "While many praise the capital flowing to human wet labs, skeptics express fatigue over frontier lab marketing and warn of an era where scientific agendas become gatekept by private AI providers."
+    },
+    {
+      "object_id": "50924605",
+      "title": "Missouri governor declares state of emergency over escalating cyber threats",
+      "domain": "governor.mo.gov",
+      "url": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further",
+      "hn_url": "https://news.ycombinator.com/item?id=50924605",
+      "points": 133,
+      "comments": 90,
+      "tldr": "Missouri Governor Mike Kehoe declared a state of emergency directing state cyber agencies to bolster critical infrastructure against nationwide AI-driven cyber threats.",
+      "hn_take": "Engineers suspect the emergency order is primarily an administrative maneuver to unlock state funds for long-overdue tech debt remediation following attempted intrusions into the unemployment portal."
+    }
+  ],
+  "ask_show": [
     {
       "object_id": "50936068",
       "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
       "hn_url": "https://news.ycombinator.com/item?id=50936068",
-      "points": 77,
-      "comments": 22,
+      "points": 99,
+      "comments": 29,
       "top_comments": [
         "hcaz: If the git was tagged 2 days ago, is this just a case of the announcement means it will start being built into package managers to be installed?",
         "philipwhiuk: So criticals require one of the following * Weird/legacy LC_CTYPE language environment variable * Custom ErrorDocument that points to a PHP file * A user-visible script that triggers an error/exceeds execution time I would argue the second is pretty common\n  -> dofm: Yes. I think that one might be out there in meaningful installations. (WP doesn't use that missing-static-document CMS resolution pattern, but other CMSes might)",
