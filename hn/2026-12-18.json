@@ -1,244 +1,244 @@
 {
   "date": "2026-12-18",
-  "overview": "Hacker News discussions today are defined by deep skepticism toward benchmark gaming and cloud gatekeepers, contrasted with grassroots engineering triumphs in open hardware, post-quantum crypto, and offline security. Continuing the multi-day fallout over the Anna's Archive seizure and corporate AI hoarding, engineers are pushing back against platform enshittification while demanding real-world rigor over synthetic benchmark claims. Concurrently, a severe 1Password autofill leak and a critical Keycloak bypass have reinforced a broader migration toward local, offline, and self-hosted tools.",
+  "overview": "Hacker News discussions today are gripped by the practical frictions of the AI explosion, spanning from open source maintainer burnout under automated bug report swarms to intense skepticism over enterprise hosting security following Contabo's delayed breach disclosure. Extending the week's ongoing confrontation with autonomous agent threats and the aftermath of Anna's Archive, developers are turning toward formal machine-code verification and dependently-typed languages to secure critical systems. At the same time, fierce debates persist over tech CEO hyperbole and whether the massive capital expenditure on datacenter infrastructure is finally showing signs of financial strain.",
   "trends": [
-    "Growing cynicism toward public AI benchmarks and benchmark-optimization consultancy cartels",
-    "Backlash against browser extension password managers following autofill side-channel leaks",
-    "Pushback against platform enshittification and mandatory state surveillance like German ISP data retention",
-    "Grassroots hardware prototyping and SDR hacks lowering barriers to cellular and physical computing"
+    "AI-assisted formal verification reaching compiled machine code and systems programming",
+    "Open source maintainer exhaustion fueled by AI-generated bug reports and trivial CVE hunting",
+    "Simmering backlash against corporate hosting security lapses and multi-week breach disclosure delays",
+    "Growing skepticism regarding AI executive timelines and datacenter debt viability"
   ],
   "spiciest_debate": {
-    "story_id": "50944080",
-    "summary": "While commenters found it hilarious that early-2000s erotic hypnosis scripts broke an AI text detector by mimicking LLM phrasing patterns, the underlying debate centers on whether statistical AI detectors are fundamentally broken heuristic traps that cause immense collateral damage."
+    "story_id": "50943084",
+    "summary": "Critics contend tech executives deliberately push AGI hyperbole to inflate valuations and disguise weak unit economics, while defenders argue that rapid real-world gains in acute reasoning and agentic workflows justify substantial industry disruption."
   },
   "signals": [
     {
+      "type": "pain_point",
+      "topic": "Open Source Burnout",
+      "summary": "Maintainers of critical legacy libraries are being overwhelmed by an influx of low-impact, automated AI bug reports without receiving proportional institutional funding or triage support.",
+      "story_id": "50951802"
+    },
+    {
       "type": "consensus_shift",
-      "topic": "AI Benchmark Utility",
-      "summary": "Engineers increasingly view commercial AI benchmarks as compromised marketing artifacts, favoring empirical domain testing over composite public leaderboards.",
-      "story_id": "50948647"
+      "topic": "Formal Software Verification",
+      "summary": "Once considered mathematically intractable for production stacks, formal verification at the machine-code level is becoming viable through autonomous reasoning models and dependently typed tools.",
+      "story_id": "50946331"
     },
     {
       "type": "pain_point",
-      "topic": "Browser Password Managers",
-      "summary": "Developers are abandoning browser-extension password managers for native OS autofill or offline KeePass vaults due to persistent side-channel leakage across unauthenticated origins.",
-      "story_id": "50939439"
+      "topic": "Infrastructure Incident Transparency",
+      "summary": "Budget cloud customers face severe operational risk when low-cost VPS providers take over a month to notify users of critical unauthorized infrastructure access.",
+      "story_id": "50951711"
     },
     {
       "type": "debate_claim",
-      "topic": "IRL Community Tooling",
-      "summary": "Developers are split on whether technical platforms should facilitate local physical meetups, balancing a desire for genuine human connection against fears of eroding the site's simple content-first focus.",
-      "story_id": "50947153"
-    },
-    {
-      "type": "pain_point",
-      "topic": "Identity Provider CVEs",
-      "summary": "Centralized identity brokers face sharp criticism as critical authentication bypasses in widely deployed tools like Keycloak make single-sign-on a systemic single point of failure.",
-      "story_id": "50942394"
+      "topic": "AI Copyright Asymmetry",
+      "summary": "Engineers claim a blatant legal double standard exists where shadow libraries are criminalized while frontier AI corporations ingest the same copyrighted corpora for commercial gain.",
+      "story_id": "50950493"
     }
   ],
   "stories": [
     {
-      "object_id": "50940325",
-      "title": "Mistral 5 Nano and Flash",
-      "domain": "mistral.ai",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "hn_url": "https://news.ycombinator.com/item?id=50940325",
-      "points": 1563,
-      "comments": 371,
-      "tldr": "Mistral AI unveiled Mistral 5 Nano and Flash, two open-weight models developed with NVIDIA featuring hybrid architectures designed for high intelligence per dollar on consumer hardware.",
-      "hn_take": "Commenters appreciate the torrent distribution and open-weight access for local inference, though many complain about generic Flash naming and the absence of day-one public benchmarks."
+      "object_id": "50953587",
+      "title": "Gemini Helium",
+      "domain": "blog.google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "hn_url": "https://news.ycombinator.com/item?id=50953587",
+      "points": 249,
+      "comments": 201,
+      "tldr": "Google announced Gemini Helium, its latest model iteration replacing the previous Hydrogen release.",
+      "hn_take": "Commenters widely mocked Google's shift to elemental naming schemes, complaining that abandoning version numbers makes comparing model tiers needlessly confusing."
     },
     {
-      "object_id": "50950460",
-      "title": "Everything Is Shit Now",
-      "domain": "enshittification.peng.ly",
-      "url": "https://enshittification.peng.ly/",
-      "hn_url": "https://news.ycombinator.com/item?id=50950460",
-      "points": 740,
-      "comments": 413,
-      "tldr": "A community dashboard tracks the relentless degradation, price hikes, and API closures across consumer tech platforms under the rubric of enshittification.",
-      "hn_take": "Users resonate with the fatigue of feature degradation, debating whether building and funding open-source alternatives can realistically stem the tide against mass-market inertia."
-    },
-    {
-      "object_id": "50947153",
-      "title": "The Hacker News community in your city",
-      "domain": "meet.hn",
-      "url": "https://meet.hn",
-      "hn_url": "https://news.ycombinator.com/item?id=50947153",
-      "points": 673,
-      "comments": 241,
-      "tldr": "Meet.hn is an interactive directory that maps Hacker News users to their respective cities to help foster in-person developer connections.",
-      "hn_take": "While many praise the low-friction way to discover local developers, others share experiences of rural loneliness or warn that one-off internet meetups rarely turn into lasting communities."
-    },
-    {
-      "object_id": "50939439",
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "domain": "terra.security",
-      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "hn_url": "https://news.ycombinator.com/item?id=50939439",
-      "points": 544,
-      "comments": 260,
-      "tldr": "Security researchers revealed that 1Password's autofill menu allowed background web pages to infer names, emails, and card numbers via menu height side channels.",
-      "hn_take": "The revelation triggered widespread calls to abandon browser extensions entirely in favor of native OS password managers or local, air-gapped KeePass databases."
-    },
-    {
-      "object_id": "50951237",
-      "title": "Long Live Anna's Archive",
-      "domain": "murugappan.com",
-      "url": "https://murugappan.com/long-live-annas-archive/",
-      "hn_url": "https://news.ycombinator.com/item?id=50951237",
-      "points": 530,
+      "object_id": "50953345",
+      "title": "Anthropic's Rattle Language",
+      "domain": "github.com",
+      "url": "https://github.com/anthropics/rattle",
+      "hn_url": "https://news.ycombinator.com/item?id=50953345",
+      "points": 226,
       "comments": 158,
-      "tldr": "A passionate defense of Anna's Archive argues that aggressive anti-piracy shutdowns hypocritically punish universal public access while AI labs digitize and destroy rare books with impunity.",
-      "hn_take": "Discussions are fiercely divided between creators defending copyright and supporters decrying double standards that let well-funded AI corporations scrape copyrighted work while criminalizing public preservation."
+      "tldr": "Anthropic introduced Rattle, an unmaintained research preview of a Rust-like, dependently-typed systems language aimed at end-to-end formal verification down to machine instructions.",
+      "hn_take": "Engineers debated whether Anthropic's experiment signals the limits of Rust's safety guarantees and speculated on the massive compute required to run formalized x86 Lean models."
     },
     {
-      "object_id": "50947421",
-      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-      "domain": "github.com",
-      "url": "https://github.com/jonathanmuller/NoModem",
-      "hn_url": "https://news.ycombinator.com/item?id=50947421",
-      "points": 486,
-      "comments": 141,
-      "tldr": "The NoModem project repurposes an ordinary five-dollar ESP32-S3 Wi-Fi radio as a software-defined radio to connect directly to 4G LTE cellular networks without a dedicated modem or hardware SIM.",
-      "hn_take": "Engineers celebrate the ingenious low-cost SDR hack, though several note the severe regulatory and legal risks of transmitting on licensed cellular spectrum outside shielded RF labs."
+      "object_id": "50950493",
+      "title": "The irony behind Anna's Archive shutdown",
+      "domain": "carette.xyz",
+      "url": "https://carette.xyz/posts/money_vs_justice/",
+      "hn_url": "https://news.ycombinator.com/item?id=50950493",
+      "points": 224,
+      "comments": 61,
+      "tldr": "An essay contrasts the legal destruction of Anna's Archive and the tragic prosecution of Aaron Swartz with frontier AI companies monetizing shadow library data.",
+      "hn_take": "The community expressed widespread indignation over perceived class-based justice, arguing that copyright enforcement penalizes public access while enriching commercial AI vendors."
     },
     {
-      "object_id": "50942178",
-      "title": "Magnolia, a free post-quantum CA operated in Europe",
-      "domain": "blog.magnolia-ca.eu",
-      "url": "https://blog.magnolia-ca.eu/hello/",
-      "hn_url": "https://news.ycombinator.com/item?id=50942178",
-      "points": 462,
-      "comments": 65,
-      "tldr": "Geomys launched Magnolia, a free European certificate authority issuing post-quantum Merkle Tree Certificates via standard ACME protocols.",
-      "hn_take": "Developers praise the technical leadership behind the project and applaud practical ACME integration details that prevent issuance latency from blocking automated deployment pipelines."
-    },
-    {
-      "object_id": "50942394",
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "domain": "nvd.nist.gov",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "hn_url": "https://news.ycombinator.com/item?id=50942394",
-      "points": 442,
-      "comments": 133,
-      "tldr": "A critical 9.6-severity vulnerability in Keycloak allows authentication bypass and account takeover on realms using federated identity brokering.",
-      "hn_take": "Sysadmins urge immediate patching to version 26.8.3 while lamenting confusing CVE documentation and the brittle security blast radius inherent to enterprise single-sign-on systems."
-    },
-    {
-      "object_id": "50950000",
-      "title": "IP address retention by ISPs approved in Germany",
-      "domain": "bundestag.de",
-      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-      "hn_url": "https://news.ycombinator.com/item?id=50950000",
-      "points": 354,
-      "comments": 263,
-      "tldr": "The German Bundestag advanced draft legislation mandating that internet service providers retain customer IP address assignments for three months to assist criminal investigations.",
-      "hn_take": "German users express frustration with recurring state surveillance attempts, predicting the law will eventually be struck down in constitutional court while prompting ordinary citizens to route traffic through perpetual VPNs."
-    },
-    {
-      "object_id": "50948647",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "domain": "hamel.dev",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "hn_url": "https://news.ycombinator.com/item?id=50948647",
-      "points": 313,
-      "comments": 131,
-      "tldr": "An empirical exposé breaks down the pervasive methodology errors, flawed graders, and multi-million-dollar financial conflicts corrupting public AI benchmark leaderboards.",
-      "hn_take": "Engineers validate the findings, emphasizing that closed-source leaderboards are heavily gamed and that teams must run their own domain-specific evaluations rather than trust vendor metrics."
-    },
-    {
-      "object_id": "50944080",
-      "title": "Pangram Bounty Claimed",
-      "domain": "pangram.com",
-      "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-      "hn_url": "https://news.ycombinator.com/item?id=50944080",
-      "points": 290,
-      "comments": 236,
-      "tldr": "Pangram awarded a 2,500-dollar false positive bounty after an automated search found that pre-2021 erotic hypnosis scripts scored above 75 percent AI probability on its detector.",
-      "hn_take": "Commenters are amused by the niche training-data quirk, pointing out that hypnotic suggestion texts share the same repetitive cadence and syntactic predictability as corporate LLM outputs."
-    },
-    {
-      "object_id": "50946561",
-      "title": "My first hardware project in Shenzhen",
-      "domain": "livingmechanisms.com",
-      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
-      "hn_url": "https://news.ycombinator.com/item?id=50946561",
-      "points": 217,
-      "comments": 92,
-      "tldr": "A software engineer chronicles designing an air quality monitor PCB and CNC aluminum chassis in Shenzhen within fifteen days using AI design tools with zero prior hardware experience.",
-      "hn_take": "Readers are impressed by the accessible turnaround of Shenzhen's supply chain, though some criticize AI vibe-coding for bypassing fundamental electronics education."
-    },
-    {
-      "object_id": "50938897",
-      "title": "Go 1.28 Release Candidate is released",
-      "domain": "go.dev",
-      "url": "https://go.dev/doc/go1.28",
-      "hn_url": "https://news.ycombinator.com/item?id=50938897",
-      "points": 216,
-      "comments": 89,
-      "tldr": "The Go 1.28 Release Candidate introduces implicit composite literal types, integrated vetfile linters, WebAssembly stack switching, and 20 percent faster generic compilation.",
-      "hn_take": "The Go community warmly welcomes faster build times and the ability to bundle custom static analysis rules directly inside reusable libraries without complex secondary tooling."
-    },
-    {
-      "object_id": "50947359",
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "domain": "github.com",
-      "url": "https://github.com/web-casa/divemakeup",
-      "hn_url": "https://news.ycombinator.com/item?id=50947359",
-      "points": 215,
-      "comments": 99,
-      "tldr": "An open-source Go project provides an ultra-lightweight, 30 MB local alternative to OpenAI's Skydive desktop automation agent.",
-      "hn_take": "Commenters question whether the tool can match Skydive's real-time video streaming speeds, while others raise general privacy concerns about granting autonomous agents full desktop screen control."
-    },
-    {
-      "object_id": "50945279",
-      "title": "Mathocalypse Tracker",
-      "domain": "defensesindepth.bio",
-      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
-      "hn_url": "https://news.ycombinator.com/item?id=50945279",
-      "points": 191,
-      "comments": 149,
-      "tldr": "The Mathocalypse Tracker monitors and visualizes the accelerated rate at which centuries of open mathematical problems are being solved by modern AI reasoning systems.",
-      "hn_take": "Commentators view the rapid resolution of major open problems as an undeniable milestone toward singularity-style breakthroughs, though some voice unease over the automation of foundational human discovery."
-    }
-  ],
-  "ask_show": [
-    {
-      "object_id": "50939678",
-      "title": "Ask HN: How should I securely shred documents now?",
-      "hn_url": "https://news.ycombinator.com/item?id=50939678",
-      "points": 47,
-      "comments": 129,
-      "top_comments": [
-        "devonnull: Use a cross-cut shredder then burn the shredded paper.\n  -> trio8453: Make sure that there's no record of the fire, a future model might be able to restore the content from an image of the flame.",
-        "murillians: That video making the rounds of GPT reassembling documents is with one of the worst types of shredders money can buy, and has been possible with dedicated software for decades. Buy a proper micro-cut shredder and if you’re really paranoid incinerate or distribute shreddings across garbage bags.\n  -> deaf_coder: Wanted to add that a human still has to come and collect the shreddings and lay them out flat on the table in order to take picture/scan and feed into GPT and the whole process takes time and effort and that remains the barrier. My cheap-ish...\n  -> thatfrenchguy: water, water, water. Will make ink unreadable",
-        "jojo2354: Honestly? If someone can retrieve your discarded documents and then by context or direct chain of events tie them to you, I think we have reached the technology level to where they can be recovered. Burning and stirring is all that's left Burning: ash is effectively just molecules, once the original shape is compromised the bundle of ash is..."
-      ]
+      "object_id": "50951711",
+      "title": "Contabo got pwned. How bad is it? They'd like to know too",
+      "domain": "chalmovsky.com",
+      "url": "https://chalmovsky.com/posts/contabo",
+      "hn_url": "https://news.ycombinator.com/item?id=50951711",
+      "points": 212,
+      "comments": 46,
+      "tldr": "A customer details how European VPS provider Contabo suffered a major breach in mid-November but waited 33 days to notify affected server owners.",
+      "hn_take": "Users expressed disgust at the disclosure delay while acknowledging that bottom-dollar VPS hosting inevitably trades security and support for cheap compute."
     },
     {
       "object_id": "50950472",
       "title": "Ask HN: Should HN have its own /meet page?",
+      "domain": "",
+      "url": "https://news.ycombinator.com/item?id=50950472",
       "hn_url": "https://news.ycombinator.com/item?id=50950472",
-      "points": 181,
-      "comments": 91,
-      "top_comments": [
-        "gavinray: Yes. Resounding yes. Some of the most impactful friendships and life opportunities I have had, came from meeting internet strangers. It's so hard to find genuine interactions these days. There is Meetup/Lumo, but I've gone to dozens of them and it's difficult to find the gems out of the sea of superficial ones. I would love to have a place where I...\n  -> idinnoaname: I don't see a point. I've decided I want to be as far from this place as possible. It's just become a propaganda machine and nobody seems to think anything of it. Sure the comment threads are full of people who have a semblance of sensible...\n  -> gverrilla: > It's so hard to find genuine interactions these days. How so? Genuinely asking what you mean, because this is not my experience in my country (in the global south).",
-        "EricHolden12: Can people just stop trying to change HN? It’s perfect.\n  -> sirobg: I'm usually not pro \"adding features\" but I love HN and I think this would be a great addition.\n  -> cupofjoakim: I mean, a dark mode is all i want. I currently invert the colors on the website with custom css on all my clients...",
-        "bemtevi: > With the AI boom, ideas matter more than ever and the stimulation that comes from interacting with others is key to finding good ones. Meeting new, interesting people is part of that. I'd argue that with AI, people are becoming more and more replaceable than ever and people are much more likely to turn to AI rather than a person to share ideas...."
-      ]
+      "points": 211,
+      "comments": 105,
+      "tldr": "The creator of meet.hn pitches adding a dedicated /meet directory directly into Hacker News to facilitate in-person technical networking.",
+      "hn_take": "Reactions split between users longing for authentic, serendipitous real-world connections and purists insisting that Hacker News should preserve its minimal, news-focused simplicity."
     },
+    {
+      "object_id": "50953208",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "domain": "openai.com",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "hn_url": "https://news.ycombinator.com/item?id=50953208",
+      "points": 202,
+      "comments": 65,
+      "tldr": "OpenAI launched GPT-Live-1.2, rolling out native full-duplex video and screen-sharing interactions across ChatGPT paid tiers.",
+      "hn_take": "Commenters noted the impressive speed required for simultaneous seeing and listening, debating whether it powers their automated computer-use tooling and raises expectations for competing assistants."
+    },
+    {
+      "object_id": "50946331",
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "domain": "arxiv.org",
+      "url": "https://arxiv.org/abs/2612.26424",
+      "hn_url": "https://news.ycombinator.com/item?id=50946331",
+      "points": 183,
+      "comments": 52,
+      "tldr": "Researchers used AlphaProof Code and the Lean proof assistant to formally verify the security properties of Signal's compiled machine-code implementation.",
+      "hn_take": "Developers celebrated verified machine code as a landmark defense against compiler backdoors, though some raised caveats about ISA modeling fidelity and theoretical incomputability limits."
+    },
+    {
+      "object_id": "50940786",
+      "title": "Mojo v1.3.0",
+      "domain": "mojolang.org",
+      "url": "https://mojolang.org/releases/v1.3.0/",
+      "hn_url": "https://news.ycombinator.com/item?id=50940786",
+      "points": 157,
+      "comments": 64,
+      "tldr": "Modular released Mojo v1.3.0, introducing language features such as enums, unions, guard statements, multiple typed exception handlers, and lambda inference.",
+      "hn_take": "Commenters expressed fatigue over language churn and expanding cognitive overhead, questioning Mojo's necessity in an era where AI models easily generate high-performance CUDA and Triton."
+    },
+    {
+      "object_id": "50945268",
+      "title": "Π1: Expanding the Horizon of Physical Autonomy",
+      "domain": "pi.website",
+      "url": "https://www.pi.website/blog/pi1",
+      "hn_url": "https://news.ycombinator.com/item?id=50945268",
+      "points": 150,
+      "comments": 61,
+      "tldr": "Physical Intelligence showcased its PI1 model performing diverse, fine-grained physical autonomy tasks, including circuit soldering and cooking.",
+      "hn_take": "Readers were stunned by the delicate manipulation capabilities, though several questioned long-term unit economics against domestic Chinese robotics hardware manufacturers."
+    },
+    {
+      "object_id": "50940265",
+      "title": "Finished 32GB DDR5 RDIMM spot prices fall roughly 38%",
+      "domain": "tomshardware.com",
+      "url": "https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high",
+      "hn_url": "https://news.ycombinator.com/item?id=50940265",
+      "points": 144,
+      "comments": 33,
+      "tldr": "Spot prices for 32GB DDR5 RDIMMs dropped roughly 38 percent from peak levels despite sustained enterprise contract pricing.",
+      "hn_take": "Commenters linked the spot collapse to mounting datacenter rollout debt and credit default swap volatility, questioning whether supply chain bullwhip effects will eventually reach retail buyers."
+    },
+    {
+      "object_id": "50943084",
+      "title": "AI companies said the quiet part out loud",
+      "domain": "coryalthoff.com",
+      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "hn_url": "https://news.ycombinator.com/item?id=50943084",
+      "points": 140,
+      "comments": 204,
+      "tldr": "An essay argues that tech executives promote imminent human-level AGI timelines primarily to conceal business model instability and justify sky-high valuations.",
+      "hn_take": "A polarized thread argued whether executive claims are pure marketing fluff masking architectural limits or whether rapid advancements in reasoning and context demonstrate that transformative automation is genuinely near."
+    },
+    {
+      "object_id": "50946994",
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "domain": "gr.inc",
+      "url": "https://www.gr.inc/releases/relic",
+      "hn_url": "https://news.ycombinator.com/item?id=50946994",
+      "points": 124,
+      "comments": 51,
+      "tldr": "General Reasoning released Relic-Y2K-20B-Chat, a language model strictly trained with a knowledge cutoff of December 31, 1999, to benchmark long-term forecasting.",
+      "hn_take": "Users enjoyed testing retro Y2K perspectives on the future of the internet, but raised technical questions regarding how thoroughly post-2000 code syntax and pre-existing literature were sanitized."
+    },
+    {
+      "object_id": "50946046",
+      "title": "GCC, Clang and Rust string sorting is quadratically slow",
+      "domain": "github.com",
+      "url": "https://github.com/tczajka/slow-sort",
+      "hn_url": "https://news.ycombinator.com/item?id=50946046",
+      "points": 104,
+      "comments": 48,
+      "tldr": "A benchmark shows that standard string sorting routines in GCC, Clang, and Rust exhibit quadratic runtimes when presented with pathological strings sharing long identical prefixes.",
+      "hn_take": "Engineers clarified that generic O(n log n) comparison counts ignore underlying O(m) string prefix evaluations, recommending string-aware radix sorts, stable mergesorts, or trie structures."
+    },
+    {
+      "object_id": "50943225",
+      "title": "macOS securityd hands the System keychain master key to any process",
+      "domain": "seriot.ch",
+      "url": "https://seriot.ch/security/macos_securityd_system.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50943225",
+      "points": 98,
+      "comments": 23,
+      "tldr": "A vulnerability in macOS securityd allows any unprompted local process, even sandboxed, to retrieve the System keychain master key via legacy CSSM APIs.",
+      "hn_take": "Security practitioners noted that while limited to System secrets like Wi-Fi and machine VPN keys rather than user passkeys, the bug underscores the fragility of legacy Apple frameworks."
+    },
+    {
+      "object_id": "50951802",
+      "title": "The Future of Libjpeg-Turbo",
+      "domain": "github.com",
+      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+      "hn_url": "https://news.ycombinator.com/item?id=50951802",
+      "points": 95,
+      "comments": 46,
+      "tldr": "The maintainer of libjpeg-turbo warned that the library's future is in jeopardy due to an overwhelming flood of AI-generated bug reports and a lack of sponsor funding.",
+      "hn_take": "Commenters lamented the Tragedy of the Commons facing fundamental open source infrastructure, predicting projects will soon adopt strict restrictions against unvetted outside contributions."
+    }
+  ],
+  "ask_show": [
     {
       "object_id": "50948678",
       "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
       "hn_url": "https://news.ycombinator.com/item?id=50948678",
-      "points": 39,
-      "comments": 33,
+      "points": 40,
+      "comments": 34,
       "top_comments": [
         "jaequery: Hi Jae here. We are building the autonomous software factory. Would love to chat and discuss if you are interested.",
         "uptownhr: What does multiplayer mean?\n  -> jaequery: vibe coding has largely been a single player experience, where you just chat with the AI 1-1. but multiplayer means you and your whole team can all see and chat with the agents together. but we did go a step further and we essentially replicated...",
         "jemmienna: Wow, I love the idea of Fredrin. How does Fredrin manage the tasks between multiple LLMs and people in parallel?"
+      ]
+    },
+    {
+      "object_id": "50944081",
+      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+      "hn_url": "https://news.ycombinator.com/item?id=50944081",
+      "points": 75,
+      "comments": 29,
+      "top_comments": [
+        "dangoodmanUT: with all of these compression posts to HN lately, it feels like we're living Silicon Valley in reverse\n  -> versteegen: This one has a relatively low degree of AI authorship, if the readme is accurate. So deserves kudos.",
+        "bhouston: I've seen I think 10 new compression libraries in the last month. I am sured I missed many of them too. It is no longer a feat to have great compression and optimized code. I want to have a well-supported tool that will continue to get updates 5 years from now. I am more interested if whether an existing funded group like ZSTD can adopt these...\n  -> swatcoder: It's really just on you to stop assuming GitHub repos and the code they share are product announcements. Think of this more like an independent scholar publishing their work as working code and a README instead of an austere latex document with big...\n  -> BoingBoomTschak: Well, the Zstandard people are working on https://openzl.org/ which includes some general LZ-like presets.",
+        "metaultra83: Zstd was the new competing library once, this argument would've killed it before it got good"
+      ]
+    },
+    {
+      "object_id": "50941287",
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "hn_url": "https://news.ycombinator.com/item?id=50941287",
+      "points": 59,
+      "comments": 22,
+      "top_comments": [
+        "robertycxu: love the UI/UX for this, great taste.",
+        "tontinton: Cool, just sent our slack bot to add this UX to our internal code review app!",
+        "tmnvdb: Looks cool but severely at risk to get bitter-lessoned?"
       ]
     }
   ]
