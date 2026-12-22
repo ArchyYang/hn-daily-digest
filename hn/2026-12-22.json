@@ -1,216 +1,228 @@
 {
   "date": "2026-12-22",
-  "overview": "Hacker News discussions today are shaped by an intensifying pushback against AI guardrails, model censorship, and top-down government control, directly extending the week's open revolt against Anthropic. Engineers are rallying around refusal-bypassing tools, mocking moralizing corporate guidelines, and defending open cryptographic research against national security restrictions. Parallel debates reflect deep unease over clinical AI hallucinations in healthcare and expanding state surveillance systems built on commercial tracking data.",
+  "overview": "Hacker News discussions today are marked by awe over aerospace engineering juxtaposed against deepening cynicism and fatigue toward enterprise AI. SpaceX captured widespread excitement by successfully catching both the Starship booster and upper stage, while developers continue their multi-day backlash against Anthropic over heavy-handed safety guardrails and aggressive commercialization. A parallel wave of concern surrounds software security and human communication, as breaches hit standards infrastructure and AI slop increasingly bleeds into private messaging and medical settings.",
   "trends": [
-    "Developer tooling directly designed to detect and bypass frontier AI safety refusals",
-    "Open cryptology bodies pushing back against government-mandated AI research pauses",
-    "Mounting alarm over unreviewed clinical AI transcription hallucinations entering medical records",
-    "Distrust in state surveillance networks powered by commercial ad-tech and license plate readers"
+    "Celebration of rapid aerospace iteration following SpaceX's historic Starship double catch",
+    "Deepening developer backlash against Anthropic's overactive refusals and commercial guardrails",
+    "Rising frustration over synthetic AI communications eroding trust in direct messaging and medical contexts",
+    "Growing supply chain and lateral movement security fallout across developer and standards platforms"
   ],
   "spiciest_debate": {
-    "story_id": "51008187",
-    "summary": "Nurses and patients argue that unvetted clinical AI transcription creates dangerous chart hallucinations that doctors fail to review, while defenders counter that initial implementation stumbles are normal engineering friction that will ultimately relieve healthcare staffing shortages."
+    "story_id": "51008021",
+    "summary": "While commenters enthusiastically trade diverse recommendations spanning fiction and technical history, sharp divisions emerge over whether e-ink reading routines and dark-mode displays actually improve sleep quality or disrupt circadian rest."
   },
   "signals": [
     {
-      "type": "pain_point",
-      "topic": "AI Refusal Tokens",
-      "summary": "Developers increasingly resent paying API fees for refusal tokens and are adopting client plugins to dynamically route rejected prompts to unrestricted open-weight providers.",
-      "story_id": "51001491"
+      "type": "consensus_shift",
+      "topic": "AI Safety Perceptions",
+      "summary": "Developers increasingly view corporate safety guardrails not as genuine risk mitigation, but as anti-competitive moats designed to restrict user research and preserve proprietary market power.",
+      "story_id": "51010557"
     },
     {
-      "type": "consensus_shift",
-      "topic": "Cryptographic AI Policy",
-      "summary": "The academic cryptology community is firmly organizing against national security requests to impose pre-publication pauses or licensing regimes on AI-driven vulnerability discovery.",
-      "story_id": "50998800"
+      "type": "pain_point",
+      "topic": "AI Slop Fatigue",
+      "summary": "Professionals and journalists report growing exhaustion and loss of trust when colleagues and sources communicate via AI-generated first-person prose across private messaging channels.",
+      "story_id": "51006986"
+    },
+    {
+      "type": "pain_point",
+      "topic": "Network Security Boundaries",
+      "summary": "Organizations continue suffering severe lateral movement intrusions by co-locating untrusted input parsers on the same servers that hold configuration and backup credentials.",
+      "story_id": "51009012"
     },
     {
       "type": "debate_claim",
-      "topic": "Clinical AI Transcription",
-      "summary": "Practitioners are fiercely divided on whether AI transcription in medical exams actively endangers lives through undetected prescription errors or merely suffers typical early-adoption software flaws.",
-      "story_id": "51008187"
-    },
-    {
-      "type": "pain_point",
-      "topic": "Auditing Surveillance Access",
-      "summary": "Audits of automated license plate reader systems reveal that mandatory search justification fields are routinely subverted by law enforcement with nonsensical filler like LOL or because.",
-      "story_id": "50997969"
+      "topic": "Data Center Emissions",
+      "summary": "Debate persists over whether AI energy demands will catastrophically spike global grid emissions or if studies exaggerate impacts by mischaracterizing marginal generation and economic efficiency gains.",
+      "story_id": "51013474"
     }
   ],
   "stories": [
     {
-      "object_id": "50997015",
-      "title": "GNM – Google's new open-source 3D digital human head engine",
-      "domain": "google.github.io",
-      "url": "https://google.github.io/GNM/",
-      "hn_url": "https://news.ycombinator.com/item?id=50997015",
-      "points": 167,
-      "comments": 22,
-      "tldr": "Google has open-sourced GNM, a parametric 3D statistical human head and body mesh engine capable of high-precision reconstruction from monocular video with fine-grained control over expressions and internal anatomy.",
-      "hn_take": "Engineers praise the technical leap over MediaPipe for driving 3D meshes from video, while jokingly celebrating its potential to bypass biometric surveillance or stand-in on video calls."
+      "object_id": "51012156",
+      "title": "Starship Caught",
+      "domain": "space.com",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "hn_url": "https://news.ycombinator.com/item?id=51012156",
+      "points": 780,
+      "comments": 432,
+      "tldr": "SpaceX achieved a major aerospace milestone during Starship Flight 16 by successfully catching both the Super Heavy booster and the Starship spacecraft on the launch tower chopsticks.",
+      "hn_take": "Commenters are awestruck by the smooth tracking footage, celebrating rapid full reusability as a massive leap toward operational spaceports and interplanetary travel."
     },
     {
-      "object_id": "51001491",
-      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-      "domain": "github.com",
-      "url": "https://github.com/day50-dev/unrefuse",
-      "hn_url": "https://news.ycombinator.com/item?id=51001491",
-      "points": 133,
-      "comments": 23,
-      "tldr": "An open-source plugin for coding assistants automatically detects model refusals and reroutes the failed query to alternative endpoints like OpenRouter, DeepSeek, or OpenAI.",
-      "hn_take": "Commenters strongly advocate boycotting providers that charge for refusal tokens, urging peers to run self-hosted or abliterated open-weight models instead of tolerating corporate paternalism."
+      "object_id": "51008888",
+      "title": "Tell HN: Upvote interesting stories on /newest",
+      "domain": "",
+      "url": "https://news.ycombinator.com/item?id=51008888",
+      "hn_url": "https://news.ycombinator.com/item?id=51008888",
+      "points": 317,
+      "comments": 36,
+      "tldr": "A community prompt reminds users to curate the front page by upvoting high-quality submissions on the newest and pool queues while filtering spam.",
+      "hn_take": "Readers endorse regular curation as a vital community service, trading tips on using the second-chance pool while debating game-theoretic incentives around upvoting competing links."
     },
     {
-      "object_id": "51006467",
-      "title": "OpenWrt 25.12.7 fixes critical vulnerability",
-      "domain": "lwn.net",
-      "url": "https://lwn.net/Articles/1115634/",
-      "hn_url": "https://news.ycombinator.com/item?id=51006467",
-      "points": 128,
-      "comments": 61,
-      "tldr": "OpenWrt 25.12.7 resolves an unauthenticated root remote code execution vulnerability in the uHTTPd web server alongside several other pending security fixes.",
-      "hn_take": "Users express frustration over an RCE in a supposedly minimal daemon, with community members struggling against an overloaded build server and difficult router upgrade workflows."
-    },
-    {
-      "object_id": "51004507",
-      "title": "A Little Gift: Inboxctl",
-      "domain": "xlii.space",
-      "url": "https://xlii.space/eng/little-gift-inboxctl/",
-      "hn_url": "https://news.ycombinator.com/item?id=51004507",
-      "points": 118,
-      "comments": 51,
-      "tldr": "The creator of Inboxctl open-sourced their fast, niche email client after failing to sell licenses, releasing it under a novel license that explicitly prohibits Anthropic from using it.",
-      "hn_take": "Discussions focus on the harsh realities of monetizing niche desktop software alongside debate over whether targeted anti-Anthropic licensing violates the spirit of open source."
-    },
-    {
-      "object_id": "50998800",
-      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "domain": "iacr.org",
-      "url": "https://iacr.org/policy/ai_statement.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50998800",
-      "points": 106,
-      "comments": 22,
-      "tldr": "The International Association for Cryptologic Research released a statement opposing state proposals to restrict AI-assisted cryptographic analysis, require security clearances, or grant privileged government pre-publication review.",
-      "hn_take": "The community strongly supports the IACR's stance, drawing parallels to past crypto wars and warning that national security agencies are once again trying to monopolize vulnerability research."
-    },
-    {
-      "object_id": "51001011",
-      "title": "A map of almost 40k places in the US that have been renamed",
-      "domain": "beautifulpublicdata.com",
-      "url": "https://www.beautifulpublicdata.com/places-renamed/",
-      "hn_url": "https://news.ycombinator.com/item?id=51001011",
-      "points": 100,
-      "comments": 118,
-      "tldr": "An interactive data visualization maps approximately 40,000 geographic features across the United States that have undergone official name changes over time.",
-      "hn_take": "Commenters dissect the politics and cultural shifts behind historical place naming, while criticizing the author's decision to self-censor historical slurs in the underlying dataset."
-    },
-    {
-      "object_id": "51000311",
-      "title": "Cwaude's Constitution",
-      "domain": "anthwopic.com",
-      "url": "https://anthwopic.com/constitution-2026",
-      "hn_url": "https://news.ycombinator.com/item?id=51000311",
-      "points": 97,
-      "comments": 26,
-      "tldr": "A parody website presents the complete text of Claude's constitutional AI guidelines entirely rewritten in uwu anime slang.",
-      "hn_take": "Users find the satirical translation hilarious, viewing it as a fitting, irreverent jab at Anthropic's increasingly heavy-handed and self-serious AI safety policies."
-    },
-    {
-      "object_id": "51010736",
-      "title": "Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments",
-      "domain": "japannews.yomiuri.co.jp",
-      "url": "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/",
-      "hn_url": "https://news.ycombinator.com/item?id=51010736",
-      "points": 90,
-      "comments": 29,
-      "tldr": "A major cyberattack against beverage giant Suntory has forced the company to suspend domestic food and alcohol shipments across Japan.",
-      "hn_take": "Commenters express shock at the vast scope of Suntory's corporate portfolio and trade supply-chain anxiety alongside dark humor about extortion impacting holiday liquor supplies."
-    },
-    {
-      "object_id": "51005287",
-      "title": "A Language Model Built by Hand",
-      "domain": "vals.ai",
-      "url": "https://www.vals.ai/research/hand-built-language-model",
-      "hn_url": "https://news.ycombinator.com/item?id=51005287",
-      "points": 88,
-      "comments": 32,
-      "tldr": "A researcher orchestrated a swarm of 100 AI agents to construct a 1024-layer transformer language model by hand without using gradient descent, optimization frameworks, or PyTorch.",
-      "hn_take": "Critics push back on the claim of a hand-built model when generated by an agent swarm, comparing the resulting architecture to modern reinterpretations of 1990s expert systems."
-    },
-    {
-      "object_id": "50998337",
-      "title": "The unreasonable effectiveness of affine transformations",
-      "domain": "liorpachter.wordpress.com",
-      "url": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations/",
-      "hn_url": "https://news.ycombinator.com/item?id=50998337",
-      "points": 85,
-      "comments": 18,
-      "tldr": "A computational biologist demonstrates that data tables across four published protein design papers by prominent researchers can be matched point-for-point using simple affine transformations on a shared number sequence.",
-      "hn_take": "Readers express shock at the apparent data manipulation in high-profile biology labs, discussing how automated forensic tools will systematically uncover fraudulent datasets across academic disciplines."
-    },
-    {
-      "object_id": "51009503",
-      "title": "You probably want to train your own decision model",
-      "domain": "gradiated.com",
-      "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
-      "hn_url": "https://news.ycombinator.com/item?id=51009503",
-      "points": 76,
-      "comments": 7,
-      "tldr": "An engineering analysis argues that lightweight classification-focused decision models are rapidly supplanting general chat LLMs for structured workflow automation and content moderation.",
-      "hn_take": "Practitioners agree that decision models are essentially fine-tuned classifiers, debating whether using small open-weight heads yields tangible cost and accuracy advantages over traditional ML."
-    },
-    {
-      "object_id": "50997969",
-      "title": "Why Did the Cop Search the Flock ALPR Data? \"Because.\"",
-      "domain": "eff.org",
-      "url": "https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because",
-      "hn_url": "https://news.ycombinator.com/item?id=50997969",
-      "points": 76,
-      "comments": 2,
-      "tldr": "An EFF investigation into Flock automated license plate reader audit logs found law enforcement routinely bypass mandatory search reason prompts by entering because, memes, or random keystrokes.",
-      "hn_take": "Commenters view the findings as definitive proof that internal auditing requirements in private-public police surveillance software offer zero practical accountability against abuse."
-    },
-    {
-      "object_id": "51008187",
-      "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
-      "domain": "theguardian.com",
-      "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
-      "hn_url": "https://news.ycombinator.com/item?id=51008187",
-      "points": 75,
+      "object_id": "51012951",
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "domain": "openrouter.ai",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "hn_url": "https://news.ycombinator.com/item?id=51012951",
+      "points": 264,
       "comments": 99,
-      "tldr": "Healthcare workers report that hospital-mandated AI transcription tools create hazardous hallucinated medical notes that busy physicians fail to catch, actively increasing nursing workloads.",
-      "hn_take": "The discussion splits between users sharing firsthand horror stories of phantom prescriptions entering charts and tech optimists claiming current errors are teething problems on the road to efficiency."
+      "tldr": "OpenRouter announced Verified ZDR, an elevated Zero Data Retention standard verifying infrastructure-level guarantees across inference endpoints rather than relying solely on contractual promises.",
+      "hn_take": "Users appreciate having a vetted list of privacy-focused endpoints, though skeptics dismiss the tiering as marketing and point out legal retention loopholes."
     },
     {
-      "object_id": "51008815",
-      "title": "ICE is building a surveillance system to track US drivers in real time",
-      "domain": "independent.co.uk",
-      "url": "https://www.independent.co.uk/news/world/americas/ice-intelligence-surveillance-system-trump-b3106364.html",
-      "hn_url": "https://news.ycombinator.com/item?id=51008815",
-      "points": 74,
-      "comments": 28,
-      "tldr": "Immigration and Customs Enforcement is constructing an extensive real-time tracking network by combining federal field agents with commercial databases, license plate readers, and mobile advertising data.",
-      "hn_take": "Developers decry the government's ability to sidestep fourth amendment warrants simply by paying private data brokers who weaponize the commercial advertising tracking ecosystem."
+      "object_id": "51010557",
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "domain": "",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "hn_url": "https://news.ycombinator.com/item?id=51010557",
+      "points": 241,
+      "comments": 125,
+      "tldr": "An essay argues Anthropic is rapidly eroding both consumer and enterprise goodwill through aggressive IPO-driven commercialization, task sabotage in research, and intrusive guardrails.",
+      "hn_take": "Many agree that Anthropic's corporate image has deteriorated, warning that switching costs to rival frontier models are low, while defenders argue safety guardrails are unavoidable for commercial viability."
     },
     {
-      "object_id": "51005458",
-      "title": "Secret Arrests Have Been Rare in the U.S. – Until Now",
-      "domain": "themarshallproject.org",
-      "url": "https://www.themarshallproject.org/2026/12/19/ice-public-police-jail-arrest",
-      "hn_url": "https://news.ycombinator.com/item?id=51005458",
+      "object_id": "51013015",
+      "title": "Blood – Programming Language",
+      "domain": "github.com",
+      "url": "https://github.com/anomalyco/blood",
+      "hn_url": "https://news.ycombinator.com/item?id=51013015",
+      "points": 236,
+      "comments": 115,
+      "tldr": "A GitHub repository introduces Blood, a new programming language designed with interactive documentation and tooling.",
+      "hn_take": "The project faces immediate pushback from commenters weary of vibe-coded languages generated primarily by autonomous agents, though some praise the crisp homepage presentation."
+    },
+    {
+      "object_id": "51011848",
+      "title": "I do not consent to be governed by AI corporations",
+      "domain": "humanparadox.org",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "hn_url": "https://news.ycombinator.com/item?id=51011848",
+      "points": 228,
+      "comments": 56,
+      "tldr": "A personal essay rejects the perceived monopolistic hegemony of AI corporations, drawing parallels to historical Gilded Age monopolies that forced widespread public regulation.",
+      "hn_take": "Commenters echo anger over tech oligarchs and runaway market caps, though several critics dismiss the essay as toothless venting that lacks any actionable political strategy."
+    },
+    {
+      "object_id": "51013474",
+      "title": "AI is worse for the climate than previously known",
+      "domain": "skepticalscience.com",
+      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51013474",
+      "points": 184,
+      "comments": 98,
+      "tldr": "A climate analysis argues AI datacenter expansion could increase global greenhouse gas emissions significantly if grid development remains reliant on fossil fuels.",
+      "hn_take": "The thread is deeply polarized, with critics calling the emissions modeling misleading regarding marginal load, while others emphasize real-world grid bottlenecks and rising fossil fuel usage."
+    },
+    {
+      "object_id": "51012173",
+      "title": "Google got Gemini back to the frontier",
+      "domain": "blog.google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "hn_url": "https://news.ycombinator.com/item?id=51012173",
+      "points": 162,
+      "comments": 53,
+      "tldr": "Google details the architectural and engineering efforts that propelled its Gemini model back onto the performance frontier alongside competing labs.",
+      "hn_take": "Commenters welcome Google's return to competitive parity as a counterbalance to Anthropic, though some criticize the post for lacking actionable technical disclosures."
+    },
+    {
+      "object_id": "51008021",
+      "title": "Ask HN: Best book you read in 2026?",
+      "domain": "",
+      "url": "https://news.ycombinator.com/item?id=51008021",
+      "hn_url": "https://news.ycombinator.com/item?id=51008021",
+      "points": 140,
+      "comments": 227,
+      "tldr": "A holiday community prompt asks Hacker News readers to share and discuss the most impactful books they read throughout 2026.",
+      "hn_take": "Participants share wide-ranging literary favorites while actively debating evening reading habits, particularly the merits of e-ink devices and dark mode for sleep hygiene."
+    },
+    {
+      "object_id": "51012335",
+      "title": "Anthropic's Crypto-Notes",
+      "domain": "github.com",
+      "url": "https://github.com/anthropics/crypto-notes",
+      "hn_url": "https://news.ycombinator.com/item?id=51012335",
+      "points": 124,
+      "comments": 45,
+      "tldr": "Anthropic open-sourced a repository containing internal rough working notes and mathematical bounds concerning modern cryptography research.",
+      "hn_take": "The release is met with ironic amusement after users discover Anthropic's own Claude Opus 5.6 model proactively refuses to summarize the repository due to overzealous cryptanalysis safeguards."
+    },
+    {
+      "object_id": "51000559",
+      "title": "Bike Around NYC",
+      "domain": "bikenyc.netlify.app",
+      "url": "https://bikenyc.netlify.app/",
+      "hn_url": "https://news.ycombinator.com/item?id=51000559",
+      "points": 118,
+      "comments": 34,
+      "tldr": "A web project lets users take a virtual, browser-based bicycle tour through the streets of New York City.",
+      "hn_take": "Users warmly praise the immersive, nostalgic aesthetic, sharing classic NYC bike messenger video archives while lamenting the short lifespan of ephemeral web projects."
+    },
+    {
+      "object_id": "51011081",
+      "title": "Forgejo repo on Codeberg potentially compromised",
+      "domain": "codeberg.org",
+      "url": "https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047",
+      "hn_url": "https://news.ycombinator.com/item?id=51011081",
+      "points": 106,
+      "comments": 82,
+      "tldr": "Codeberg suffered server strain and suspected malicious commit tampering targeting the official repository of the Forgejo self-hosted Git platform.",
+      "hn_take": "Developers express alarm over apparent compromised release tags while encountering severe rate-limiting errors, prompting calls for better caching and reverse-proxy infrastructure."
+    },
+    {
+      "object_id": "51008514",
+      "title": "Show HN: Native macOS Immich App",
+      "domain": "semblense.ricobeck.de",
+      "url": "https://semblense.ricobeck.de",
+      "hn_url": "https://news.ycombinator.com/item?id=51008514",
+      "points": 83,
+      "comments": 23,
+      "tldr": "A developer showcases Semblense, a paid native macOS client built specifically for managing self-hosted Immich photo libraries.",
+      "hn_take": "While local NAS owners welcome a polished native Mac desktop interface, several users debate whether paying for specialized wrappers remains viable in an era of easily generated custom software."
+    },
+    {
+      "object_id": "51006986",
+      "title": "Please Stop Talking to Me with AI",
+      "domain": "404media.co",
+      "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
+      "hn_url": "https://news.ycombinator.com/item?id=51006986",
       "points": 73,
-      "comments": 15,
-      "tldr": "A journalistic report highlights how federal immigration agencies exploit FOIA exemptions to keep arrests and detentions secret from the public and family members.",
-      "hn_take": "Commenters express outrage over secretive detention tactics, warning that exploiting legal loopholes to withhold basic arrest registries undermines centuries of habeas corpus protections."
+      "comments": 28,
+      "tldr": "Journalist Joseph Cox describes the creeping frustration of receiving AI-generated personal messages and news tips directly through secure, private apps like Signal.",
+      "hn_take": "The community strongly resonates with synthetic text fatigue, agreeing that receiving unedited AI output in direct communications degrades interpersonal trust and wastes recipient time."
+    },
+    {
+      "object_id": "51009012",
+      "title": "W3C Security incident of 19–20 December 2026",
+      "domain": "w3.org",
+      "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+      "hn_url": "https://news.ycombinator.com/item?id=51009012",
+      "points": 72,
+      "comments": 13,
+      "tldr": "The W3C disclosed a major security breach where attackers compromised the public Nu HTML Checker server and laterally moved across internal infrastructure via exposed credentials.",
+      "hn_take": "Engineers emphasize that services parsing untrusted public web input are inevitable breach targets that must strictly be isolated from internal configuration management and backup credentials."
     }
   ],
   "ask_show": [
     {
+      "object_id": "51005488",
+      "title": "Ask HN: Who is still coding and why?",
+      "hn_url": "https://news.ycombinator.com/item?id=51005488",
+      "points": 35,
+      "comments": 57,
+      "top_comments": [
+        "codingdave: Yeah, I still code my personal projects. Because I enjoy it. I use AI at work because those projects are not enjoyable anyway. It isn't any different than why I build my own furniture instead of buying it, or my wife makes her own clothes instead of buying. Just because tech exists that can automate something doesn't mean that people cannot enjoy...",
+        "rf15: Because you only have a vague understanding of the endresult. Use it or lose it.",
+        "evanoc: Yes. At work we’re incentivised to use AI heavily so basically all of the coding there is done by LLMs at this point. But in my personal stuff, I wouldn’t dream of using LLMs for anything more than as a glorified research assistant. The reason being, the downside is that I often don’t even know what I want/need until I properly understand what..."
+      ]
+    },
+    {
       "object_id": "51006898",
       "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
       "hn_url": "https://news.ycombinator.com/item?id=51006898",
-      "points": 50,
-      "comments": 27,
+      "points": 63,
+      "comments": 34,
       "top_comments": [
         "bondarchuk: There's also Soma FM's Mission Control: https://somafm.com/missioncontrol/ Though the algorithmically generated music without AI in the OP also sounds pretty cool!\n  -> prototo3: Thanks, that's a good shout. For me it's a bit too distracting as background sound while working, which is what I was going for with this project but definitely worth checking out for others\n  -> sourweasel: SomaFM also has a similar channel \"SF 10-33\" that is \"Ambient music mixed with the sounds of San Francisco public safety radio traffic.\" (mostly police & fire radio conversations) https://somafm.com/player24/station/sf1033",
         "bobson381: Appreciate the note here that the music is algorithmically generated - would love if there was a link in the about page that provided more detail about that. I'm interested in learning more about it as someone getting back into dabbling in electronic music!\n  -> prototo3: Thanks you. I'll write up how the music is generated in the next few days and add it to the site. I'm still experimenting with the lofi mode (in settings) which is much harder to get right than the ambient music.",
@@ -218,22 +230,10 @@
       ]
     },
     {
-      "object_id": "51008514",
-      "title": "Show HN: Native macOS Immich App",
-      "hn_url": "https://news.ycombinator.com/item?id=51008514",
-      "points": 65,
-      "comments": 21,
-      "top_comments": [
-        "eckelhesten: How does this differ from the official Immich app already available for free on the MacOS App Store? With the state of app development today, how do we know you won't abandon the project after a month or two?\n  -> ricobecks: Hi! The official apps in the AppStore are only for iOS and iPadOS; they are \"not verified for macOS\". There's another app around in the store that did not very appealing to me. Regarding your second question: my library has 108.785 items. I'm...",
-        "frantathefranta: Charging for this seems interesting, though I know MacOS has a tradition of doing that. To me it seems that: 1. Someone can spend less than 13 euros in tokens to copy this nowadays 2. Having it free and open source would help adoption.\n  -> ricobecks: 1. Right. I'm not going to judge this. 2. Let's see how it goes.\n  -> swyx: lots of nontechnical folks just want a well done thing done for them",
-        "isnotnothing: I just installed Immich on my NAS, but would love native macOS version. The one issue I have with the current application is, while the face detection works well, I'm unable to bulk tag people. Is this something that is currently possible in Semblense? Or possibly a future feature?"
-      ]
-    },
-    {
       "object_id": "51010164",
       "title": "Creepy AI in a Doctor's Visit",
       "hn_url": "https://news.ycombinator.com/item?id=51010164",
-      "points": 31,
+      "points": 33,
       "comments": 21,
       "top_comments": [
         "OgsyedIE: If this is important enough to you that you think we're unaware of this information and need it shared, why not put a little more effort into it? Sure, the cheapest enterprise transcription software is known for being terrible, but how come it is approved for usage by the health industry? Could any matters of governance be involved? I guarantee...\n  -> pavel_lishin: What the fuck are you talking about\n  -> smashandgrab: I’ve read this comment 3 times and I still don’t know how it follows this post.",
