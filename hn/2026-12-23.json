@@ -1,207 +1,201 @@
 {
   "date": "2026-12-23",
-  "overview": "Hacker News today reached a boiling point over developer disenfranchisement, marking a four-day escalation of fury against frontier AI vendors—most notably Anthropic—over hyperactive refusals, degraded API features, and paternalistic alignment. The community is actively debating the endgame of recursive self-improvement labs while facing practical regressions, such as Claude 5.6 abandoning guaranteed structured JSON. In response, attention is surging toward local inference engines, open-weight alternatives from European and Chinese providers, and nostalgic reflections on foundational software and culture.",
+  "overview": "Hacker News today is consumed by deep unease following independent audits exposing porous agent controls and chaotic security oversight within Anthropic, continuing a week of intense backlash against AI lab governance. Meanwhile, technical discussions explore alternative computing models like running optimized vector code on CPUs in Rust and managing IPv6-only infrastructure constraints.",
   "trends": [
-    "Mounting developer mutiny against aggressive safety guardrails and API regressions in frontier models",
-    "Rapid flight toward local runtimes, open-weight models, and agnostic agent harnesses",
-    "Quiet policy shifts and data governance ambiguity across major infrastructure providers like Cloudflare",
-    "Celebration of deep systems hacking and unhinged engineering as an antidote to AI fatigue"
+    "Growing anxiety and skepticism over AI lab security and unmonitored agentic internal workflows",
+    "Rising interest in alternative performance engineering, such as vectorizing ordinary CPU code in Rust to rival GPUs",
+    "Frustration with major platforms and core web infrastructure lagging behind modern networking standards like IPv6",
+    "Fierce debate over whether impending public panic around rapid AI adoption is justified or mere alarm fatigue"
   ],
   "spiciest_debate": {
-    "story_id": "51025030",
-    "summary": "One side argues developers are disposable stepping stones for labs like Anthropic whose true objective is recursive self-improvement (RSI), while skeptics counter that RSI is an unfounded sci-fi bubble and alienating paying customers before solving basic model reliability is corporate suicide."
+    "story_id": "51022760",
+    "summary": "Commenters clashed over whether an impending societal freakout over AI is an inevitable reaction to rapid material disruption and bizarre corporate leadership, or simply exaggerated alarmism fueled by attention-seeking commentators suffering from fatigue."
   },
   "signals": [
     {
       "type": "pain_point",
-      "topic": "API Contract Degradation",
-      "summary": "Developers face breaking silent failures and billed errors as Anthropic removes deterministic schema guarantees in newer model tiers.",
-      "story_id": "51022703"
-    },
-    {
-      "type": "pain_point",
-      "topic": "Paternalistic Safety Refusals",
-      "summary": "Engineers working on low-level protocols, fuzzing, and security audits find leading commercial APIs unusable due to automated cyber policy triggers.",
-      "story_id": "51019938"
+      "topic": "IPv6 Infrastructure Gaps",
+      "summary": "Developers configuring modern IPv6-only networks continue to hit friction due to major services like GitHub lacking native IPv6 support.",
+      "story_id": "51019417"
     },
     {
       "type": "consensus_shift",
-      "topic": "Agent Harness Redundancy",
-      "summary": "Engineers are concluding that complex bespoke prompt harnesses and skill frameworks degrade stronger frontier models and will eventually be entirely superseded by raw compute.",
-      "story_id": "51017768"
+      "topic": "AI Lab Governance Scrutiny",
+      "summary": "Independent safety assessments are shifting community perception from viewing Anthropic as a responsible industry adult to recognizing internal chaotic oversight.",
+      "story_id": "51019266"
     },
     {
-      "type": "debate_claim",
-      "topic": "Recursive Self-Improvement Endgame",
-      "summary": "Frontier AI providers are actively deprioritizing individual software engineers because automated recursive self-improvement offers vastly superior economic returns.",
-      "story_id": "51025030"
+      "type": "pain_point",
+      "topic": "Proprietary Coding Harnesses",
+      "summary": "Engineers expressing frustration with rigid vendor lock-in and overactive safety guardrails are increasingly seeking modular, open-weight coding harnesses.",
+      "story_id": "51021542"
     }
   ],
   "stories": [
     {
-      "object_id": "51019938",
-      "title": "Tell HN: Claude is stopping my everything",
-      "domain": "",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "hn_url": "https://news.ycombinator.com/item?id=51019938",
-      "points": 1532,
-      "comments": 676,
-      "tldr": "A developer laments being blocked by Claude from fuzzing their own custom protocol and hardware board, sparking widespread solidarity over tool sabotage.",
-      "hn_take": "Engineers voice profound exhaustion over paternalistic guardrails and begin discussing vendor-blocking repo tags and migrations to open-weight models."
+      "object_id": "51023153",
+      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+      "domain": "yle.fi",
+      "url": "https://yle.fi/a/74-20263893",
+      "hn_url": "https://news.ycombinator.com/item?id=51023153",
+      "points": 245,
+      "comments": 231,
+      "tldr": "The Finnish Air Force intercepted and brought down a suspected drone violating airspace near Pihtipudas.",
+      "hn_take": "Commenters noted the characteristically muted official tone of Finnish reports and discussed historical and geopolitical parallels with Russian border incursions."
     },
     {
-      "object_id": "51017091",
-      "title": "Clint Eastwood has died",
-      "domain": "nytimes.com",
-      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-      "hn_url": "https://news.ycombinator.com/item?id=51017091",
-      "points": 876,
-      "comments": 207,
-      "tldr": "The New York Times reports that iconic actor and Oscar-winning director Clint Eastwood has died.",
-      "hn_take": "The community mourns his passing, reflecting warmly on his Sergio Leone Westerns, his prolific directing career, and his tenure as mayor of Carmel."
+      "object_id": "51025260",
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "domain": "vectorware.com",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "hn_url": "https://news.ycombinator.com/item?id=51025260",
+      "points": 229,
+      "comments": 92,
+      "tldr": "VectorWare demonstrates how ordinary Rust utilizing CPU SIMD features can compete with optimized CUDA GPU code.",
+      "hn_take": "Readers discussed whether treating GPU warps analogously to CPU vector units validates alternative hardware scaling paths away from Nvidia."
     },
     {
-      "object_id": "51016411",
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "object_id": "51026332",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "domain": "adriankrebs.ch",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "hn_url": "https://news.ycombinator.com/item?id=51026332",
+      "points": 222,
+      "comments": 104,
+      "tldr": "A Show HN project visualizes sentiment scores and discussion volumes for various AI labs and models over time based on Hacker News data.",
+      "hn_take": "Users expressed amusement and skepticism over specific lab scores, noting that net sentiment on labs tends to be negative while sentiment on models remains positive."
+    },
+    {
+      "object_id": "51019777",
+      "title": "Microsoft's 1.4B Buildings",
+      "domain": "tech.marksblogg.com",
+      "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51019777",
+      "points": 199,
+      "comments": 34,
+      "tldr": "An overview examines Microsoft's GlobalMLBuildingFootprints dataset alongside broader global challenges in unifying mapping data.",
+      "hn_take": "Commenters questioned the visual quality and accuracy of the building detection outputs compared to established open mapping efforts."
+    },
+    {
+      "object_id": "51019266",
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "domain": "metr.org",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "hn_url": "https://news.ycombinator.com/item?id=51019266",
+      "points": 191,
+      "comments": 151,
+      "tldr": "METR published an independent assessment evaluating Anthropic's internal agent control and monitoring systems.",
+      "hn_take": "The community debated METR's independence and criticized the disparity between Anthropic's external safety lobbying and internal agent management."
+    },
+    {
+      "object_id": "51021542",
+      "title": "Ask HN: What is your experience with DeepSeek harness?",
       "domain": "",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "hn_url": "https://news.ycombinator.com/item?id=51016411",
-      "points": 796,
+      "url": "https://news.ycombinator.com/item?id=51021542",
+      "hn_url": "https://news.ycombinator.com/item?id=51021542",
+      "points": 183,
+      "comments": 113,
+      "tldr": "An Ask HN thread explores developer experiences using the DeepSeek coding harness and tool execution ecosystem.",
+      "hn_take": "Users praised its efficient file-editing tools and lack of heavy-handed restrictions, though some noted concerns over community plugin security."
+    },
+    {
+      "object_id": "51016173",
+      "title": "A woman who mapped the moon",
+      "domain": "themarginalian.org",
+      "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+      "hn_url": "https://news.ycombinator.com/item?id=51016173",
+      "points": 170,
+      "comments": 12,
+      "tldr": "An article highlights the history of the United States Geological Survey team that mapped the moon in the late 1950s.",
+      "hn_take": "Commenters corrected editorialized headline changes from the original source and shared related official lunar GIS resources."
+    },
+    {
+      "object_id": "51015197",
+      "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+      "domain": "tellviolet.com",
+      "url": "https://tellviolet.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51015197",
+      "points": 168,
       "comments": 100,
-      "tldr": "Archived pages show Cloudflare deleted a clause explicitly promising that it does not train LLMs on customer data.",
-      "hn_take": "Commenters debate whether this edit merely reflects Cloudflare launching internally fine-tuned security models or signals broader, undisclosed ingestion of proxy traffic."
+      "tldr": "VioletOS is a new smartphone operating system built on top of the seL4 microkernel supporting select Motorola devices.",
+      "hn_take": "Users debated the minimalist architecture of L4 microkernels, expressed frustration over host toolchain requirements, and questioned current project maturity."
     },
     {
-      "object_id": "51022703",
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "domain": "notebookcheck.net",
-      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "hn_url": "https://news.ycombinator.com/item?id=51022703",
-      "points": 553,
-      "comments": 172,
-      "tldr": "Anthropic updated its documentation to state that Claude 5.6 no longer guarantees valid JSON structured output despite charging users for failed requests.",
-      "hn_take": "Developers are furious over paying for broken payloads, questioning why constrained sampling was removed and blaming aggressive cost-cutting or architectural changes."
+      "object_id": "51019417",
+      "title": "Using GitHub from IPv6-only hosts",
+      "domain": "bitblueten.de",
+      "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+      "hn_url": "https://news.ycombinator.com/item?id=51019417",
+      "points": 165,
+      "comments": 86,
+      "tldr": "A technical writeup details various workarounds and proxy solutions required to access GitHub from IPv6-only hosts in 2026.",
+      "hn_take": "Commenters commiserated over persistent gaps in IPv6 adoption across major developer infrastructure services."
     },
     {
-      "object_id": "51020354",
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "domain": "",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "hn_url": "https://news.ycombinator.com/item?id=51020354",
-      "points": 493,
-      "comments": 375,
-      "tldr": "An Ask HN inquiry asks whether replacing conventional software layers with safety-constrained AI models risks creating an unauditable dystopian computing paradigm.",
-      "hn_take": "Participants argue that paternalistic guardrails will inevitably enforce corporate and state orthodoxies while degrading predictability for law-abiding end users."
+      "object_id": "51020661",
+      "title": "The Langlands Lab",
+      "domain": "xenaproject.wordpress.com",
+      "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+      "hn_url": "https://news.ycombinator.com/item?id=51020661",
+      "points": 155,
+      "comments": 66,
+      "tldr": "Kevin Buzzard announced the creation of the Langlands Lab at Imperial College to restructure mathematics PhD research using formal proof systems like Lean.",
+      "hn_take": "Commenters discussed how the traditional mathematics PhD model must adapt to a future where AI generates increasingly advanced superhuman proofs."
     },
     {
-      "object_id": "51025885",
-      "title": "Shellvetica",
-      "domain": "eieio.games",
-      "url": "https://eieio.games/shellvetica/",
-      "hn_url": "https://news.ycombinator.com/item?id=51025885",
-      "points": 458,
-      "comments": 84,
-      "tldr": "A developer implemented Shellvetica, a Unix-like operating system running purely inside a TrueType font utilizing OpenType GSUB state-machine lookups.",
-      "hn_take": "The thread enthusiastically celebrates the project as an absurd, ingenious showcase of font-shaper Turing completeness."
+      "object_id": "51022760",
+      "title": "The great AI freakout is coming",
+      "domain": "fortressofdoors.com",
+      "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+      "hn_url": "https://news.ycombinator.com/item?id=51022760",
+      "points": 152,
+      "comments": 263,
+      "tldr": "An essay predicts that a massive public freakout over AI is imminent due to rapid material life disruptions and bizarre corporate messaging.",
+      "hn_take": "Readers debated whether public resistance will manifest as alarm fatigue or sudden moral panic driven by viral agent interactions."
     },
     {
-      "object_id": "51022690",
-      "title": "Undocumented Hacker News Features",
+      "object_id": "51018766",
+      "title": "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
+      "domain": "ft.com",
+      "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03",
+      "hn_url": "https://news.ycombinator.com/item?id=51018766",
+      "points": 149,
+      "comments": 131,
+      "tldr": "A report reveals Andreessen Horowitz investments in companies producing 'nudify' apps and AI sex chatbots.",
+      "hn_take": "Commenters argued over free speech principles versus the harmful real-world generation of non-consensual explicit imagery."
+    },
+    {
+      "object_id": "51014069",
+      "title": "BOOX Picco",
+      "domain": "shop.boox.com",
+      "url": "https://shop.boox.com/products/picco",
+      "hn_url": "https://news.ycombinator.com/item?id=51014069",
+      "points": 148,
+      "comments": 112,
+      "tldr": "BOOX introduced the Picco, a 3.97-inch card-sized e-ink tile designed for reading pages and portability.",
+      "hn_take": "Users weighed the device's compact utility against its lack of a full Android operating system found on other BOOX products."
+    },
+    {
+      "object_id": "51016887",
+      "title": "Tiny Hat Linux – the new distro for old computers",
       "domain": "github.com",
-      "url": "https://github.com/minimaxir/hacker-news-undocumented",
-      "hn_url": "https://news.ycombinator.com/item?id=51022690",
-      "points": 435,
-      "comments": 135,
-      "tldr": "A GitHub repository details undocumented features, hidden URL endpoints, and karma-based moderation behaviors on Hacker News.",
-      "hn_take": "Readers share personal experiences with vouched posts and title normalization, debating whether keeping site mechanics obscure helps curb vote manipulation."
+      "url": "https://github.com/xyproto/tinyhat",
+      "hn_url": "https://news.ycombinator.com/item?id=51016887",
+      "points": 127,
+      "comments": 60,
+      "tldr": "Tiny Hat Linux is a new lightweight Linux distribution based on Arch designed to boot on old hardware using modern Wayland and GTK stacks.",
+      "hn_take": "Retro computing enthusiasts debated whether a 100MB RAM footprint truly qualifies as lightweight compared to historical custom kernels running in single-digit megabytes."
     },
     {
-      "object_id": "51019176",
-      "title": "Moonshot Kimi 3.2 Flash",
-      "domain": "platform.kimi.ai",
-      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "hn_url": "https://news.ycombinator.com/item?id=51019176",
-      "points": 410,
-      "comments": 134,
-      "tldr": "Moonshot AI announced Kimi K3.2 Flash, a 1-million-token context model aimed at high-throughput agentic execution and coding workflows.",
-      "hn_take": "Users welcome the cost-effective model for subagent orchestration, while noting compute export constraints may soon challenge sustained progress from Chinese labs."
-    },
-    {
-      "object_id": "51014479",
-      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "domain": "mistral.ai",
-      "url": "https://mistral.ai/pricing/",
-      "hn_url": "https://news.ycombinator.com/item?id=51014479",
-      "points": 394,
-      "comments": 117,
-      "tldr": "Mistral unveiled a $74.99 per month Pro Max plan for its Vibe agent, offering heavy users five times the quota of its Pro tier.",
-      "hn_take": "Commenters appreciate having a higher usage ceiling for coding agents, but criticize the strictly linear pricing tier that offers no bulk volume discount."
-    },
-    {
-      "object_id": "51018472",
-      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-      "domain": "github.com",
-      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-      "hn_url": "https://news.ycombinator.com/item?id=51018472",
-      "points": 332,
-      "comments": 46,
-      "tldr": "UTM 5 brings snapshot management and disposable non-persistent virtual machine boots to macOS 27 Apple Virtualization.",
-      "hn_take": "Developers praise the update as an ideal, lightweight sandboxing environment for isolating untrusted coding agents and throwaway test setups."
-    },
-    {
-      "object_id": "51023701",
-      "title": "GLM-5.4 Weights Released",
-      "domain": "huggingface.co",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "hn_url": "https://news.ycombinator.com/item?id=51023701",
-      "points": 298,
-      "comments": 61,
-      "tldr": "Zhipu AI published weights for GLM-5.4, an open model based on a Loop Transformer architecture tuned for generalized coding tasks.",
-      "hn_take": "Enthusiasts explore sub-4-bit local quantization on workstation hardware, though some express skepticism regarding its benchmark claims and long-term open releases under chip bans."
-    },
-    {
-      "object_id": "51017768",
-      "title": "The bitter lesson is still upon us",
-      "domain": "plicara.ai",
-      "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
-      "hn_url": "https://news.ycombinator.com/item?id=51017768",
-      "points": 282,
-      "comments": 171,
-      "tldr": "An essay revisits Richard Sutton's Bitter Lesson, arguing that intricate agent harnesses and prompting workarounds will inevitably be made obsolete by raw model scale.",
-      "hn_take": "Engineers agree that rigid scaffolding often harms frontier models, observing that complex internal agent skill factories quickly become tech debt."
-    },
-    {
-      "object_id": "51019482",
-      "title": "Baldur's Gate II",
-      "domain": "filfre.net",
-      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-      "hn_url": "https://news.ycombinator.com/item?id=51019482",
-      "points": 280,
-      "comments": 138,
-      "tldr": "The Digital Antiquarian chronicles the grueling development crunch, scope expansion, and duct-tape engine feats behind BioWare's classic RPG Baldur's Gate II.",
-      "hn_take": "Commenters reminisce about the game's formative influence on their engineering paths and praise open-source preservation efforts like GemRB."
-    },
-    {
-      "object_id": "51022963",
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "domain": "github.com",
-      "url": "https://github.com/erfanzar/inferrex",
-      "hn_url": "https://news.ycombinator.com/item?id=51022963",
-      "points": 251,
-      "comments": 71,
-      "tldr": "Inferrax is a zero-dependency Rust and Metal 4.1 LLM engine capable of running a 95B MoE model within 23 GiB on Apple Silicon using direct memory mapping.",
-      "hn_take": "The community praises the impressive token speeds on consumer Apple chips while demanding rigorous perplexity and degradation metrics for the low-bit quantization."
-    },
-    {
-      "object_id": "51025030",
-      "title": "Tell HN: Anthropic doesn't need you forever",
-      "domain": "",
-      "url": "https://news.ycombinator.com/item?id=51025030",
-      "hn_url": "https://news.ycombinator.com/item?id=51025030",
-      "points": 193,
-      "comments": 235,
-      "tldr": "A post argues that Anthropic cares little about developer backlash over 5.6 model restrictions because its ultimate focus is automated recursive self-improvement.",
-      "hn_take": "Commenters push back strongly against treating speculative superintelligence as guaranteed, urging peers to immediately abandon subscriptions funding hostile vendor practices."
+      "object_id": "51027369",
+      "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+      "domain": "theatlantic.com",
+      "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+      "hn_url": "https://news.ycombinator.com/item?id=51027369",
+      "points": 120,
+      "comments": 113,
+      "tldr": "An Atlantic article examines METR auditors gaining a peek inside Anthropic and coming away spooked by porous guardrails.",
+      "hn_take": "Readers argued about whether such reports serve as genuine warnings of corporate irresponsibility or preemptive pushes for anti-competitive AI regulations."
     }
   ],
   "ask_show": [
@@ -210,7 +204,7 @@
       "title": "Ask HN: AI Labs, are there adults in the room?",
       "hn_url": "https://news.ycombinator.com/item?id=51017485",
       "points": 85,
-      "comments": 119,
+      "comments": 122,
       "top_comments": [
         "AIShill101: Personally I really hate AI safety \"research\" and the over bearing paternal attitude Anthropic has. I'd rather we just go balls to the walls on LLM dev.\n  -> bbor: Will you apologize after the first catastrophe? Or will you refuse to see your culpability?\n  -> giardini: I'd rather go balls to the wall on understanding if, when, and how they work and their limits! There must be hundreds of unpublished experiments that have been done but are unavailable just b/c someone is afraid that revelation would somehow give...",
         "bbor: Anthropic are the adults in the room, yes. And Google, to a lesser but still important degree. At meta and OpenAI… I imagine it varies quite a bit. Both drove away most scientists with a moral compass long ago, so now those ships are staffed by the rest.\n  -> colordrops: Anthropic are the worst, what are you talking about? Please tell me what uniquely qualifies Dario to be the gatekeeper to this technology? He was not elected, and he's clearly a sociopath. It's pretty obvious he's on a multi-front approach to block...\n  -> CamperBob2: These adults? https://twitter.com/hanoverr56/status/2135361927698071914",
@@ -218,27 +212,27 @@
       ]
     },
     {
-      "object_id": "51021542",
-      "title": "Ask HN: What is your experience with DeepSeek harness?",
-      "hn_url": "https://news.ycombinator.com/item?id=51021542",
-      "points": 158,
-      "comments": 106,
-      "top_comments": [
-        "rubidium: Maybe to add on, what harness do people use that isn’t Anthropic or OpenAI? For full vibe coding, I’ve been gravitating toward just visual studio with copilot since I can choose models. I don’t want to be tied to one LLM vendor. I’d prefer something more independent. Hermes was ok but not quite there when I tied 2 months ago. Other recommendations?\n  -> OleksandrC: Try hax (https://usehax.dev/) if you'd like something minimalist and lightweight. Disclaimer: I am the author.\n  -> mmnfrdmcx: I am using sandboxes with vendor harnesses inside them [1]. I have 6 harnesses and it's one click to change them (or ask agent to do it). Disclaimer I am the developer of it. [1]: computronium.causalens.com",
-        "janice1999: It just works - I use it with Deepseek Flash. dsh-TUI is also good (a TUI frontend). Although it's modular I don't really trust community plugins, especially as Chinese is not my main language.One of friends has had fun building his own plugins though.",
-        "mellosouls: I don't use the harness but I do use DeepSeek in the terminal. I guess if there is a lack of hype it's because there are so many harnesses and clients; DS strength is it's value as a second tier model and ease of integration with first tier clients. Their own client/harness has more competition and ground to make up with no major reason to go for..."
-      ]
-    },
-    {
       "object_id": "51025085",
       "title": "OpenAI also becomes unusable – what next?",
       "hn_url": "https://news.ycombinator.com/item?id=51025085",
-      "points": 86,
-      "comments": 80,
+      "points": 90,
+      "comments": 84,
       "top_comments": [
         "zug_zug: Have you tried Neon? My approach is to play them all against each other until I go full open models as a last resort\n  -> bestouff: I already have Claude and OpenAI accounts (none of them working for security hardening), I'm very wary of paying for a third one - this is unpaid open-source maintainer work.\n  -> cyanydeez: You won't like open models as they are raw and require dedicated harness engineering.",
         "jokoon: I have been using duck.ai for a while now It's a lightweight thing, no login, probably quite bad for complex prompts Probably is limited per ip address Enough for me\n  -> vlyan: the models you have access to on there are at best 2 years behind the frontier, while Chinese SOTA are <6 months behind. Haiku 5.5 is a piece of shit, Luna 6.0 isn't much better, the rest are not even worth mentioning. for casual use, $10 on...",
         "bigstrat2003: You could, you know, actually write code instead of paying the slop machine companies to do it for you. You will produce better work and it will be cheaper."
+      ]
+    },
+    {
+      "object_id": "51020168",
+      "title": "Show HN: Rarewords – How rare is your voacbulary?",
+      "hn_url": "https://news.ycombinator.com/item?id=51020168",
+      "points": 53,
+      "comments": 50,
+      "top_comments": [
+        "pompomsheep: Inspired by the success of Krillion and similar games I wanted to try create a daily word version for all the word nerds like me. Would love to here your feedback. The hardest part has been tweaking the judge to rank answers fairly using word frequency data etc.\n  -> almara: Fun! I'm always on the lookout for new word games. Do you have it written anywhere exactly how the scoring works? I would be interested to read more.\n  -> saaaaaam: I enjoyed this. A lot of these sorts of games feel like they are trying to be too clever and like they have been vibe coded by someone who doesn’t actually understand language. This one did not feel like that. It’s fun!",
+        "luisfominaya: It's cool although I noticed you get \"Lugubrious\" as an example of a \"Unique\" word and immediately after it asks you for a word for \"Sad\". Maybe some mechanism that prevents words shown in previous answers to be usable in later questions would make it more interesting. Cool concept!\n  -> pompomsheep: Good catch. I'll fix this for future puzzles",
+        "iririririr: improving English vocabulary is infuriating for anyone with Latin or Greek knowledge. almost all \"fancy\" words are stupidly used wrong. decadence (decay) = good. apoplexy (to get dizzy) = fit of rage. entree (appetizer) = main dish. etc. it would be interesting if there was an anecdote of the reason. but you're just invited to forget common sense."
       ]
     }
   ]
